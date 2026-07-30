@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="orbit" x1="9" y1="7" x2="57" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7D8CFF"/>
+      <stop offset=".52" stop-color="#42D7FF"/>
+      <stop offset="1" stop-color="#B8F36A"/>
+    </linearGradient>
+    <linearGradient id="portal" x1="22" y1="16" x2="45" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E2E6FF"/>
+      <stop offset=".48" stop-color="#72E0FF"/>
+      <stop offset="1" stop-color="#536EFF"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="translate(34 35) rotate(90) scale(20)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9DEEFF" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#42D7FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="34" cy="35" r="20" fill="url(#core)"/>
+  <path d="M50.4 17.4C45.9 11.7 38.4 8.4 30.6 8.9C18.2 9.7 8.5 20.3 8.7 32.8C8.9 46.3 19.9 57.1 33.4 57C45.2 56.9 55 48.5 57 37.6"
+        stroke="url(#orbit)" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M12.7 43.8C20.5 49 30 50.3 38.7 46.8C47 43.5 52.8 36.5 55 28.2"
+        stroke="url(#orbit)" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+  <path d="M22 45V23.5L32 16V45H22Z" fill="#18213D"/>
+  <path d="M32 16L43 23.7V45H32V16Z" fill="url(#portal)"/>
+  <path d="M28 45V31.3L32 28.5L36 31.3V45H28Z" fill="#F0FCFF" fill-opacity=".94"/>
+  <path d="M17.2 47.5C24.6 44.1 33.2 43.4 41.2 45.1C46.1 46.2 50 48 53.4 50.6"
+        stroke="url(#orbit)" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="53.5" cy="13.5" r="2.4" fill="#B8F36A"/>
+</svg>
