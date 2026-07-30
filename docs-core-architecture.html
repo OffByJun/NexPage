@@ -1,0 +1,164 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NexUI Core architecture: Core, State, Motion, Theme, Components, Query, and the UI Toolkit and uGUI integrations, plus the isolation rules that keep them apart."><meta name="theme-color" content="#070911">
+<meta property="og:title" content="Architecture - NexUI Core | Nex EngineWorks"><meta property="og:description" content="Modules, isolation rules, motion, theme, integrations, and tooling."><meta property="og:type" content="article">
+<title>Architecture - NexUI Core | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
+</head><body class="docs">
+<div class="utility"><div class="shell utility-row">
+  <span class="utility-note" data-i18n="utility"></span>
+  <div class="utility-links">
+    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
+    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
+  </div>
+</div></div>
+<header><div class="shell nav">
+  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
+    <img src="assets/logo.svg" alt="" width="42" height="42">
+    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
+    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <div class="nav-right">
+    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
+    <select id="languageSelect" class="language-select" aria-label="Language">
+      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
+      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
+      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
+    </select>
+    <a class="nav-cta" href="docs-nexui-core.html" data-i18n="navDocs"></a>
+  </div>
+</div></header><main>
+<section class="page-hero" style="padding:56px 0 40px"><div class="shell">
+  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-nexui-core.html">NexUI Core</a></li><li>Architecture</li></ol>
+  <h1 style="font-size:clamp(34px,4.6vw,54px)">Architecture</h1>
+  <p class="page-lead" style="margin-top:16px">NexUI separates <em>what</em> your UI does — screens, state, bindings, commands, motion, theme — from <em>how</em> it is rendered. The separation is enforced by rules about what each module is allowed to reference.</p>
+</div></section>
+
+<section style="padding:0 0 100px"><div class="shell docs-layout">
+  <aside class="docs-sidebar" aria-label="NexUI Core documentation">
+    <a href="docs-nexui-core.html" data-i18n="contents"></a>
+    <a href="docs-core-installation.html">Installation</a>
+    <a href="docs-core-quick-start.html">Quick start</a>
+    <a href="docs-core-architecture.html" style="color:var(--text);background:rgba(255,255,255,.05)">Architecture</a>
+    <a href="docs-core-state-binding.html">State and binding</a>
+    <a href="docs-nexui-designer.html">NexUI Designer docs</a>
+  </aside>
+
+  <div class="docs-main">
+    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+      <li><a href="#modules">Modules</a></li>
+      <li><a href="#isolation">Isolation rules</a></li>
+      <li><a href="#types">Key types</a></li>
+      <li><a href="#backends">Backends</a></li>
+      <li><a href="#motion">Motion</a></li>
+      <li><a href="#theme">Theme</a></li>
+      <li><a href="#integrations">Optional integrations</a></li>
+      <li><a href="#tools">Validation and debugging</a></li>
+    </ul></nav>
+
+    <article class="prose" style="max-width:none">
+      <h2 id="modules">Modules</h2>
+      <div class="table-wrap"><table class="compare"><thead><tr><th>Module</th><th>Responsibility</th></tr></thead><tbody>
+        <tr><td>Core</td><td>Manager, screens, layers, lifecycle</td></tr>
+        <tr><td>State</td><td>State store, signals, binders</td></tr>
+        <tr><td>Motion</td><td>Authoring assets, compiler, player</td></tr>
+        <tr><td>Theme</td><td>Tokens, registry, appliers</td></tr>
+        <tr><td>Components</td><td>Backend-agnostic component contracts</td></tr>
+        <tr><td>Query</td><td>Element lookup</td></tr>
+        <tr><td><span class="mono">Integrations.UIToolkit</span></td><td>UI Toolkit backend</td></tr>
+        <tr><td><span class="mono">Integrations.UGUI</span></td><td>uGUI backend</td></tr>
+      </tbody></table></div>
+
+      <h2 id="isolation">Isolation rules</h2>
+      <p>These constraints are stated in the package documentation and are the reason the same screen definition can render on either backend:</p>
+      <ul class="feature-list">
+        <li>Core never references <span class="mono">VisualElement</span>, <span class="mono">GameObject</span>, <span class="mono">RectTransform</span>, <span class="mono">Canvas</span>, UI Toolkit, or uGUI</li>
+        <li>Motion never references UI Toolkit, uGUI, or DOTween</li>
+        <li>Query never references Core</li>
+        <li>Backend code lives only in <span class="mono">Integrations.*</span></li>
+      </ul>
+      <p>The practical consequence for your own code: if you find yourself needing a <span class="mono">RectTransform</span> to make something work, you are writing integration-layer code, and it belongs behind the same interfaces the shipped backends use — not in the screen logic.</p>
+
+      <h2 id="types">Key types</h2>
+      <div class="table-wrap"><table class="compare"><thead><tr><th>Type</th><th>Kind</th><th>Purpose</th></tr></thead><tbody>
+        <tr><td><span class="mono">UIManager</span></td><td>class</td><td>Owns registered screens and drives their lifecycle</td></tr>
+        <tr><td><span class="mono">NexUI</span></td><td>static facade</td><td><span class="mono">RegisterScreen</span>, <span class="mono">OpenAsync</span></td></tr>
+        <tr><td><span class="mono">UIScreenDefinition</span></td><td>asset</td><td>Screen identity plus its backend asset</td></tr>
+        <tr><td><span class="mono">IUISurface</span></td><td>interface</td><td>A surface a screen can be placed on</td></tr>
+        <tr><td><span class="mono">IUIElementHandle</span></td><td>interface</td><td>Backend-neutral handle to one element</td></tr>
+        <tr><td><span class="mono">IUITransformCapability</span></td><td>interface</td><td>Transform channels motion is allowed to drive</td></tr>
+        <tr><td><span class="mono">IUndoableCommand</span></td><td>interface</td><td>Commands that can be logged and replayed</td></tr>
+        <tr><td><span class="mono">UIStateStore</span></td><td>class</td><td>Typed key/value state with watchers</td></tr>
+        <tr><td><span class="mono">UIActionResolver</span></td><td>class</td><td>Command key to delegate mapping</td></tr>
+        <tr><td><span class="mono">NexUIDebug</span></td><td>static</td><td>Runtime inspection overlay</td></tr>
+      </tbody></table></div>
+      <p><span class="mono">IUIElementHandle</span> is the type that makes the abstraction real. Binders take a handle, not a Unity object, which is why the binding sample in <a href="docs-core-state-binding.html">State and binding</a> contains no UI Toolkit or uGUI types at all.</p>
+
+      <h2 id="backends">Backends</h2>
+      <p>A backend is chosen per scene by adding a bootstrap component beside the Unity host component:</p>
+      <pre class="code"><i>// UI Toolkit</i>
+<b>UIDocument</b> + <b>UIToolkitIntegrationBootstrap</b>
+
+<i>// uGUI</i>
+<b>Canvas</b> + <b>UGUIIntegrationBootstrap</b></pre>
+      <p>Both integrations implement the same interfaces, so screen code, state, and bindings are unchanged between them. What differs is what the backend asset is: a <span class="mono">VisualTreeAsset</span> and USS for UI Toolkit, a prefab and components for uGUI.</p>
+      <p class="note">Saving is not symmetrical yet. General UI Toolkit save is supported; uGUI prefab save is partial. Check <a href="docs-designer-feature-status.html">Feature status</a> before relying on either in a pipeline.</p>
+
+      <h2 id="motion">Motion</h2>
+      <p>Motion is authored as clip assets and played through the manager:</p>
+      <pre class="code"><b>await</b> NexUIApp.Manager.<b>PlayMotionClipAsync</b>(<span>"Inventory"</span>, clip);</pre>
+      <p>The animatable channels are deliberately narrow, and they map onto real Unity properties:</p>
+      <div class="table-wrap"><table class="compare"><thead><tr><th>Track</th><th>Unity property</th></tr></thead><tbody>
+        <tr><td>Anchored Position</td><td><span class="mono">RectTransform.anchoredPosition</span></td></tr>
+        <tr><td>Size Delta</td><td><span class="mono">RectTransform.sizeDelta</span></td></tr>
+        <tr><td>Position</td><td><span class="mono">Transform.localPosition</span></td></tr>
+        <tr><td>Scale</td><td><span class="mono">Transform.localScale</span></td></tr>
+        <tr><td>Z Rotation</td><td><span class="mono">Transform</span> rotation about Z</td></tr>
+        <tr><td>Alpha</td><td><span class="mono">CanvasGroup.alpha</span></td></tr>
+      </tbody></table></div>
+      <p>Two caveats carried over from the implementation: anchored position and local position currently evaluate through the same transform capability, and UI Toolkit ignores the Z component of local scale. Keyframe easing is either a basic easing or an <span class="mono">AnimationCurve</span>.</p>
+      <p>At runtime <span class="mono">DesignerMotionTriggerRuntime</span> subscribes automatically to interaction events — Click, Hover Enter and Exit, Pointer Down and Up, Selected and Deselected. Screen Enter and Exit and state-change triggers are <em>not</em> automatic: the owning code calls <span class="mono">Enter</span>, <span class="mono">Exit</span>, or <span class="mono">Notify</span>. Reduced-motion selection and player factories are injectable.</p>
+
+      <h2 id="theme">Theme</h2>
+      <p>Theme is a token registry with appliers: define tokens, switch theme sets, override tokens at runtime, and apply responsive rules. The Theme Demo sample covers light and dark sets, runtime token overrides, responsive rules, and transitions between themes.</p>
+
+      <h2 id="integrations">Optional integrations</h2>
+      <p>Five optional integrations are gated behind conditional compilation, so none of them is a hard dependency:</p>
+      <div class="table-wrap"><table class="compare"><thead><tr><th>Integration</th><th>Used for</th></tr></thead><tbody>
+        <tr><td>DOTween</td><td>Tween backend for motion playback</td></tr>
+        <tr><td>VContainer</td><td>Dependency injection of managers and factories</td></tr>
+        <tr><td>MessagePipe</td><td>Message and event transport</td></tr>
+        <tr><td>Addressables</td><td>Asset loading for screens</td></tr>
+        <tr><td>Input System</td><td>Input handling</td></tr>
+      </tbody></table></div>
+      <p>The Integration Demo sample is the reference for wiring each one. Because the code is behind defines, installing the third-party package is what activates the path — there is no toggle to flip in NexUI itself.</p>
+
+      <h2 id="tools">Validation and debugging</h2>
+      <ul class="feature-list">
+        <li><span class="mono">Tools &gt; NexUI &gt; Project Setup</span> — one-time project configuration</li>
+        <li><span class="mono">Tools &gt; NexUI &gt; Utilities &gt; Setup Doctor</span> — diagnoses a misconfigured project</li>
+        <li>Validator — scans assets for definitions with missing or mismatched backends</li>
+        <li><span class="mono">NexUIDebug.ShowOverlay()</span> — runtime overlay of live screens and state</li>
+      </ul>
+      <p>The overlay is the fastest way to answer "is this key actually set, and to what type" without adding logging.</p>
+    </article>
+
+    <div class="doc-nextprev">
+      <a href="docs-core-quick-start.html"><small data-i18n="prev">Previous</small><strong>Quick start</strong></a>
+      <a class="is-next" href="docs-core-state-binding.html"><small data-i18n="next">Next</small><strong>State and binding</strong></a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="shell">
+  <div class="footer-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
+      <p class="footer-tagline" data-i18n="footerTagline"></p>
+    </div>
+    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
+  </div>
+  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
+</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
