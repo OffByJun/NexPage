@@ -138,3 +138,50 @@ footer{padding:70px 0 28px;border-top:1px solid var(--border);background:#06080e
 .notfound-code{font-size:clamp(72px,14vw,150px);line-height:1;letter-spacing:-.06em;font-weight:800}
 @media(max-width:1060px){.docs-layout{grid-template-columns:1fr}.docs-sidebar,.toc{position:static}}
 @media(max-width:720px){.doc-group ul,.checklist{grid-template-columns:1fr}}
+
+/* --- text safety: nothing clips, nothing overflows its box --- */
+/* long tokens (emails, package ids, git URLs, shortcuts) break instead of running out of the card */
+h1,h2,h3,h4,p,li,td,th,strong,em,small,span,a,dd,dt{overflow-wrap:break-word}
+/* CJK wraps at phrase boundaries instead of mid-word */
+html[lang=ko],html[lang=ja],html[lang=zh-CN],html[lang=zh-TW]{word-break:keep-all}
+/* grid and flex children must be allowed to shrink below their content width */
+.nav>*,.utility-row>*,.hero-grid>*,.page-hero-grid>*,.split>*,.grid-2>*,.grid-3>*,
+.card,.docs-card,.doc-group,.stack-item,.form-card,.footer-col,.footer-grid>*,
+.cta-band>*,.community-panel>*,.product-banner>*,.flow li,.checklist li,.toc li{min-width:0}
+/* buttons wrap their label rather than pushing past the container */
+.button,.nav-cta{max-width:100%;white-space:normal;text-align:center;line-height:1.35}
+/* identifiers and addresses may break anywhere - they have no spaces to break at */
+.mono,.code,.channel-value,.footer-mail span,.utility-links span,.breadcrumb,.doc-group li{overflow-wrap:anywhere}
+/* status badge sits beside a label that is free to wrap */
+.doc-group li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.doc-group li:has(>.status:only-child){grid-template-columns:auto}
+/* wide tables scroll inside their own box instead of stretching the page */
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius)}
+.table-wrap .compare{min-width:560px;border:0;border-radius:0}
+.compare th,.compare td{vertical-align:top}
+@media(max-width:620px){
+  .page-hero h1,.hero h1{font-size:clamp(32px,8.4vw,48px);letter-spacing:-.045em}
+  .cta-band h2,.sticky h2{font-size:clamp(24px,6.6vw,34px);letter-spacing:-.035em}
+  .notfound-code{font-size:clamp(64px,20vw,110px)}
+  .doc-group ul{grid-template-columns:1fr}
+  .breadcrumb{font-size:11px}
+}
+
+/* --- documentation article typography --- */
+.mono{padding:2px 6px;border:1px solid var(--border);border-radius:6px;background:rgba(255,255,255,.04);color:#cfd7ea;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+.prose h2{margin:44px 0 14px;font-size:clamp(22px,2.6vw,29px);letter-spacing:-.035em}
+.prose h2:first-child{margin-top:0}
+.prose h3{margin:30px 0 10px;font-size:17px;letter-spacing:-.02em}
+.prose ul,.prose ol{margin:0 0 18px}
+.prose .feature-list,.prose .flow,.prose .checklist{margin:0 0 18px}
+.prose .table-wrap,.prose .code{margin:0 0 18px}
+.prose .note{margin:0 0 18px}
+.prose a{color:#74e6ff}
+.prose .flow span.mono{display:inline-block;margin-top:2px}
+.doc-nextprev{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.doc-nextprev a{display:grid;gap:4px;padding:18px 20px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(255,255,255,.025)}
+.doc-nextprev a:hover{border-color:var(--border-strong)}
+.doc-nextprev small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.doc-nextprev strong{font-size:15px}
+.doc-nextprev .is-next{text-align:right}
+@media(max-width:620px){.doc-nextprev{grid-template-columns:1fr}.doc-nextprev .is-next{text-align:left}}
