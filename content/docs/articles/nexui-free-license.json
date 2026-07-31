@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "nexui-free-license",
+  "updated": "2026-07-31",
+  "title": {
+    "en": "NexUI Free licence and permitted use",
+    "ko": "NexUI Free 라이선스와 허용 범위"
+  },
+  "summary": {
+    "en": "NexUI Free is available for personal, educational, evaluation, portfolio, and other non-commercial work.",
+    "ko": "NexUI Free는 개인, 교육, 평가, 포트폴리오 등 비상업적 작업에 사용할 수 있습니다."
+  },
+  "tags": ["Free", "Non-commercial", "Licence"],
+  "content": {
+    "en": [
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "Commercial use is not included",
+        "text": "NexUI Free may not be used for paid, monetised, client, employer, or business projects. Use NexUI Pro or obtain a separate written commercial licence."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "permitted",
+        "text": "Permitted uses"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Personal learning and technical evaluation",
+          "Classroom work and non-commercial education",
+          "Private prototypes that are not sold or monetised",
+          "Portfolio projects that do not generate revenue"
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "commercial",
+        "text": "Commercial uses that require another licence"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Paid games, applications, assets, or services",
+          "Projects monetised through advertising, sponsorship, subscriptions, or in-app purchases",
+          "Client, contract, or freelance work",
+          "Work performed for an employer or organisation",
+          "Internal business tools and commercial prototypes"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If the intended use is unclear, contact Nex EngineWorks before distribution or commercial deployment."
+      },
+      {
+        "type": "callout",
+        "tone": "info",
+        "title": "Authoritative terms",
+        "text": "The licence file shipped with the product is authoritative and takes priority over this documentation summary."
+      }
+    ],
+    "ko": [
+      {
+        "type": "callout",
+        "tone": "warning",
+        "title": "상업적 이용은 포함되지 않습니다",
+        "text": "NexUI Free는 유료, 수익화, 외주, 고용 또는 사업 프로젝트에서 사용할 수 없습니다. NexUI Pro를 사용하거나 별도의 서면 상업용 라이선스를 받아야 합니다."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "permitted",
+        "text": "허용되는 용도"
+      },
+      {
+        "type": "list",
+        "items": [
+          "개인 학습 및 기술 평가",
+          "수업 과제와 비상업적 교육",
+          "판매하거나 수익화하지 않는 개인 프로토타입",
+          "수익을 창출하지 않는 포트폴리오 프로젝트"
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "id": "commercial",
+        "text": "별도 라이선스가 필요한 상업적 용도"
+      },
+      {
+        "type": "list",
+        "items": [
+          "유료 게임, 앱, 에셋 또는 서비스",
+          "광고, 후원, 구독 또는 인앱 결제로 수익화되는 프로젝트",
+          "고객 의뢰, 계약 또는 프리랜서 작업",
+          "고용 관계에서 회사나 조직을 위해 수행하는 작업",
+          "사내 업무 도구와 상용화를 목적으로 한 프로토타입"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "사용 목적이 불분명하면 배포하거나 상업적으로 적용하기 전에 Nex EngineWorks에 문의하세요."
+      },
+      {
+        "type": "callout",
+        "tone": "info",
+        "title": "공식 조건",
+        "text": "제품과 함께 제공되는 라이선스 파일이 공식 조건이며 이 문서의 요약보다 우선합니다."
+      }
+    ]
+  }
+}

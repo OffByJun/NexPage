@@ -84,7 +84,7 @@
 
   const stageData = {
     designer: {
-      title: 'NexUI Designer',
+      title: 'NexUI Studio',
       copy: 'Design, animate, and export Unity interfaces without leaving the editor.',
       href: 'products-nexui-designer.html'
     },

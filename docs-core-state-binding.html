@@ -52,8 +52,8 @@
 <a data-i18n="quickStart" href="docs-core-quick-start.html">Quick start</a>
 <a data-i18n="architecture" href="docs-core-architecture.html">Architecture</a>
 <a data-i18n="stateBinding" href="docs-core-state-binding.html" style="color:var(--text);background:rgba(255,255,255,.05)">State and binding</a>
-<a data-content="content_af4551e97d" href="docs-nexui-designer.html">NexUI Designer docs</a>
-<a data-content="content_b6b2c2229c" href="docs-designer-binding.html">Designer: binding UI</a>
+<a data-content="content_af4551e97d" href="docs-nexui-designer.html">NexUI Studio docs</a>
+<a data-content="content_b6b2c2229c" href="docs-designer-binding.html">Studio: binding UI</a>
 </aside>
 <div class="docs-main">
 <nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
@@ -116,14 +116,14 @@ textBinding.<b data-content="content_c70ac3591d">Unbind</b>();  <i data-content=
 <p data-content="content_25b7955443">The<span class="mono" data-content="content_4f6339019f">element</span> and <span class="mono" data-content="content_7489ef03f0">button</span> arguments are backend-neutral handles, not <span class="mono" data-content="content_fe1227a378">VisualElement</span> or <span class="mono" data-content="content_ed945cb58d">GameObject</span>. That is the point of the abstraction: the same binding code runs against UI Toolkit and uGUI. See <a data-i18n="architecture" href="docs-core-architecture.html">Architecture</a>.</p>
 <h2 data-content="content_9242eb9668" id="keys">Key naming</h2>
 <p data-content="content_8652acaffc">Keys are arbitrary strings; no convention is enforced. The samples and docs use dot-separated paths, and it is worth copying that:<span class="mono" data-content="content_b24b9eb0d4">player.name</span>, <span class="mono" data-content="content_98e8123e90">player.health</span>, <span class="mono" data-content="content_84a863f5f1">settings.visible</span>, <span class="mono" data-content="content_1ad3f047c0">menu.start</span>.</p>
-<p data-content="content_82fae3734d">In Designer metadata the same strings live in the fields<span class="mono" data-content="content_14ea4f24de">textKey</span>, <span class="mono" data-content="content_f8202a1c52">valueKey</span>, <span class="mono" data-content="content_89966c06fc">visibilityKey</span>, <span class="mono" data-content="content_a6e15c3586">classKey</span>, and <span class="mono" data-content="content_d4a2ee23f3">commandKey</span>. Designer stores the identifier; it does not create the state or the handler. Authoring a key in Designer and never registering it at runtime produces exactly the silent-but-warned button described above.</p>
+<p data-content="content_82fae3734d">In Studio metadata the same strings live in the fields<span class="mono" data-content="content_14ea4f24de">textKey</span>, <span class="mono" data-content="content_f8202a1c52">valueKey</span>, <span class="mono" data-content="content_89966c06fc">visibilityKey</span>, <span class="mono" data-content="content_a6e15c3586">classKey</span>, and <span class="mono" data-content="content_d4a2ee23f3">commandKey</span>. Studio stores the identifier; it does not create the state or the handler. Authoring a key in Studio and never registering it at runtime produces exactly the silent-but-warned button described above.</p>
 <h2 data-content="content_5a5715c2f4" id="lifetime">Lifetime and cleanup</h2>
 <p data-content="content_1163d48114">Every binder has<span class="mono" data-content="content_3f89a64f95">Unbind()</span>. Call it when the screen closes or the element is destroyed. A binder that outlives its element holds a reference to it and keeps receiving state changes for a target that is gone.</p>
 <p data-content="content_10bd2d3baa">Practical rule: create binders where you create the screen, and unbind in the same place you tear it down. If you keep a list of the binders a screen created, closing the screen becomes one loop.</p>
 <h2 data-content="content_346ea5fdb6" id="pitfalls">Pitfalls</h2>
 <ul class="feature-list">
 <li data-content="content_636b8ef4ba">Type mismatch between<span class="mono" data-content="content_f886085022">Set&lt;T&gt;</span> and <span class="mono" data-content="content_ab2232923c">Watch&lt;T&gt;</span> — silent, no callback</li>
-<li data-content="content_6f8eac6c30">Command key authored in Designer, never registered — console warning only</li>
+<li data-content="content_6f8eac6c30">Command key authored in Studio, never registered — console warning only</li>
 <li data-content="content_3f88f0bf2e">Binder never unbound — leak plus updates to a dead element</li>
 <li data-content="content_c9da47aa12">Float bound to text — culture-dependent formatting</li>
 <li data-content="content_960a13268d">Interactable expected to work like the others — no binder ships for it</li>
@@ -132,7 +132,7 @@ textBinding.<b data-content="content_c70ac3591d">Unbind</b>();  <i data-content=
 </article>
 <div class="doc-nextprev">
 <a href="docs-core-architecture.html"><small data-i18n="prev">Previous</small><strong data-i18n="architecture">Architecture</strong></a>
-<a class="is-next" href="docs-designer-binding.html"><small data-i18n="next">Next</small><strong data-content="content_b6b2c2229c">Designer: binding UI</strong></a>
+<a class="is-next" href="docs-designer-binding.html"><small data-i18n="next">Next</small><strong data-content="content_b6b2c2229c">Studio: binding UI</strong></a>
 </div>
 </div>
 </div></section>
@@ -148,7 +148,7 @@ textBinding.<b data-content="content_c70ac3591d">Unbind</b>();  <i data-content=
 </div>
 <div class="footer-grid">
 <div class="footer-statement"><p data-content="content_662ee1a8b7">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_6bddea8e2c" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
-<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_cb6fc9ff7c" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_ba85e761cc" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_f2a5c6ec80" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_cb6fc9ff7c" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_ba85e761cc" href="products-nexui-designer.html">NexUI Studio</a></li><li><a data-content="content_f2a5c6ec80" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_3393c8a04f" href="community.html">Discord</a></li><li><a data-content="content_17457f1820" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
 </div>
@@ -158,4 +158,4 @@ textBinding.<b data-content="content_c70ac3591d">Unbind</b>();  <i data-content=
 <span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
 </div>
 </div>
-</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="content/korean-overrides.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

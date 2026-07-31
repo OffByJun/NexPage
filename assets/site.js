@@ -5,6 +5,13 @@
   const navRight = document.querySelector(".nav-right");
   const toggle = document.querySelector(".nav-toggle");
   const select = document.querySelector("#languageSelect");
+  const availableLocales = new Set(["en", "ko"]);
+
+  select?.querySelectorAll("option").forEach(option => {
+    if (availableLocales.has(option.value)) return;
+    option.disabled = true;
+    option.hidden = true;
+  });
 
   function closeNav(){
     header?.classList.remove("nav-open");
@@ -28,9 +35,9 @@
   });
 
   function normalize(lang){
-    if(window.NEX_CONTENT.translations[lang])return lang;
+    if(availableLocales.has(lang)&&window.NEX_CONTENT.translations[lang])return lang;
     const short=(lang||"").split("-")[0];
-    return window.NEX_CONTENT.translations[short]?short:"en";
+    return availableLocales.has(short)&&window.NEX_CONTENT.translations[short]?short:"en";
   }
   function apply(lang){
     const code=normalize(lang), base=window.NEX_CONTENT.translations.en, chosen=window.NEX_CONTENT.translations[code]||{};
@@ -48,6 +55,14 @@
     });
     document.querySelectorAll("[data-content]").forEach(el=>{
       const key=el.dataset.content; const value=chosen[key]??base[key]; if(value!==undefined) el.textContent=value;
+    });
+    const scopedSources=[window.HOME_CONTENT,window.PAGE_CONTENT].filter(Boolean);
+    const homeBase=Object.assign({},...scopedSources.map(source=>source.en||{}));
+    const homeChosen=Object.assign({},...scopedSources.map(source=>source[code]||{}));
+    document.querySelectorAll("[data-copy]").forEach(el=>{
+      const key=el.dataset.copy;
+      const value=homeChosen[key]??homeBase[key];
+      if(value!==undefined) el.textContent=value;
     });
     ["aria-label","title","placeholder"].forEach(attr=>{
       const dataName="data-content-"+attr; document.querySelectorAll("["+dataName+"]").forEach(el=>{

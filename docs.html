@@ -1,8 +1,8 @@
 
 <html lang="en"><head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="Documentation for NexUI Core, NexUI Designer, and WorldBuilder." name="description"/><meta content="#111216" name="theme-color"/>
-<meta content="Documentation | Nex EngineWorks" property="og:title"/><meta content="Documentation for NexUI Core, NexUI Designer, and WorldBuilder." property="og:description"/><meta content="website" property="og:type"/>
+<meta content="Documentation for NexUI Core, NexUI Studio, and WorldBuilder." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Documentation | Nex EngineWorks" property="og:title"/><meta content="Documentation for NexUI Core, NexUI Studio, and WorldBuilder." property="og:description"/><meta content="website" property="og:type"/>
 <title data-content="content_793985c84c">Documentation | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
 <script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
 </head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
@@ -41,46 +41,27 @@
 </div>
 </header><main id="main-content">
 <section class="page-hero"><div class="shell page-hero-grid"><div><p class="kicker" data-i18n="docsBadge"></p><h1 data-i18n="docsPageTitle"></h1></div><p class="page-lead" data-i18n="docsPageCopy"></p></div></section>
-<section><div class="shell docs-layout">
-<aside aria-label="Documentation sections" class="docs-sidebar" data-content-aria-label="content_1f1d63b3d9">
-<a data-i18n="footerProducts" href="#products"></a>
-<a data-i18n="gettingTitle" href="#start"></a>
-<a data-content="content_1a8f71a372" href="#latest">Latest</a>
-<a data-content="content_e2422cbab0" href="docs-nexui-core.html">NexUI Core</a>
-<a data-content="content_374d2df278" href="docs-nexui-designer.html">NexUI Designer</a>
-<a data-content="content_9dceecbb42" href="docs-worldbuilder.html">WorldBuilder</a>
-<a data-i18n="bugTitle" href="community-bug-report.html"></a>
+<section><div class="shell docs-layout docs-catalog-layout">
+<aside aria-label="Documentation filters" class="docs-sidebar docs-filter-panel">
+<div class="docs-filter-group">
+<h2 data-doc-label="products">Products</h2>
+<div id="docsProductFilters"></div>
+</div>
+<div class="docs-filter-group">
+<h2 data-doc-label="categories">Categories</h2>
+<div id="docsCategoryFilters"></div>
+</div>
+<a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a>
 </aside>
 <div class="docs-main">
-<input aria-label="Search documentation" autocomplete="off" class="docs-search" data-content-aria-label="content_d47a02b19c" data-i18n-placeholder="docsSearch" id="docsSearch" type="search"/>
-<h2 data-i18n="footerProducts" id="products" style="margin:34px 0 0;font-size:24px"></h2>
-<div class="docs-cards">
-<a class="docs-card" href="docs-nexui-core.html"><h3 data-content="content_e2422cbab0">NexUI Core</h3><p data-i18n="docsCoreCopy"></p></a>
-<a class="docs-card" href="docs-nexui-designer.html"><h3 data-content="content_374d2df278">NexUI Designer</h3><p data-i18n="docsDesignerCopy"></p></a>
-<a class="docs-card" href="docs-worldbuilder.html"><h3 data-content="content_9dceecbb42">WorldBuilder</h3><p data-i18n="docsWorldCopy"></p></a>
-<a class="docs-card" href="docs-designer-feature-status.html"><h3 data-i18n="featureStatus">Feature status</h3><p data-i18n="compareNote"></p></a>
+<div class="docs-catalog-toolbar">
+<input aria-label="Search documentation" autocomplete="off" class="docs-search" data-i18n-placeholder="docsSearch" id="docsSearch" type="search"/>
+<p id="docsResultCount" aria-live="polite"></p>
 </div>
-<h2 data-i18n="gettingTitle" id="start" style="margin:38px 0 0;font-size:24px"></h2>
-<div class="docs-cards">
-<div class="docs-card"><h3 data-i18n="installation">Installation</h3><p data-content="content_f29e569b6a">Package Manager setup, Git URL, and package dependencies.</p></div>
-<div class="docs-card"><h3 data-content="content_55017e5577">Your first project</h3><p data-content="content_5a04d2d6f6">Create a document, add elements, export, and run it.</p></div>
-<div class="docs-card"><h3 data-content="content_27468ca019">Core concepts</h3><p data-content="content_73276ba0c7">Documents, screens, elements, presets, and motion clips.</p></div>
-<div class="docs-card"><h3 data-content="content_6b039f1cf8">Examples</h3><p data-content="content_67f7ca6066">Sample scenes shipped with each package.</p></div>
-<div class="docs-card"><h3 data-content="content_e55a7c9e71">Troubleshooting</h3><p data-content="content_59e8c06486">Installation, editor window, and export problems.</p></div>
-<div class="docs-card"><h3 data-content="content_50676e997e">System requirements</h3><p data-content="content_91e2748b71">Supported Unity versions and platforms.</p></div>
+<div class="docs-catalog" id="docsCatalog">
+<p class="docs-loading">Loading documentation…</p>
 </div>
-<h2 data-content="content_1a8f71a372" id="latest" style="margin:38px 0 0;font-size:24px">Latest</h2>
-<div class="docs-cards">
-<div class="docs-card"><h3 data-content="content_42bd23c048">Recent updates<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_82c5db55ea">Documentation changes per release.</p></div>
-<div class="docs-card"><h3 data-content="content_1eb88ec607">Changed APIs<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_8066de916d">Signature changes between versions.</p></div>
-<div class="docs-card"><h3 data-content="content_89c4da8dc9">Migration<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_99821a5f3f">Steps for moving between major versions.</p></div>
-<div class="docs-card"><h3 data-i18n="knownIssues">Known issues <span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_17b60a42a5">Confirmed limitations with current workarounds.</p></div>
-</div>
-<div class="article">
-<h2 data-i18n="noteTitle"></h2>
-<p class="section-copy" data-i18n="noteCopy"></p>
-<p class="note" data-i18n="statusLegend" style="margin-top:18px"></p>
-</div>
+<noscript><p class="note">JavaScript is required to load the documentation catalogue.</p></noscript>
 </div>
 </div></section>
 </main>
@@ -95,7 +76,7 @@
 </div>
 <div class="footer-grid">
 <div class="footer-statement"><p data-content="content_ea37eb79ef">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_47180050c1" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
-<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_e2422cbab0" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_374d2df278" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_9dceecbb42" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_e2422cbab0" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_374d2df278" href="products-nexui-designer.html">NexUI Studio</a></li><li><a data-content="content_9dceecbb42" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_51562ba717" href="community.html">Discord</a></li><li><a data-content="content_aacde7c9a1" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
 </div>
@@ -105,4 +86,4 @@
 <span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
 </div>
 </div>
-</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="content/korean-overrides.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/docs-data.js"></script><script src="assets/convenience.js"></script></body></html>

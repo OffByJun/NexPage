@@ -54,7 +54,7 @@
 <a data-i18n="stateBinding" href="docs-core-state-binding.html">State and binding</a>
 <a data-i18n="motion" href="docs-core-architecture.html#motion">Motion</a>
 <a data-content="content_1e17e47468" href="docs-core-architecture.html#integrations">Integrations and tools</a>
-<a data-content="content_48de087a97" href="docs-nexui-designer.html">NexUI Designer docs</a>
+<a data-content="content_48de087a97" href="docs-nexui-designer.html">NexUI Studio docs</a>
 </aside>
 <div class="docs-main">
 <nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
@@ -87,7 +87,7 @@ GameObject root
 <p data-content="content_9ab155bf68">In a uGUI scene, keep the standard companions Unity adds with a Canvas:<span class="mono" data-content="content_1daf41b2d5">CanvasScaler</span> decides how your layout responds to resolution, and <span class="mono" data-content="content_d8f93ba344">GraphicRaycaster</span> is what makes clicks arrive at all. A scene also needs an <span class="mono" data-content="content_f13f684d0d">EventSystem</span> for input, which Unity creates automatically the first time you add a UI element.</p>
 <h2 data-content="content_90f1f12c8f" id="definition">3. Create a screen definition</h2>
 <p data-content="content_973771b218">A screen is described by a<span class="mono" data-content="content_bc91b2a911">UIScreenDefinition</span> asset. Create one per screen and link it to the backend asset it renders — a <span class="mono" data-content="content_bf539ef067">VisualTreeAsset</span> (UXML) for UI Toolkit, or the prefab for uGUI.</p>
-<p data-content="content_d60a40cd49">The definition carries the screen's identity: the string key you later pass to<span class="mono" data-content="content_bd4fd1c969">OpenAsync</span>. Keep the key stable, because it appears in code, in Designer metadata, and in saved motion triggers.</p>
+<p data-content="content_d60a40cd49">The definition carries the screen's identity: the string key you later pass to<span class="mono" data-content="content_bd4fd1c969">OpenAsync</span>. Keep the key stable, because it appears in code, in Studio metadata, and in saved motion triggers.</p>
 <h2 data-content="content_a6838d8283" id="open">4. Register and open</h2>
 <p data-content="content_419767a262">Registration tells the manager the screen exists. Opening is asynchronous, because a screen may need to load an asset before it can appear.</p>
 <pre class="code"><b data-content="content_72351d95c9">using</b> UnityEngine;
@@ -106,7 +106,7 @@ GameObject root
 <p data-content="content_33eedc5eb8">Async work runs on UniTask, which is why it is a hard dependency.<span class="mono" data-content="content_12bf1be563">UniTaskVoid</span> is the correct return type for a fire-and-forget Unity message like <span class="mono" data-content="content_0e11257e5f">Start</span>; use <span class="mono" data-content="content_a00d0df143">async UniTask</span> for methods you intend to await.</p>
 <p class="note" data-content="content_f466a7ccf9">Registering the same definition twice is redundant, not fatal, but registering nothing and calling<span class="mono" data-content="content_bd4fd1c969">OpenAsync</span> is a silent no-result: the key has to be known before it can be opened.</p>
 <h2 data-content="content_59f5807df4" id="wire">5. Wire state and commands</h2>
-<p data-content="content_c8db1353b6">This is the step that surprises people. Keys authored in NexUI Designer — a text key, a command key — are<strong data-content="content_03a31ecf74">identifiers, not behaviour</strong>. Nothing happens until matching entries exist at runtime:</p>
+<p data-content="content_c8db1353b6">This is the step that surprises people. Keys authored in NexUI Studio — a text key, a command key — are<strong data-content="content_03a31ecf74">identifiers, not behaviour</strong>. Nothing happens until matching entries exist at runtime:</p>
 <ul class="feature-list">
 <li data-content="content_bc89ff1a08">State keys need values in<span class="mono" data-content="content_dcd01cf549">UIStateStore</span></li>
 <li data-content="content_a5d0e1e71e">Command keys need handlers in<span class="mono" data-content="content_77d4f2cfa0">UIActionResolver</span></li>
@@ -140,7 +140,7 @@ actions.<b data-content="content_172072a927">Register</b>(<span data-content="co
 </div>
 <div class="footer-grid">
 <div class="footer-statement"><p data-content="content_3edb2db31a">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_0261f080d3" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
-<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_68197f2b48" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_196f7e7f6a" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_5e447e72bf" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_68197f2b48" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_196f7e7f6a" href="products-nexui-designer.html">NexUI Studio</a></li><li><a data-content="content_5e447e72bf" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_324b73f9cf" href="community.html">Discord</a></li><li><a data-content="content_25ad287eb7" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
 </div>
@@ -150,4 +150,4 @@ actions.<b data-content="content_172072a927">Register</b>(<span data-content="co
 <span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
 </div>
 </div>
-</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="content/korean-overrides.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

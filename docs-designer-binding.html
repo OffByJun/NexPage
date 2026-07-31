@@ -1,9 +1,9 @@
 
 <html lang="en"><head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="Bind elements in NexUI Designer and author motion: metadata key fields, the Motion Clip Editor, animatable tracks, easing, and runtime triggers." name="description"/><meta content="#111216" name="theme-color"/>
-<meta content="Binding and motion - NexUI Designer | Nex EngineWorks" property="og:title"/><meta content="Metadata key fields, Motion Clip Editor, tracks, easing, and triggers." property="og:description"/><meta content="article" property="og:type"/>
-<title data-content="content_592c4680a9">Binding and motion - NexUI Designer | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<meta content="Bind elements in NexUI Studio and author motion: metadata key fields, the Motion Clip Editor, animatable tracks, easing, and runtime triggers." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Binding and motion - NexUI Studio | Nex EngineWorks" property="og:title"/><meta content="Metadata key fields, Motion Clip Editor, tracks, easing, and triggers." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_592c4680a9">Binding and motion - NexUI Studio | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
 <script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
 </head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
 <div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
@@ -41,14 +41,14 @@
 </div>
 </header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_85bc8e0fda" href="docs-nexui-designer.html">NexUI Designer</a></li><li data-content="content_b9cb6f0b5f">Binding and motion</li></ol>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_85bc8e0fda" href="docs-nexui-designer.html">NexUI Studio</a></li><li data-content="content_b9cb6f0b5f">Binding and motion</li></ol>
 <h1 data-content="content_b9cb6f0b5f" style="font-size:clamp(34px,4.6vw,54px)">Binding and motion</h1>
-<p class="page-lead" data-content="content_e988f598f2" style="margin-top:16px">Designer writes identifiers into metadata and clip assets. Code supplies the values and the handlers. Understanding that split removes most of the confusion about why a bound screen looks inert.</p>
+<p class="page-lead" data-content="content_e988f598f2" style="margin-top:16px">Studio writes identifiers into metadata and clip assets. Code supplies the values and the handlers. Understanding that split removes most of the confusion about why a bound screen looks inert.</p>
 </div></section>
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-<aside aria-label="NexUI Designer documentation" class="docs-sidebar" data-content-aria-label="content_27ac837ede">
+<aside aria-label="NexUI Studio documentation" class="docs-sidebar" data-content-aria-label="content_27ac837ede">
 <a data-i18n="contents" href="docs-nexui-designer.html"></a>
-<a data-content="content_682475b8bc" href="docs-designer-interface.html">Designer window</a>
+<a data-content="content_682475b8bc" href="docs-designer-interface.html">Studio window</a>
 <a data-content="content_b9cb6f0b5f" href="docs-designer-binding.html" style="color:var(--text);background:rgba(255,255,255,.05)">Binding and motion</a>
 <a data-i18n="featureStatus" href="docs-designer-feature-status.html">Feature status</a>
 <a data-content="content_86641f9521" href="docs-core-state-binding.html">Core: state and binding</a>
@@ -67,7 +67,7 @@
 </ul></nav>
 <article class="prose" style="max-width:none">
 <h2 data-content="content_6b09fa5109" id="fields">Metadata key fields</h2>
-<p data-content="content_66969dc132">Each binding channel is one string field on the element's Designer metadata.</p>
+<p data-content="content_66969dc132">Each binding channel is one string field on the element's Studio metadata.</p>
 <div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_28e72e0edf">Field</th><th data-content="content_dee3c1b362">Channel</th><th data-content="content_a1bffa8e6d">Runtime type</th></tr></thead><tbody>
 <tr><td><span class="mono" data-content="content_31bc8bf2cb">textKey</span></td><td data-content="content_087568a36a">Text</td><td data-content="content_9e01908159">any, rendered with<span class="mono" data-content="content_904e2b7feb">ToString()</span></td></tr>
 <tr><td><span class="mono" data-content="content_2832e063e3">valueKey</span></td><td data-content="content_ed866f7aa0">Value</td><td><span class="mono" data-content="content_9a049f41eb">float</span></td></tr>
@@ -80,17 +80,17 @@
 <ol class="flow">
 <li><strong data-content="content_b7dd9e311e">Select the element</strong><span data-content="content_fbb9d2e98d">On the canvas or in Layers.</span></li>
 <li><strong data-content="content_ce8cb21c7a">Find the binding section</strong><span data-content="content_67bfedffc5">In the Inspector. The property search finds it faster than scrolling.</span></li>
-<li><strong data-content="content_4ecaf50dd3">Enter the key</strong><span data-content="content_58a0fed9d5">Type the identifier. Designer does not validate that it exists in code.</span></li>
+<li><strong data-content="content_4ecaf50dd3">Enter the key</strong><span data-content="content_58a0fed9d5">Type the identifier. Studio does not validate that it exists in code.</span></li>
 <li><strong data-content="content_2051285247">Register the other half in code</strong><span data-content="content_054329ab7c"><span class="mono" data-content="content_1bab4be0f9">state.Set(...)</span>for values,<span class="mono" data-content="content_1ffbb2ce12">actions.Register(...)</span> for commands.</span></li>
 </ol>
-<p class="note" data-content="content_ad5fb2f223">Interactability has no binder in the package. If a screen needs a button to become disabled from state, that is project code, not a Designer field.</p>
+<p class="note" data-content="content_ad5fb2f223">Interactability has no binder in the package. If a screen needs a button to become disabled from state, that is project code, not a Studio field.</p>
 <h2 data-content="content_7cffc69339" id="scenario">Scenarios and mock data</h2>
 <p data-content="content_2fc7afdbc4">The Scenario field in the Global Toolbar applies mock data to the current screen immediately — no Play Mode. That makes it possible to review a full state (empty inventory, long player name, 1% health) while still editing layout.</p>
 <p data-content="content_730a3a3a95">Scenario support for sprites and lists is<span class="status is-progress" data-content="content_6fa10ed031">Beta</span>. Scenario apply and the scenario timeline are supported.</p>
 <h2 data-content="content_44d5a196fe" id="clip">Motion Clip Editor</h2>
 <p data-content="content_d084594cb7">Two ways in:</p>
 <ul class="feature-list">
-<li><span class="mono" data-content="content_dbfb505343">Tools &gt; NexUI &gt; Designer &gt; Advanced &gt; Motion Clip Editor</span></li>
+<li><span class="mono" data-content="content_dbfb505343">Tools &gt; NexUI &gt; Studio &gt; Advanced &gt; Motion Clip Editor</span></li>
 <li data-content="content_1c51855e0d">Select an element, then use the open button in the Motion Inspector</li>
 </ul>
 <p data-content="content_2923a67dcd">Clips are assets. The Canvas Toolbar's transition presets generate them for you, which is the quickest path to a working open or close animation.</p>
@@ -108,12 +108,12 @@
 <h2 data-content="content_d7da0eeb76" id="easing">Easing</h2>
 <p data-content="content_b12a72f9f8">Per-keyframe easing is set from the easing menu, as either a basic easing or a full<span class="mono" data-content="content_05c1b73cbb">AnimationCurve</span>. Use the basic set for consistency across a screen, and reach for a curve only where a specific feel matters — curves are harder to keep consistent across many elements.</p>
 <h2 data-content="content_72cfb02af3" id="triggers">Runtime triggers</h2>
-<p data-content="content_1c0329392e"><span class="mono" data-content="content_7c5b23cba0">DesignerMotionTriggerRuntime</span>subscribes automatically to interaction events:</p>
+<p data-content="content_1c0329392e"><span class="mono" data-content="content_7c5b23cba0">StudioMotionTriggerRuntime</span>subscribes automatically to interaction events:</p>
 <ul class="feature-list">
 <li data-content="content_7e65401dec">Click</li><li data-content="content_0332893d4e">Hover Enter</li><li data-content="content_5cb7e341cf">Hover Exit</li>
 <li data-content="content_bdad99c77c">Pointer Down</li><li data-content="content_b44888d02a">Pointer Up</li><li data-content="content_1f008f39e7">Selected</li><li data-content="content_e6904e8489">Deselected</li>
 </ul>
-<p data-content="content_70c7a6b7b9">Screen Enter, Screen Exit, and state-change triggers are<strong data-content="content_7ccb832ddd">not</strong> automatic. The owning code calls <span class="mono" data-content="content_bd38e92dca">Enter</span>, <span class="mono" data-content="content_fd198a446a">Exit</span>, or <span class="mono" data-content="content_9fc402eb76">Notify</span> at the right moment. If an entrance animation authored in Designer never plays, this is almost always why.</p>
+<p data-content="content_70c7a6b7b9">Screen Enter, Screen Exit, and state-change triggers are<strong data-content="content_7ccb832ddd">not</strong> automatic. The owning code calls <span class="mono" data-content="content_bd38e92dca">Enter</span>, <span class="mono" data-content="content_fd198a446a">Exit</span>, or <span class="mono" data-content="content_9fc402eb76">Notify</span> at the right moment. If an entrance animation authored in Studio never plays, this is almost always why.</p>
 <p data-content="content_7313ff7ff1">Reduced-motion selection and the player factory are injectable dependencies, so a project can respect an accessibility setting by supplying its own selection rather than editing clips.</p>
 <h2 data-content="content_67d8889b48" id="play">Playing a clip from code</h2>
 <pre class="code"><b data-content="content_465a0f170c">await</b> NexUIApp.Manager.<b data-content="content_430f50c03c">PlayMotionClipAsync</b>(<span data-content="content_aa4421a960">"Inventory"</span>, clip);</pre>
@@ -122,7 +122,7 @@
 <p class="note" data-content="content_6b320f1b9d">Motion Graph and the motion state machine are<span class="status is-planned" data-content="content_223a6b039b">Experimental</span>, and the legacy Motion Graph is <span class="status is-progress" data-content="content_304932d72b">Partial</span>. Clip-based motion is the supported path today. Full list on <a data-i18n="featureStatus" href="docs-designer-feature-status.html">Feature status</a>.</p>
 </article>
 <div class="doc-nextprev">
-<a href="docs-designer-interface.html"><small data-i18n="prev">Previous</small><strong data-content="content_682475b8bc">Designer window</strong></a>
+<a href="docs-designer-interface.html"><small data-i18n="prev">Previous</small><strong data-content="content_682475b8bc">Studio window</strong></a>
 <a class="is-next" href="docs-designer-feature-status.html"><small data-i18n="next">Next</small><strong data-i18n="featureStatus">Feature status</strong></a>
 </div>
 </div>
@@ -139,7 +139,7 @@
 </div>
 <div class="footer-grid">
 <div class="footer-statement"><p data-content="content_266029f5da">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_c264c8133b" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
-<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_22608a7a06" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_85bc8e0fda" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_9d623ce76e" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_22608a7a06" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_85bc8e0fda" href="products-nexui-designer.html">NexUI Studio</a></li><li><a data-content="content_9d623ce76e" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_973a4a33d3" href="community.html">Discord</a></li><li><a data-content="content_908e9fafd2" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
 <div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
 </div>
@@ -149,4 +149,4 @@
 <span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
 </div>
 </div>
-</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="content/korean-overrides.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

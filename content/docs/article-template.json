@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "replace-with-document-id",
+  "updated": "2026-07-31",
+  "title": {
+    "en": "Document title",
+    "ko": "문서 제목"
+  },
+  "summary": {
+    "en": "One-sentence summary.",
+    "ko": "한 문장 요약입니다."
+  },
+  "tags": ["Tag"],
+  "content": {
+    "en": [
+      { "type": "paragraph", "text": "Paragraph text." },
+      { "type": "heading", "level": 2, "id": "section-id", "text": "Section heading" },
+      { "type": "list", "items": ["First item", "Second item"] },
+      { "type": "code", "language": "csharp", "code": "Debug.Log(\"Hello NexUI\");" },
+      { "type": "callout", "tone": "info", "title": "Note", "text": "Callout text." }
+    ],
+    "ko": [
+      { "type": "paragraph", "text": "본문 내용입니다." }
+    ]
+  }
+}
