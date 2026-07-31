@@ -1,148 +1,160 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The NexUI Designer window: global toolbar, layers, components, assets, canvas, inspector, bottom drawer, command palette, Beginner and Pro modes, and the full shortcut table."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="Designer window - NexUI Designer | Nex EngineWorks"><meta property="og:description" content="Panels, modes, command palette, and every keyboard shortcut."><meta property="og:type" content="article">
-<title>Designer window - NexUI Designer | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="docs-nexui-designer.html" data-i18n="navDocs"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="The NexUI Designer window: global toolbar, layers, components, assets, canvas, inspector, bottom drawer, command palette, Beginner and Pro modes, and the full shortcut table." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Designer window - NexUI Designer | Nex EngineWorks" property="og:title"/><meta content="Panels, modes, command palette, and every keyboard shortcut." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_444e75e8a4">Designer window - NexUI Designer | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_f5b38ff3ec" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_98cb278967">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_ae0bc7e642">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_5fcdd8290e" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_119be1aa89">Nex</strong><span data-content="content_8825821c49">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_daceaab3aa">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_e58218ecd1" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_6478285221"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_9cc77f0501" id="languageSelect">
+<option data-content="content_426b986688" value="en">English</option><option data-content="content_21887ea62c" value="ko">한국어</option><option data-content="content_8f3dc38296" value="ja">日本語</option>
+<option data-content="content_d3a773f6cf" value="zh-CN">简体中文</option><option data-content="content_961cb229ea" value="zh-TW">繁體中文</option><option data-content="content_2f4525bcbb" value="es">Español</option>
+<option data-content="content_00ea053aba" value="fr">Français</option><option data-content="content_ec43a436c0" value="de">Deutsch</option><option data-content="content_8b1930f774" value="pt-BR">Português</option><option data-content="content_46ee620e5b" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_dcfc8e1c33" data-content-title="content_677c50da53" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-nexui-designer.html">NexUI Designer</a></li><li>Designer window</li></ol>
-  <h1 style="font-size:clamp(34px,4.6vw,54px)">Designer window</h1>
-  <p class="page-lead" style="margin-top:16px">One editor window holds the whole authoring loop: pick a screen, place elements, bind them, check them against a scenario, validate, and save.</p>
-  <div class="tags" style="margin-top:18px"><span class="tag mono">Tools &gt; NexUI &gt; Designer</span></div>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_4d2ab9f639" href="docs-nexui-designer.html">NexUI Designer</a></li><li data-content="content_b75bba186b">Designer window</li></ol>
+<h1 data-content="content_b75bba186b" style="font-size:clamp(34px,4.6vw,54px)">Designer window</h1>
+<p class="page-lead" data-content="content_8fa7f4c8f6" style="margin-top:16px">One editor window holds the whole authoring loop: pick a screen, place elements, bind them, check them against a scenario, validate, and save.</p>
+<div class="tags" style="margin-top:18px"><span class="tag mono" data-content="content_5f7b834346">Tools &gt; NexUI &gt; Designer</span></div>
 </div></section>
-
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="NexUI Designer documentation">
-    <a href="docs-nexui-designer.html" data-i18n="contents"></a>
-    <a href="docs-designer-interface.html" style="color:var(--text);background:rgba(255,255,255,.05)">Designer window</a>
-    <a href="docs-designer-binding.html">Binding and motion</a>
-    <a href="docs-designer-feature-status.html">Feature status</a>
-    <a href="docs-core-installation.html">Core: installation</a>
-    <a href="docs-core-quick-start.html">Core: quick start</a>
-  </aside>
-
-  <div class="docs-main">
-    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
-      <li><a href="#open">Opening the window</a></li>
-      <li><a href="#panels">Panels</a></li>
-      <li><a href="#modes">Beginner and Pro</a></li>
-      <li><a href="#palette">Command palette</a></li>
-      <li><a href="#detached">Detached panels</a></li>
-      <li><a href="#workflow">The authoring loop</a></li>
-      <li><a href="#shortcuts">Shortcuts</a></li>
-    </ul></nav>
-
-    <article class="prose" style="max-width:none">
-      <h2 id="open">Opening the window</h2>
-      <p><span class="mono">Tools &gt; NexUI &gt; Designer</span>. The window docks like any Unity <span class="mono">EditorWindow</span>, so it can be tabbed next to the Scene view or floated on a second monitor. Layouts persist with the editor layout, not with the project.</p>
-
-      <h2 id="panels">Panels</h2>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Area</th><th>What it holds</th></tr></thead><tbody>
-        <tr><td>Global Toolbar</td><td>Screen selection, backend status, Beginner/Pro switch, and the Preview, Validation, and Save actions</td></tr>
-        <tr><td>Left Sidebar — Layers</td><td>Structure navigation for the current screen</td></tr>
-        <tr><td>Left Sidebar — Components</td><td>Element palette for adding content</td></tr>
-        <tr><td>Left Sidebar — Assets</td><td>Project asset browsing, with drag and drop onto the canvas <span class="status is-progress">Beta</span></td></tr>
-        <tr><td>Canvas Toolbar</td><td>Selection tools, preview display options, and the Layout and Transition tools</td></tr>
-        <tr><td>Canvas</td><td>Selecting, positioning, and resizing elements</td></tr>
-        <tr><td>Right Inspector</td><td>Property search across all properties, workflow filters, collapsible sections</td></tr>
-        <tr><td>Bottom Drawer</td><td>Validation, History, Screen Graph, and Preview Log tabs</td></tr>
-      </tbody></table></div>
-      <p>The Inspector is unified: rather than a different layout per element type, it shows one searchable property set with sections that fold away. The property search is the fastest route to a field you cannot find by eye.</p>
-
-      <h2 id="modes">Beginner and Pro</h2>
-      <p>The mode switch in the Global Toolbar changes how much the Inspector exposes.</p>
-      <ul class="feature-list">
-        <li><strong>Beginner</strong> — the creation essentials, nothing else</li>
-        <li><strong>Pro</strong> — adds Constraints, Theme, Policy, and Capability settings</li>
-      </ul>
-      <p>Mode is a view filter, not a permission system. Switching to Beginner hides Pro sections; it does not remove values already set in them.</p>
-
-      <h2 id="palette">Command palette</h2>
-      <p><span class="mono">Ctrl/Cmd+K</span> or <span class="mono">Ctrl/Cmd+Shift+P</span> — both open the same palette. Type to search commands rather than hunting through toolbars. Worth learning early, because it reaches actions that have no button.</p>
-
-      <h2 id="detached">Detached panels</h2>
-      <p><span class="mono">Tools &gt; NexUI &gt; Panels</span> opens Hierarchy, Library, and Project Assets as <em>separate</em> windows. They do not dock inside Designer — they are standalone editor windows, useful on a second display when the main window is already crowded.</p>
-
-      <h2 id="workflow">The authoring loop</h2>
-      <ol class="flow">
-        <li><strong>New screen</strong><span>The Global Toolbar's new-screen action creates the Screen Definition, the Designer Metadata, and the backend asset together. <span class="status is-progress">Beta</span></span></li>
-        <li><strong>Place elements</strong><span>Add from Components, arrange on the canvas, organise in Layers.</span></li>
-        <li><strong>Bind</strong><span>Set text, value, visibility, class, and command keys on the elements that need them.</span></li>
-        <li><strong>Apply a transition preset</strong><span>Generates a Motion Clip asset from the Canvas Toolbar. <span class="status is-progress">Beta</span></span></li>
-        <li><strong>Check with a Scenario</strong><span>The Scenario field applies mock data to the current screen immediately, so states can be reviewed without entering Play Mode.</span></li>
-        <li><strong>Validate and fix</strong><span>The Validation tab reports problems; auto-fix handles a subset. <span class="status is-progress">Beta</span></span></li>
-        <li><strong>Save and publish</strong><span>Writes the metadata and the backend asset.</span></li>
-        <li><strong>Test in Play Mode</strong><span>Keys only do something once state and handlers exist in code.</span></li>
-      </ol>
-      <p class="note">Step 8 is the one that catches people. Designer stores identifiers; behaviour lives in <span class="mono">UIStateStore</span> and <span class="mono">UIActionResolver</span>. See <a href="docs-core-state-binding.html">State and binding</a>.</p>
-
-      <h2 id="shortcuts">Shortcuts</h2>
-      <p><span class="mono">Ctrl+S</span> in the Designer window saves the Designer document and is handled separately from Unity's project-wide save.</p>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Shortcut</th><th>Action</th><th>Context</th></tr></thead><tbody>
-        <tr><td><span class="mono">Ctrl+S</span></td><td>Save</td><td>Designer window</td></tr>
-        <tr><td><span class="mono">Ctrl+K</span>, <span class="mono">Ctrl+Shift+P</span></td><td>Command palette</td><td>Designer shell</td></tr>
-        <tr><td><span class="mono">Ctrl+A</span></td><td>Select all metadata elements</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Escape</span></td><td>Deselect, or end a rename</td><td>Canvas, palette</td></tr>
-        <tr><td><span class="mono">Delete</span>, <span class="mono">Backspace</span></td><td>Delete element, or selected keyframes</td><td>Canvas, timeline</td></tr>
-        <tr><td><span class="mono">Ctrl+D</span> / <span class="mono">Ctrl+C</span> / <span class="mono">Ctrl+V</span></td><td>Duplicate, copy, paste</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Ctrl+G</span>, <span class="mono">Ctrl+Shift+G</span></td><td>Group, ungroup</td><td>Canvas</td></tr>
-        <tr><td>Arrow keys, <span class="mono">Shift</span>+arrows</td><td>Move by 1 or 10 units</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Ctrl+]</span>, <span class="mono">Ctrl+[</span></td><td>Bring forward, send back in sibling order</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Ctrl+Shift+]</span>, <span class="mono">Ctrl+Shift+[</span></td><td>Bring to front, send to back</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Alt+H</span>, <span class="mono">Alt+V</span></td><td>Distribute horizontally, vertically</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Alt+L</span> / <span class="mono">Alt+C</span> / <span class="mono">Alt+R</span></td><td>Align left, centre, right</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Alt+T</span> / <span class="mono">Alt+M</span> / <span class="mono">Alt+B</span></td><td>Align top, middle, bottom</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">F</span></td><td>Frame selection</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Space</span> + drag</td><td>Pan, keeping the current tool and selection</td><td>Canvas</td></tr>
-        <tr><td>Middle-click drag</td><td>Pan</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Ctrl/Cmd</span> + scroll</td><td>Zoom, anchored at the cursor</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Alt</span> + click a guide</td><td>Delete that guide — drag from the ruler to add one</td><td>Canvas</td></tr>
-        <tr><td><span class="mono">Shift</span> + click</td><td>Range select</td><td>Canvas, Layers, timeline</td></tr>
-        <tr><td><span class="mono">Ctrl/Cmd</span> + click</td><td>Toggle one item in the selection</td><td>Canvas, Layers, timeline</td></tr>
-      </tbody></table></div>
-      <p>Alignment and distribution are on <span class="mono">Alt</span> rather than <span class="mono">Ctrl</span> because <span class="mono">Ctrl</span> combinations are reserved for the document and ordering commands. Zoom anchors on the cursor, so point at what you want to keep in view before scrolling.</p>
-    </article>
-
-    <div class="doc-nextprev">
-      <a href="docs-nexui-designer.html"><small data-i18n="prev">Previous</small><strong data-i18n="contents">Contents</strong></a>
-      <a class="is-next" href="docs-designer-binding.html"><small data-i18n="next">Next</small><strong>Binding and motion</strong></a>
-    </div>
-  </div>
+<aside aria-label="NexUI Designer documentation" class="docs-sidebar" data-content-aria-label="content_b36d41a7cb">
+<a data-i18n="contents" href="docs-nexui-designer.html"></a>
+<a data-content="content_b75bba186b" href="docs-designer-interface.html" style="color:var(--text);background:rgba(255,255,255,.05)">Designer window</a>
+<a data-content="content_078487342c" href="docs-designer-binding.html">Binding and motion</a>
+<a data-i18n="featureStatus" href="docs-designer-feature-status.html">Feature status</a>
+<a data-content="content_5b7ceca9d2" href="docs-core-installation.html">Core: installation</a>
+<a data-content="content_5497df4468" href="docs-core-quick-start.html">Core: quick start</a>
+</aside>
+<div class="docs-main">
+<nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+<li><a data-content="content_1996b33abb" href="#open">Opening the window</a></li>
+<li><a data-content="content_f62d88b6db" href="#panels">Panels</a></li>
+<li><a data-content="content_d5ef3d8406" href="#modes">Beginner and Pro</a></li>
+<li><a data-content="content_1bdf08010e" href="#palette">Command palette</a></li>
+<li><a data-content="content_89e02024ca" href="#detached">Detached panels</a></li>
+<li><a data-content="content_a28a3b1d6a" href="#workflow">The authoring loop</a></li>
+<li><a data-content="content_bae1ef7c10" href="#shortcuts">Shortcuts</a></li>
+</ul></nav>
+<article class="prose" style="max-width:none">
+<h2 data-content="content_1996b33abb" id="open">Opening the window</h2>
+<p data-content="content_cff5492e2e"><span class="mono" data-content="content_5f7b834346">Tools &gt; NexUI &gt; Designer</span>. The window docks like any Unity<span class="mono" data-content="content_dcb6e96d26">EditorWindow</span>, so it can be tabbed next to the Scene view or floated on a second monitor. Layouts persist with the editor layout, not with the project.</p>
+<h2 data-content="content_f62d88b6db" id="panels">Panels</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_0432100497">Area</th><th data-content="content_d35df9d90a">What it holds</th></tr></thead><tbody>
+<tr><td data-content="content_97f051e718">Global Toolbar</td><td data-content="content_2829e63bce">Screen selection, backend status, Beginner/Pro switch, and the Preview, Validation, and Save actions</td></tr>
+<tr><td data-content="content_84ca29d418">Left Sidebar — Layers</td><td data-content="content_a841c63cca">Structure navigation for the current screen</td></tr>
+<tr><td data-content="content_957170cde8">Left Sidebar — Components</td><td data-content="content_130638e9d9">Element palette for adding content</td></tr>
+<tr><td data-content="content_696d2d6ad6">Left Sidebar — Assets</td><td data-content="content_2e1c62b758">Project asset browsing, with drag and drop onto the canvas<span class="status is-progress" data-content="content_26ad530049">Beta</span></td></tr>
+<tr><td data-content="content_14b44df92d">Canvas Toolbar</td><td data-content="content_40295a614f">Selection tools, preview display options, and the Layout and Transition tools</td></tr>
+<tr><td data-content="content_36f3071fd5">Canvas</td><td data-content="content_3dba2a20bd">Selecting, positioning, and resizing elements</td></tr>
+<tr><td data-content="content_2a7d623a8c">Right Inspector</td><td data-content="content_f69e2f5769">Property search across all properties, workflow filters, collapsible sections</td></tr>
+<tr><td data-content="content_618214a680">Bottom Drawer</td><td data-content="content_1e56959ff8">Validation, History, Screen Graph, and Preview Log tabs</td></tr>
+</tbody></table></div>
+<p data-content="content_5a9cfadd2b">The Inspector is unified: rather than a different layout per element type, it shows one searchable property set with sections that fold away. The property search is the fastest route to a field you cannot find by eye.</p>
+<h2 data-content="content_d5ef3d8406" id="modes">Beginner and Pro</h2>
+<p data-content="content_5565820fb4">The mode switch in the Global Toolbar changes how much the Inspector exposes.</p>
+<ul class="feature-list">
+<li data-content="content_7030b0b617"><strong data-content="content_5a91d366f2">Beginner</strong>— the creation essentials, nothing else</li>
+<li data-content="content_8ab6c3aed8"><strong data-content="content_53701692e0">Pro</strong>— adds Constraints, Theme, Policy, and Capability settings</li>
+</ul>
+<p data-content="content_e3bbc76ef4">Mode is a view filter, not a permission system. Switching to Beginner hides Pro sections; it does not remove values already set in them.</p>
+<h2 data-content="content_1bdf08010e" id="palette">Command palette</h2>
+<p data-content="content_155bd9e0ad"><span class="mono" data-content="content_27aece2e22">Ctrl/Cmd+K</span>or<span class="mono" data-content="content_fb3ee5cf02">Ctrl/Cmd+Shift+P</span> — both open the same palette. Type to search commands rather than hunting through toolbars. Worth learning early, because it reaches actions that have no button.</p>
+<h2 data-content="content_89e02024ca" id="detached">Detached panels</h2>
+<p data-content="content_a41804f7b7"><span class="mono" data-content="content_4570eea4ff">Tools &gt; NexUI &gt; Panels</span>opens Hierarchy, Library, and Project Assets as<em data-content="content_65a0096755">separate</em> windows. They do not dock inside Designer — they are standalone editor windows, useful on a second display when the main window is already crowded.</p>
+<h2 data-content="content_a28a3b1d6a" id="workflow">The authoring loop</h2>
+<ol class="flow">
+<li><strong data-content="content_5e1f9f36af">New screen</strong><span data-content="content_b759cd8859">The Global Toolbar's new-screen action creates the Screen Definition, the Designer Metadata, and the backend asset together.<span class="status is-progress" data-content="content_26ad530049">Beta</span></span></li>
+<li><strong data-content="content_1deda70347">Place elements</strong><span data-content="content_81771bd263">Add from Components, arrange on the canvas, organise in Layers.</span></li>
+<li><strong data-content="content_ee5ce06b81">Bind</strong><span data-content="content_fa19bf0da7">Set text, value, visibility, class, and command keys on the elements that need them.</span></li>
+<li><strong data-content="content_f80e172251">Apply a transition preset</strong><span data-content="content_5caf51d61d">Generates a Motion Clip asset from the Canvas Toolbar.<span class="status is-progress" data-content="content_26ad530049">Beta</span></span></li>
+<li><strong data-content="content_bba1464b34">Check with a Scenario</strong><span data-content="content_e9a89920bb">The Scenario field applies mock data to the current screen immediately, so states can be reviewed without entering Play Mode.</span></li>
+<li><strong data-content="content_2eb775e6c6">Validate and fix</strong><span data-content="content_ec44af4e23">The Validation tab reports problems; auto-fix handles a subset.<span class="status is-progress" data-content="content_26ad530049">Beta</span></span></li>
+<li><strong data-content="content_189b32d7b3">Save and publish</strong><span data-content="content_5954c1c73d">Writes the metadata and the backend asset.</span></li>
+<li><strong data-content="content_53ebbd3f35">Test in Play Mode</strong><span data-content="content_27a0d05bfa">Keys only do something once state and handlers exist in code.</span></li>
+</ol>
+<p class="note" data-content="content_e72983b0db">Step 8 is the one that catches people. Designer stores identifiers; behaviour lives in<span class="mono" data-content="content_0e2e3dfab9">UIStateStore</span> and <span class="mono" data-content="content_c667200353">UIActionResolver</span>. See <a data-i18n="stateBinding" href="docs-core-state-binding.html">State and binding</a>.</p>
+<h2 data-content="content_bae1ef7c10" id="shortcuts">Shortcuts</h2>
+<p data-content="content_b4560e937a"><span class="mono" data-content="content_0c02bc1411">Ctrl+S</span>in the Designer window saves the Designer document and is handled separately from Unity's project-wide save.</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_7aecb6488f">Shortcut</th><th data-content="content_3572e7e5c7">Action</th><th data-content="content_276617c8fd">Context</th></tr></thead><tbody>
+<tr><td><span class="mono" data-content="content_0c02bc1411">Ctrl+S</span></td><td data-content="content_edffeae298">Save</td><td data-content="content_b75bba186b">Designer window</td></tr>
+<tr><td data-content="content_9c9be1d7d6"><span class="mono" data-content="content_945f959b5c">Ctrl+K</span>,<span class="mono" data-content="content_61d5539224">Ctrl+Shift+P</span></td><td data-content="content_1bdf08010e">Command palette</td><td data-content="content_aa79a73b89">Designer shell</td></tr>
+<tr><td><span class="mono" data-content="content_ea7e09a3c9">Ctrl+A</span></td><td data-content="content_4fc8a69bcc">Select all metadata elements</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td><span class="mono" data-content="content_3f42046f2c">Escape</span></td><td data-content="content_13120ff19c">Deselect, or end a rename</td><td data-content="content_656af2ec83">Canvas, palette</td></tr>
+<tr><td data-content="content_9c9be1d7d6"><span class="mono" data-content="content_e67965e632">Delete</span>,<span class="mono" data-content="content_d3020d251d">Backspace</span></td><td data-content="content_a1038b4ed8">Delete element, or selected keyframes</td><td data-content="content_1f3de91e36">Canvas, timeline</td></tr>
+<tr><td><span class="mono" data-content="content_cefc152cbe">Ctrl+D</span> / <span class="mono" data-content="content_5fd5cfc573">Ctrl+C</span> / <span class="mono" data-content="content_58a2b2b422">Ctrl+V</span></td><td data-content="content_ce43c7a8b3">Duplicate, copy, paste</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_9c9be1d7d6"><span class="mono" data-content="content_886a41bb0e">Ctrl+G</span>,<span class="mono" data-content="content_9395769bdb">Ctrl+Shift+G</span></td><td data-content="content_8df2b6a12c">Group, ungroup</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_2af83bf34c">Arrow keys,<span class="mono" data-content="content_d538af18da">Shift</span>+arrows</td><td data-content="content_1cdd0c7acd">Move by 1 or 10 units</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_9c9be1d7d6"><span class="mono" data-content="content_69f1131ca1">Ctrl+]</span>,<span class="mono" data-content="content_95cb3fe629">Ctrl+[</span></td><td data-content="content_b7050c2951">Bring forward, send back in sibling order</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_9c9be1d7d6"><span class="mono" data-content="content_dcf04e1fa4">Ctrl+Shift+]</span>,<span class="mono" data-content="content_45c4e08d0a">Ctrl+Shift+[</span></td><td data-content="content_5ff18b210a">Bring to front, send to back</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_9c9be1d7d6"><span class="mono" data-content="content_6b89386815">Alt+H</span>,<span class="mono" data-content="content_27c523e64f">Alt+V</span></td><td data-content="content_8599fac86e">Distribute horizontally, vertically</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td><span class="mono" data-content="content_46dc0fd65b">Alt+L</span> / <span class="mono" data-content="content_5479b334d7">Alt+C</span> / <span class="mono" data-content="content_d41f429349">Alt+R</span></td><td data-content="content_45e023356a">Align left, centre, right</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td><span class="mono" data-content="content_20ccfb0140">Alt+T</span> / <span class="mono" data-content="content_4e0eafb22c">Alt+M</span> / <span class="mono" data-content="content_76d38e5623">Alt+B</span></td><td data-content="content_2e97673a6d">Align top, middle, bottom</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td><span class="mono" data-content="content_fd40edbb92">F</span></td><td data-content="content_7701ab3ea4">Frame selection</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_4f6b0570ce"><span class="mono" data-content="content_209757c8a3">Space</span>+ drag</td><td data-content="content_018acd424d">Pan, keeping the current tool and selection</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_b80e9d9137">Middle-click drag</td><td data-content="content_47629a28bf">Pan</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_705a3c085e"><span class="mono" data-content="content_4c5c29f0b8">Ctrl/Cmd</span>+ scroll</td><td data-content="content_c6f916b74d">Zoom, anchored at the cursor</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_ff8c0e1f8e"><span class="mono" data-content="content_90871bd764">Alt</span>+ click a guide</td><td data-content="content_69f7285de7">Delete that guide — drag from the ruler to add one</td><td data-content="content_36f3071fd5">Canvas</td></tr>
+<tr><td data-content="content_f5b22aaf87"><span class="mono" data-content="content_d538af18da">Shift</span>+ click</td><td data-content="content_7955de4ec8">Range select</td><td data-content="content_8a3014be86">Canvas, Layers, timeline</td></tr>
+<tr><td data-content="content_f5b22aaf87"><span class="mono" data-content="content_4c5c29f0b8">Ctrl/Cmd</span>+ click</td><td data-content="content_b80a82478a">Toggle one item in the selection</td><td data-content="content_8a3014be86">Canvas, Layers, timeline</td></tr>
+</tbody></table></div>
+<p data-content="content_18b1047e1f">Alignment and distribution are on<span class="mono" data-content="content_90871bd764">Alt</span> rather than <span class="mono" data-content="content_f538e8b9d0">Ctrl</span> because <span class="mono" data-content="content_f538e8b9d0">Ctrl</span> combinations are reserved for the document and ordering commands. Zoom anchors on the cursor, so point at what you want to keep in view before scrolling.</p>
+</article>
+<div class="doc-nextprev">
+<a href="docs-nexui-designer.html"><small data-i18n="prev">Previous</small><strong data-i18n="contents">Contents</strong></a>
+<a class="is-next" href="docs-designer-binding.html"><small data-i18n="next">Next</small><strong data-content="content_078487342c">Binding and motion</strong></a>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_119be1aa89">Nex</strong><span data-content="content_8825821c49">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_95d9338e2e">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_98cb278967" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_062a43caa6" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_4d2ab9f639" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_b3842909d5" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_ae0bc7e642" href="community.html">Discord</a></li><li><a data-content="content_29094fdf1d" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

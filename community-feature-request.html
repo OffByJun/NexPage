@@ -1,70 +1,89 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Suggest improvements and new workflows for Nex EngineWorks tools."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="Feature Request | Nex EngineWorks"><meta property="og:description" content="Suggest improvements and new workflows for Nex EngineWorks tools."><meta property="og:type" content="website">
-<title>Feature Request | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="community">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" class="active" data-i18n="navCommunity"></a><a href="docs.html" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="#form" data-i18n="openForm"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Suggest improvements and new workflows for Nex EngineWorks tools." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Feature Request | Nex EngineWorks" property="og:title"/><meta content="Suggest improvements and new workflows for Nex EngineWorks tools." property="og:description"/><meta content="website" property="og:type"/>
+<title data-content="content_8dd0552ae1">Feature Request | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="community page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_76c6fbdf66" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_8b240483b3">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_bf5cc8740d">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_7f2c5187d6" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_4236c8cb9a">Nex</strong><span data-content="content_8583b06c9f">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_bc62d94a88">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_8afd6315cc" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_bacecb7fff"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a class="active" data-i18n="navCommunity" href="community.html">Community</a><a data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_be09bdb807" id="languageSelect">
+<option data-content="content_8b2c078d3d" value="en">English</option><option data-content="content_65ff4cb846" value="ko">한국어</option><option data-content="content_e4f6184646" value="ja">日本語</option>
+<option data-content="content_bc505f7845" value="zh-CN">简体中文</option><option data-content="content_596835a0f5" value="zh-TW">繁體中文</option><option data-content="content_8036bc5b5e" value="es">Español</option>
+<option data-content="content_d113ba5514" value="fr">Français</option><option data-content="content_c39f6aec4c" value="de">Deutsch</option><option data-content="content_cd40a149e8" value="pt-BR">Português</option><option data-content="content_b66cf41e11" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_ec12555fa7" data-content-title="content_e758516b50" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="community.html" data-i18n="navCommunity"></a></li><li data-i18n="featureTitle"></li></ol>
-  <div class="page-hero-grid"><div><p class="kicker" data-i18n="featureBadge"></p><h1 data-i18n="featurePageTitle"></h1></div><p class="page-lead" data-i18n="featurePageCopy"></p></div>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navCommunity" href="community.html"></a></li><li data-i18n="featureTitle"></li></ol>
+<div class="page-hero-grid"><div><p class="kicker" data-i18n="featureBadge"></p><h1 data-i18n="featurePageTitle"></h1></div><p class="page-lead" data-i18n="featurePageCopy"></p></div>
 </div></section>
-
 <section><div class="shell split">
-  <div class="sticky"><p class="kicker" data-i18n="featureFieldsTitle"></p><h2 data-i18n="featureWhyTitle"></h2><p class="section-copy" style="margin-top:18px" data-i18n="featureWhyCopy"></p></div>
-  <div>
-    <ul class="checklist">
-      <li>Target product</li><li>The feature you need</li><li>The task that is awkward today</li>
-      <li>The workflow you want instead</li><li>A real use case</li><li>Any workaround you use now</li>
-      <li>How important it is to you</li><li>Related images or video</li>
-    </ul>
-    <div id="form" class="actions"><a class="button button-primary" href="#" data-placeholder-form data-i18n="openForm"></a><a class="button button-discord" href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer" data-i18n="joinDiscord"></a></div>
-    <p class="note" style="margin-top:20px">The form link is not published yet. Until then, post your suggestion in the Discord feature channel.</p>
-  </div>
+<div class="sticky"><p class="kicker" data-i18n="featureFieldsTitle"></p><h2 data-i18n="featureWhyTitle"></h2><p class="section-copy" data-i18n="featureWhyCopy" style="margin-top:18px"></p></div>
+<div>
+<ul class="checklist">
+<li data-content="content_56752e08de">Target product</li><li data-content="content_5464a5e66a">The feature you need</li><li data-content="content_64129502c7">The task that is awkward today</li>
+<li data-content="content_603c3aa4b6">The workflow you want instead</li><li data-content="content_22578d734b">A real use case</li><li data-content="content_155b4ca610">Any workaround you use now</li>
+<li data-content="content_5b96403ce1">How important it is to you</li><li data-content="content_47b0c17791">Related images or video</li>
+</ul>
+<div class="actions" id="form"><a class="button button-primary magnetic" data-i18n="openForm" data-placeholder-form="" href="#"></a><a class="button button-discord magnetic" data-i18n="joinDiscord" href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank"></a></div>
+<p class="note" data-content="content_ac6a4f812e" style="margin-top:20px">The form link is not published yet. Until then, post your suggestion in the Discord feature channel.</p>
+</div>
 </div></section>
-
 <section><div class="shell grid-2">
-  <article class="card"><h3 data-i18n="bugTitle"></h3><p data-i18n="bugCopy"></p><div class="actions"><a class="button button-secondary" href="community-bug-report.html" data-i18n="bugCta"></a></div></article>
-  <article class="card"><h3 data-i18n="worldStatusTitle"></h3><p data-i18n="worldStatusCopy"></p><div class="actions"><a class="button button-secondary" href="products-worldbuilder.html">WorldBuilder</a></div></article>
+<article class="card"><h3 data-i18n="bugTitle"></h3><p data-i18n="bugCopy"></p><div class="actions"><a class="button button-secondary magnetic" data-i18n="bugCta" href="community-bug-report.html"></a></div></article>
+<article class="card"><h3 data-i18n="worldStatusTitle"></h3><p data-i18n="worldStatusCopy"></p><div class="actions"><a class="button button-secondary magnetic" data-content="content_36e46ad13d" href="products-worldbuilder.html">WorldBuilder</a></div></article>
 </div></section>
-
 <section><div class="shell"><div class="cta-band">
-  <div><h2 data-i18n="communityCtaTitle"></h2><p class="section-copy" data-i18n="communityCtaCopy"></p></div>
-  <a class="button button-discord" href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer" data-i18n="joinDiscord"></a>
+<div><h2 data-i18n="communityCtaTitle"></h2><p class="section-copy" data-i18n="communityCtaCopy"></p></div>
+<a class="button button-discord magnetic" data-i18n="joinDiscord" href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank"></a>
 </div></div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_4236c8cb9a">Nex</strong><span data-content="content_8583b06c9f">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_31fb7ee76f">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_8b240483b3" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_62c03a687d" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_2adfd25db1" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_36e46ad13d" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_bf5cc8740d" href="community.html">Discord</a></li><li><a data-content="content_00317333fc" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

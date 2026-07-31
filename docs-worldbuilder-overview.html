@@ -1,131 +1,142 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="WorldBuilder overview: terrain and voxel painting, biomes, environment zones, spawn tools, utilities, and the extension tool set."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="Overview - WorldBuilder | Nex EngineWorks"><meta property="og:description" content="Modules, workflow, and status for the world production toolkit."><meta property="og:type" content="article">
-<title>Overview - WorldBuilder | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="products-worldbuilder.html" data-i18n="learnMore"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="WorldBuilder overview: terrain and voxel painting, biomes, environment zones, spawn tools, utilities, and the extension tool set." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Overview - WorldBuilder | Nex EngineWorks" property="og:title"/><meta content="Modules, workflow, and status for the world production toolkit." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_174b48372f">Overview - WorldBuilder | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_fe9e84f54b" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_3c6db1daed">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_073aef1dd1">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_049582e480" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_d51230843b">Nex</strong><span data-content="content_02fd90bb91">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_b2b60d3dab">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_571ef5e78e" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_1dc3bff2f2"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_59fda70c57" id="languageSelect">
+<option data-content="content_c82770cec1" value="en">English</option><option data-content="content_56a2e7f4b4" value="ko">한국어</option><option data-content="content_755f8f06d0" value="ja">日本語</option>
+<option data-content="content_12c2d38f28" value="zh-CN">简体中文</option><option data-content="content_37fd207da6" value="zh-TW">繁體中文</option><option data-content="content_1e4213eaa2" value="es">Español</option>
+<option data-content="content_df6c87f4d0" value="fr">Français</option><option data-content="content_77f9b29356" value="de">Deutsch</option><option data-content="content_1ad28e2080" value="pt-BR">Português</option><option data-content="content_60d459c26d" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_4a3fb6eb33" data-content-title="content_9808b8bedc" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-worldbuilder.html">WorldBuilder</a></li><li>Overview</li></ol>
-  <h1 style="font-size:clamp(34px,4.6vw,54px)">WorldBuilder overview</h1>
-  <p class="page-lead" style="margin-top:16px">A Unity Editor framework for building large worlds: terrain editing, biome management, spawn configuration, environment zones, and utilities in one workflow instead of a folder of unrelated scripts.</p>
-  <div class="tags" style="margin-top:18px"><span class="status is-progress" data-i18n="inDevelopment"></span></div>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_33768539e9" href="docs-worldbuilder.html">WorldBuilder</a></li><li data-i18n="overview">Overview</li></ol>
+<h1 data-content="content_6503852795" style="font-size:clamp(34px,4.6vw,54px)">WorldBuilder overview</h1>
+<p class="page-lead" data-content="content_61c079cce7" style="margin-top:16px">A Unity Editor framework for building large worlds: terrain editing, biome management, spawn configuration, environment zones, and utilities in one workflow instead of a folder of unrelated scripts.</p>
+<div class="tags" style="margin-top:18px"><span class="status is-progress" data-i18n="inDevelopment"></span></div>
 </div></section>
-
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="WorldBuilder documentation">
-    <a href="docs-worldbuilder.html" data-i18n="contents"></a>
-    <a href="docs-worldbuilder-overview.html" style="color:var(--text);background:rgba(255,255,255,.05)">Overview</a>
-    <a href="products-worldbuilder.html" data-i18n="learnMore"></a>
-    <a href="community-feature-request.html" data-i18n="featureTitle"></a>
-    <a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a>
-  </aside>
-
-  <div class="docs-main">
-    <p class="note" style="margin-bottom:26px"><strong>Under active development.</strong> APIs and features may change without notice. Treat everything below as the current shape of the tool, not a stable contract.</p>
-
-    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
-      <li><a href="#layout">Package layout</a></li>
-      <li><a href="#editing">World editing</a></li>
-      <li><a href="#environment">Environment system</a></li>
-      <li><a href="#gameplay">Gameplay tools</a></li>
-      <li><a href="#utilities">Utilities</a></li>
-      <li><a href="#extensions">Extension tools</a></li>
-      <li><a href="#roadmap">Roadmap</a></li>
-    </ul></nav>
-
-    <article class="prose" style="max-width:none">
-      <h2 id="layout">Package layout</h2>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Folder</th><th>Contents</th></tr></thead><tbody>
-        <tr><td><span class="mono">Editor/</span></td><td>Editor extension tools — the bulk of the package</td></tr>
-        <tr><td><span class="mono">Runtime/</span></td><td>Runtime components the authored data needs</td></tr>
-        <tr><td><span class="mono">Documentation/</span></td><td>Technical docs, with Korean docs under <span class="mono">Documentation/KR/</span></td></tr>
-        <tr><td><span class="mono">Samples/Example/</span></td><td>Example implementations</td></tr>
-      </tbody></table></div>
-      <p>Per-tool detail lives in <span class="mono">Documentation/KR/BuiltInTools.md</span> in the repository, which is the authoritative list as tools change.</p>
-
-      <h2 id="editing">World editing <span class="status is-live">Active</span></h2>
-      <ul class="feature-list">
-        <li>Terrain paint</li><li>Voxel paint</li>
-        <li>Mesh editing</li><li>Prefab brush</li>
-      </ul>
-      <p>Two different world representations are supported side by side: Unity terrain for heightmap landscapes, and voxel painting for volumes that terrain cannot express, such as overhangs and caves. The prefab brush is what turns a blocked-out shape into placed content.</p>
-
-      <h2 id="environment">Environment system <span class="status is-live">Active</span></h2>
-      <p>Biome management plus zone volumes that describe what the world is like in a region rather than what it looks like:</p>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Zone</th><th>Describes</th></tr></thead><tbody>
-        <tr><td>Water</td><td>Submerged volumes</td></tr>
-        <tr><td>Air</td><td>Breathable or thin atmosphere</td></tr>
-        <tr><td>Temperature</td><td>Hot and cold regions</td></tr>
-        <tr><td>Pressure</td><td>Depth or altitude pressure</td></tr>
-        <tr><td>Toxic</td><td>Damaging or hazardous areas</td></tr>
-        <tr><td>Visibility</td><td>Fog and sight range</td></tr>
-      </tbody></table></div>
-      <p>Zones are authoring data. What a zone does to a character is game code reading it — the toolkit describes the world, it does not implement your survival rules.</p>
-
-      <h2 id="gameplay">Gameplay tools <span class="status is-live">Active</span></h2>
-      <ul class="feature-list">
-        <li>Spawn editor</li><li>Spawn heatmap</li><li>Creature zones</li>
-        <li>Event triggers</li><li>Pathfinding support</li>
-      </ul>
-      <p>The heatmap is the useful pair to the spawn editor: it shows the distribution you actually authored, which is normally not the distribution you intended.</p>
-
-      <h2 id="utilities">Utilities <span class="status is-live">Active</span></h2>
-      <ul class="feature-list">
-        <li>Grid visualisation</li><li>Material batch operations</li><li>Export tools</li>
-      </ul>
-
-      <h2 id="extensions">Extension tools <span class="status is-live">Active</span></h2>
-      <p>Roughly thirty smaller tools grouped by purpose: productivity, debugging, automation, import, and rendering. They exist because large-scene work generates a long tail of one-off chores, and each of those chores is cheaper as a menu item than as a throwaway script.</p>
-
-      <h2 id="roadmap">Roadmap</h2>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Item</th><th>Status</th></tr></thead><tbody>
-        <tr><td>World editing, environment, gameplay tools, utilities, extensions</td><td><span class="status is-live">Active</span></td></tr>
-        <tr><td>Runtime editing</td><td><span class="status is-planned" data-i18n="planned"></span></td></tr>
-      </tbody></table></div>
-      <p>Unity version support, dependencies, and licence are not yet declared in the repository. Until they are, treat compatibility as "the editor version the author is developing against" and ask on <a href="community.html">Discord</a> before planning around it.</p>
-      <p class="note">Missing something you need for a large scene? A <a href="community-feature-request.html">feature request</a> describing the chore is more useful than one naming a tool — the chore is what gets designed against.</p>
-    </article>
-
-    <div class="doc-nextprev">
-      <a href="docs-worldbuilder.html"><small data-i18n="prev">Previous</small><strong data-i18n="contents">Contents</strong></a>
-      <a class="is-next" href="docs.html"><small data-i18n="next">Next</small><strong data-i18n="navDocs">Documentation</strong></a>
-    </div>
-  </div>
+<aside aria-label="WorldBuilder documentation" class="docs-sidebar" data-content-aria-label="content_2279b3c406">
+<a data-i18n="contents" href="docs-worldbuilder.html"></a>
+<a data-i18n="overview" href="docs-worldbuilder-overview.html" style="color:var(--text);background:rgba(255,255,255,.05)">Overview</a>
+<a data-i18n="learnMore" href="products-worldbuilder.html"></a>
+<a data-i18n="featureTitle" href="community-feature-request.html"></a>
+<a data-content="content_34911637ba" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a>
+</aside>
+<div class="docs-main">
+<p class="note" data-content="content_0c603ac87f" style="margin-bottom:26px"><strong data-content="content_4b2082caa0">Under active development.</strong>APIs and features may change without notice. Treat everything below as the current shape of the tool, not a stable contract.</p>
+<nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+<li><a data-content="content_1ec88b93ab" href="#layout">Package layout</a></li>
+<li><a data-content="content_32da652dd7" href="#editing">World editing</a></li>
+<li><a data-content="content_64fdbaeff3" href="#environment">Environment system</a></li>
+<li><a data-content="content_2428450478" href="#gameplay">Gameplay tools</a></li>
+<li><a data-content="content_fa9b207c5f" href="#utilities">Utilities</a></li>
+<li><a data-content="content_51808d00a2" href="#extensions">Extension tools</a></li>
+<li><a data-i18n="roadmap" href="#roadmap">Roadmap</a></li>
+</ul></nav>
+<article class="prose" style="max-width:none">
+<h2 data-content="content_1ec88b93ab" id="layout">Package layout</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_77cb935c53">Folder</th><th data-content="content_0bf8af29dd">Contents</th></tr></thead><tbody>
+<tr><td><span class="mono" data-content="content_c8b241826a">Editor/</span></td><td data-content="content_ed05accdba">Editor extension tools — the bulk of the package</td></tr>
+<tr><td><span class="mono" data-content="content_c8d9af03dc">Runtime/</span></td><td data-content="content_a3ddbf4a6c">Runtime components the authored data needs</td></tr>
+<tr><td><span class="mono" data-content="content_1c9d819bc9">Documentation/</span></td><td data-content="content_bc1d3d5a49">Technical docs, with Korean docs under<span class="mono" data-content="content_6910c57662">Documentation/KR/</span></td></tr>
+<tr><td><span class="mono" data-content="content_52b10f47e1">Samples/Example/</span></td><td data-content="content_512e2c7936">Example implementations</td></tr>
+</tbody></table></div>
+<p data-content="content_96bb079ee8">Per-tool detail lives in<span class="mono" data-content="content_ba219b7853">Documentation/KR/BuiltInTools.md</span> in the repository, which is the authoritative list as tools change.</p>
+<h2 data-content="content_32da652dd7" id="editing">World editing<span class="status is-live" data-i18n="active">Active</span></h2>
+<ul class="feature-list">
+<li data-content="content_0e1bdf7a66">Terrain paint</li><li data-content="content_3dd78b2b38">Voxel paint</li>
+<li data-content="content_1fe3f404ef">Mesh editing</li><li data-content="content_e4eeab9579">Prefab brush</li>
+</ul>
+<p data-content="content_2feab99029">Two different world representations are supported side by side: Unity terrain for heightmap landscapes, and voxel painting for volumes that terrain cannot express, such as overhangs and caves. The prefab brush is what turns a blocked-out shape into placed content.</p>
+<h2 data-content="content_64fdbaeff3" id="environment">Environment system<span class="status is-live" data-i18n="active">Active</span></h2>
+<p data-content="content_d8c18f2689">Biome management plus zone volumes that describe what the world is like in a region rather than what it looks like:</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_2dcf0c342d">Zone</th><th data-content="content_156052dc34">Describes</th></tr></thead><tbody>
+<tr><td data-content="content_3b5b6d11f5">Water</td><td data-content="content_cfac35bf15">Submerged volumes</td></tr>
+<tr><td data-content="content_c8290f27e3">Air</td><td data-content="content_3dc7b3ed64">Breathable or thin atmosphere</td></tr>
+<tr><td data-content="content_0dbb5001f5">Temperature</td><td data-content="content_595e1157a3">Hot and cold regions</td></tr>
+<tr><td data-content="content_3649d185af">Pressure</td><td data-content="content_a6c577d168">Depth or altitude pressure</td></tr>
+<tr><td data-content="content_c0c1ce3f57">Toxic</td><td data-content="content_c71c5c699f">Damaging or hazardous areas</td></tr>
+<tr><td data-content="content_8c457cdc3f">Visibility</td><td data-content="content_2d75e84529">Fog and sight range</td></tr>
+</tbody></table></div>
+<p data-content="content_44426a434c">Zones are authoring data. What a zone does to a character is game code reading it — the toolkit describes the world, it does not implement your survival rules.</p>
+<h2 data-content="content_2428450478" id="gameplay">Gameplay tools<span class="status is-live" data-i18n="active">Active</span></h2>
+<ul class="feature-list">
+<li data-content="content_a4161f2798">Spawn editor</li><li data-content="content_5733186e68">Spawn heatmap</li><li data-content="content_e4438ad3c9">Creature zones</li>
+<li data-content="content_8c95c4d015">Event triggers</li><li data-content="content_c692eadebc">Pathfinding support</li>
+</ul>
+<p data-content="content_8ea2a5ec69">The heatmap is the useful pair to the spawn editor: it shows the distribution you actually authored, which is normally not the distribution you intended.</p>
+<h2 data-content="content_fa9b207c5f" id="utilities">Utilities<span class="status is-live" data-i18n="active">Active</span></h2>
+<ul class="feature-list">
+<li data-content="content_33ed953fe1">Grid visualisation</li><li data-content="content_feb9aaf94f">Material batch operations</li><li data-content="content_caf4e70e45">Export tools</li>
+</ul>
+<h2 data-content="content_51808d00a2" id="extensions">Extension tools<span class="status is-live" data-i18n="active">Active</span></h2>
+<p data-content="content_c8a50cfb20">Roughly thirty smaller tools grouped by purpose: productivity, debugging, automation, import, and rendering. They exist because large-scene work generates a long tail of one-off chores, and each of those chores is cheaper as a menu item than as a throwaway script.</p>
+<h2 data-i18n="roadmap" id="roadmap">Roadmap</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_4a29effd1f">Item</th><th data-content="content_3e52f75376">Status</th></tr></thead><tbody>
+<tr><td data-content="content_a817abbe91">World editing, environment, gameplay tools, utilities, extensions</td><td><span class="status is-live" data-i18n="active">Active</span></td></tr>
+<tr><td data-content="content_087d13e2fd">Runtime editing</td><td><span class="status is-planned" data-i18n="planned"></span></td></tr>
+</tbody></table></div>
+<p data-content="content_ae2f082e44">Unity version support, dependencies, and licence are not yet declared in the repository. Until they are, treat compatibility as "the editor version the author is developing against" and ask on<a data-content="content_073aef1dd1" href="community.html">Discord</a> before planning around it.</p>
+<p class="note" data-content="content_357ef137f1">Missing something you need for a large scene? A<a data-content="content_413dd2efbd" href="community-feature-request.html">feature request</a> describing the chore is more useful than one naming a tool — the chore is what gets designed against.</p>
+</article>
+<div class="doc-nextprev">
+<a href="docs-worldbuilder.html"><small data-i18n="prev">Previous</small><strong data-i18n="contents">Contents</strong></a>
+<a class="is-next" href="docs.html"><small data-i18n="next">Next</small><strong data-i18n="navDocs">Documentation</strong></a>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_d51230843b">Nex</strong><span data-content="content_02fd90bb91">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_efa512ec35">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_3c6db1daed" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_ae07460927" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_15b860ddfe" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_33768539e9" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_073aef1dd1" href="community.html">Discord</a></li><li><a data-content="content_34911637ba" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

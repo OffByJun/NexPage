@@ -1,141 +1,152 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Bind elements in NexUI Designer and author motion: metadata key fields, the Motion Clip Editor, animatable tracks, easing, and runtime triggers."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="Binding and motion - NexUI Designer | Nex EngineWorks"><meta property="og:description" content="Metadata key fields, Motion Clip Editor, tracks, easing, and triggers."><meta property="og:type" content="article">
-<title>Binding and motion - NexUI Designer | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="docs-nexui-designer.html" data-i18n="navDocs"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Bind elements in NexUI Designer and author motion: metadata key fields, the Motion Clip Editor, animatable tracks, easing, and runtime triggers." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Binding and motion - NexUI Designer | Nex EngineWorks" property="og:title"/><meta content="Metadata key fields, Motion Clip Editor, tracks, easing, and triggers." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_592c4680a9">Binding and motion - NexUI Designer | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_b8e526ef27" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_c264c8133b">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_973a4a33d3">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_99442fde97" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_2aee8eae11">Nex</strong><span data-content="content_190dec2b36">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_c33317f270">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_c6b2577ae2" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_b2d9658d3a"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_f5472f2fdf" id="languageSelect">
+<option data-content="content_92e72eb21f" value="en">English</option><option data-content="content_6ee4cbafb4" value="ko">한국어</option><option data-content="content_22d2a05b76" value="ja">日本語</option>
+<option data-content="content_878fa97624" value="zh-CN">简体中文</option><option data-content="content_9accdf95b7" value="zh-TW">繁體中文</option><option data-content="content_f0786189a6" value="es">Español</option>
+<option data-content="content_2eaca6eb0d" value="fr">Français</option><option data-content="content_dc7dd07b0c" value="de">Deutsch</option><option data-content="content_82e778ed3d" value="pt-BR">Português</option><option data-content="content_3a33af9776" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_1146beda2a" data-content-title="content_760db9557f" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-nexui-designer.html">NexUI Designer</a></li><li>Binding and motion</li></ol>
-  <h1 style="font-size:clamp(34px,4.6vw,54px)">Binding and motion</h1>
-  <p class="page-lead" style="margin-top:16px">Designer writes identifiers into metadata and clip assets. Code supplies the values and the handlers. Understanding that split removes most of the confusion about why a bound screen looks inert.</p>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_85bc8e0fda" href="docs-nexui-designer.html">NexUI Designer</a></li><li data-content="content_b9cb6f0b5f">Binding and motion</li></ol>
+<h1 data-content="content_b9cb6f0b5f" style="font-size:clamp(34px,4.6vw,54px)">Binding and motion</h1>
+<p class="page-lead" data-content="content_e988f598f2" style="margin-top:16px">Designer writes identifiers into metadata and clip assets. Code supplies the values and the handlers. Understanding that split removes most of the confusion about why a bound screen looks inert.</p>
 </div></section>
-
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="NexUI Designer documentation">
-    <a href="docs-nexui-designer.html" data-i18n="contents"></a>
-    <a href="docs-designer-interface.html">Designer window</a>
-    <a href="docs-designer-binding.html" style="color:var(--text);background:rgba(255,255,255,.05)">Binding and motion</a>
-    <a href="docs-designer-feature-status.html">Feature status</a>
-    <a href="docs-core-state-binding.html">Core: state and binding</a>
-    <a href="docs-core-architecture.html">Core: architecture</a>
-  </aside>
-
-  <div class="docs-main">
-    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
-      <li><a href="#fields">Metadata key fields</a></li>
-      <li><a href="#author">Binding an element</a></li>
-      <li><a href="#scenario">Scenarios and mock data</a></li>
-      <li><a href="#clip">Motion Clip Editor</a></li>
-      <li><a href="#tracks">Animatable tracks</a></li>
-      <li><a href="#easing">Easing</a></li>
-      <li><a href="#triggers">Runtime triggers</a></li>
-      <li><a href="#play">Playing a clip from code</a></li>
-    </ul></nav>
-
-    <article class="prose" style="max-width:none">
-      <h2 id="fields">Metadata key fields</h2>
-      <p>Each binding channel is one string field on the element's Designer metadata.</p>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Field</th><th>Channel</th><th>Runtime type</th></tr></thead><tbody>
-        <tr><td><span class="mono">textKey</span></td><td>Text</td><td>any, rendered with <span class="mono">ToString()</span></td></tr>
-        <tr><td><span class="mono">valueKey</span></td><td>Value</td><td><span class="mono">float</span></td></tr>
-        <tr><td><span class="mono">visibilityKey</span></td><td>Visibility</td><td><span class="mono">bool</span></td></tr>
-        <tr><td><span class="mono">classKey</span></td><td>Class condition</td><td><span class="mono">bool</span></td></tr>
-        <tr><td><span class="mono">commandKey</span></td><td>Command</td><td>handler delegate</td></tr>
-      </tbody></table></div>
-      <p>No naming convention is enforced. Dot-separated paths — <span class="mono">player.health</span>, <span class="mono">menu.start</span> — match the samples and read well in both the Inspector and code.</p>
-
-      <h2 id="author">Binding an element</h2>
-      <ol class="flow">
-        <li><strong>Select the element</strong><span>On the canvas or in Layers.</span></li>
-        <li><strong>Find the binding section</strong><span>In the Inspector. The property search finds it faster than scrolling.</span></li>
-        <li><strong>Enter the key</strong><span>Type the identifier. Designer does not validate that it exists in code.</span></li>
-        <li><strong>Register the other half in code</strong><span><span class="mono">state.Set(...)</span> for values, <span class="mono">actions.Register(...)</span> for commands.</span></li>
-      </ol>
-      <p class="note">Interactability has no binder in the package. If a screen needs a button to become disabled from state, that is project code, not a Designer field.</p>
-
-      <h2 id="scenario">Scenarios and mock data</h2>
-      <p>The Scenario field in the Global Toolbar applies mock data to the current screen immediately — no Play Mode. That makes it possible to review a full state (empty inventory, long player name, 1% health) while still editing layout.</p>
-      <p>Scenario support for sprites and lists is <span class="status is-progress">Beta</span>. Scenario apply and the scenario timeline are supported.</p>
-
-      <h2 id="clip">Motion Clip Editor</h2>
-      <p>Two ways in:</p>
-      <ul class="feature-list">
-        <li><span class="mono">Tools &gt; NexUI &gt; Designer &gt; Advanced &gt; Motion Clip Editor</span></li>
-        <li>Select an element, then use the open button in the Motion Inspector</li>
-      </ul>
-      <p>Clips are assets. The Canvas Toolbar's transition presets generate them for you, which is the quickest path to a working open or close animation.</p>
-
-      <h2 id="tracks">Animatable tracks</h2>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Track</th><th>Unity property</th><th>Notes</th></tr></thead><tbody>
-        <tr><td>Anchored Position</td><td><span class="mono">RectTransform.anchoredPosition</span></td><td>Same transform capability as local position</td></tr>
-        <tr><td>Size Delta</td><td><span class="mono">RectTransform.sizeDelta</span></td><td></td></tr>
-        <tr><td>Position</td><td><span class="mono">Transform.localPosition</span></td><td></td></tr>
-        <tr><td>Scale</td><td><span class="mono">Transform.localScale</span></td><td>UI Toolkit ignores the Z component</td></tr>
-        <tr><td>Z Rotation</td><td>Rotation about Z</td><td></td></tr>
-        <tr><td>Alpha</td><td><span class="mono">CanvasGroup.alpha</span></td><td>Needs a <span class="mono">CanvasGroup</span> on the uGUI side</td></tr>
-      </tbody></table></div>
-      <p>The channel list is short on purpose: everything in it can be driven identically on both backends. Anything richer belongs in a shader, a USS transition, or project code.</p>
-      <p>AnimationClip import and export are supported, so a clip authored here can move to and from Unity's own animation assets.</p>
-
-      <h2 id="easing">Easing</h2>
-      <p>Per-keyframe easing is set from the easing menu, as either a basic easing or a full <span class="mono">AnimationCurve</span>. Use the basic set for consistency across a screen, and reach for a curve only where a specific feel matters — curves are harder to keep consistent across many elements.</p>
-
-      <h2 id="triggers">Runtime triggers</h2>
-      <p><span class="mono">DesignerMotionTriggerRuntime</span> subscribes automatically to interaction events:</p>
-      <ul class="feature-list">
-        <li>Click</li><li>Hover Enter</li><li>Hover Exit</li>
-        <li>Pointer Down</li><li>Pointer Up</li><li>Selected</li><li>Deselected</li>
-      </ul>
-      <p>Screen Enter, Screen Exit, and state-change triggers are <strong>not</strong> automatic. The owning code calls <span class="mono">Enter</span>, <span class="mono">Exit</span>, or <span class="mono">Notify</span> at the right moment. If an entrance animation authored in Designer never plays, this is almost always why.</p>
-      <p>Reduced-motion selection and the player factory are injectable dependencies, so a project can respect an accessibility setting by supplying its own selection rather than editing clips.</p>
-
-      <h2 id="play">Playing a clip from code</h2>
-      <pre class="code"><b>await</b> NexUIApp.Manager.<b>PlayMotionClipAsync</b>(<span>"Inventory"</span>, clip);</pre>
-      <p>The first argument is the screen key the clip plays against; the second is the clip asset. Because it returns an awaitable, sequencing is ordinary async code: await an exit clip, close the screen, open the next one, await its entrance.</p>
-      <p>The Motion Clip Demo sample is a minimal working reference — a scale-and-alpha panel open played through exactly this call.</p>
-      <p class="note">Motion Graph and the motion state machine are <span class="status is-planned">Experimental</span>, and the legacy Motion Graph is <span class="status is-progress">Partial</span>. Clip-based motion is the supported path today. Full list on <a href="docs-designer-feature-status.html">Feature status</a>.</p>
-    </article>
-
-    <div class="doc-nextprev">
-      <a href="docs-designer-interface.html"><small data-i18n="prev">Previous</small><strong>Designer window</strong></a>
-      <a class="is-next" href="docs-designer-feature-status.html"><small data-i18n="next">Next</small><strong>Feature status</strong></a>
-    </div>
-  </div>
+<aside aria-label="NexUI Designer documentation" class="docs-sidebar" data-content-aria-label="content_27ac837ede">
+<a data-i18n="contents" href="docs-nexui-designer.html"></a>
+<a data-content="content_682475b8bc" href="docs-designer-interface.html">Designer window</a>
+<a data-content="content_b9cb6f0b5f" href="docs-designer-binding.html" style="color:var(--text);background:rgba(255,255,255,.05)">Binding and motion</a>
+<a data-i18n="featureStatus" href="docs-designer-feature-status.html">Feature status</a>
+<a data-content="content_86641f9521" href="docs-core-state-binding.html">Core: state and binding</a>
+<a data-content="content_be3dd07c5f" href="docs-core-architecture.html">Core: architecture</a>
+</aside>
+<div class="docs-main">
+<nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+<li><a data-content="content_6b09fa5109" href="#fields">Metadata key fields</a></li>
+<li><a data-content="content_d630beb8de" href="#author">Binding an element</a></li>
+<li><a data-content="content_7cffc69339" href="#scenario">Scenarios and mock data</a></li>
+<li><a data-content="content_44d5a196fe" href="#clip">Motion Clip Editor</a></li>
+<li><a data-content="content_74038a32bd" href="#tracks">Animatable tracks</a></li>
+<li><a data-content="content_d7da0eeb76" href="#easing">Easing</a></li>
+<li><a data-content="content_72cfb02af3" href="#triggers">Runtime triggers</a></li>
+<li><a data-content="content_67d8889b48" href="#play">Playing a clip from code</a></li>
+</ul></nav>
+<article class="prose" style="max-width:none">
+<h2 data-content="content_6b09fa5109" id="fields">Metadata key fields</h2>
+<p data-content="content_66969dc132">Each binding channel is one string field on the element's Designer metadata.</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_28e72e0edf">Field</th><th data-content="content_dee3c1b362">Channel</th><th data-content="content_a1bffa8e6d">Runtime type</th></tr></thead><tbody>
+<tr><td><span class="mono" data-content="content_31bc8bf2cb">textKey</span></td><td data-content="content_087568a36a">Text</td><td data-content="content_9e01908159">any, rendered with<span class="mono" data-content="content_904e2b7feb">ToString()</span></td></tr>
+<tr><td><span class="mono" data-content="content_2832e063e3">valueKey</span></td><td data-content="content_ed866f7aa0">Value</td><td><span class="mono" data-content="content_9a049f41eb">float</span></td></tr>
+<tr><td><span class="mono" data-content="content_ab3049aafb">visibilityKey</span></td><td data-content="content_b9a48e550b">Visibility</td><td><span class="mono" data-content="content_399c0546bb">bool</span></td></tr>
+<tr><td><span class="mono" data-content="content_d59994ff25">classKey</span></td><td data-content="content_ab985d95e1">Class condition</td><td><span class="mono" data-content="content_399c0546bb">bool</span></td></tr>
+<tr><td><span class="mono" data-content="content_52311b2e9b">commandKey</span></td><td data-content="content_28c50973b6">Command</td><td data-content="content_d106e8a0c7">handler delegate</td></tr>
+</tbody></table></div>
+<p data-content="content_bee6f7705c">No naming convention is enforced. Dot-separated paths —<span class="mono" data-content="content_76674737c8">player.health</span>, <span class="mono" data-content="content_cc1c16eb64">menu.start</span> — match the samples and read well in both the Inspector and code.</p>
+<h2 data-content="content_d630beb8de" id="author">Binding an element</h2>
+<ol class="flow">
+<li><strong data-content="content_b7dd9e311e">Select the element</strong><span data-content="content_fbb9d2e98d">On the canvas or in Layers.</span></li>
+<li><strong data-content="content_ce8cb21c7a">Find the binding section</strong><span data-content="content_67bfedffc5">In the Inspector. The property search finds it faster than scrolling.</span></li>
+<li><strong data-content="content_4ecaf50dd3">Enter the key</strong><span data-content="content_58a0fed9d5">Type the identifier. Designer does not validate that it exists in code.</span></li>
+<li><strong data-content="content_2051285247">Register the other half in code</strong><span data-content="content_054329ab7c"><span class="mono" data-content="content_1bab4be0f9">state.Set(...)</span>for values,<span class="mono" data-content="content_1ffbb2ce12">actions.Register(...)</span> for commands.</span></li>
+</ol>
+<p class="note" data-content="content_ad5fb2f223">Interactability has no binder in the package. If a screen needs a button to become disabled from state, that is project code, not a Designer field.</p>
+<h2 data-content="content_7cffc69339" id="scenario">Scenarios and mock data</h2>
+<p data-content="content_2fc7afdbc4">The Scenario field in the Global Toolbar applies mock data to the current screen immediately — no Play Mode. That makes it possible to review a full state (empty inventory, long player name, 1% health) while still editing layout.</p>
+<p data-content="content_730a3a3a95">Scenario support for sprites and lists is<span class="status is-progress" data-content="content_6fa10ed031">Beta</span>. Scenario apply and the scenario timeline are supported.</p>
+<h2 data-content="content_44d5a196fe" id="clip">Motion Clip Editor</h2>
+<p data-content="content_d084594cb7">Two ways in:</p>
+<ul class="feature-list">
+<li><span class="mono" data-content="content_dbfb505343">Tools &gt; NexUI &gt; Designer &gt; Advanced &gt; Motion Clip Editor</span></li>
+<li data-content="content_1c51855e0d">Select an element, then use the open button in the Motion Inspector</li>
+</ul>
+<p data-content="content_2923a67dcd">Clips are assets. The Canvas Toolbar's transition presets generate them for you, which is the quickest path to a working open or close animation.</p>
+<h2 data-content="content_74038a32bd" id="tracks">Animatable tracks</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_e0791a5042">Track</th><th data-content="content_db3e0b569e">Unity property</th><th data-content="content_40c4534849">Notes</th></tr></thead><tbody>
+<tr><td data-content="content_88dff95c6b">Anchored Position</td><td><span class="mono" data-content="content_66a0d020d2">RectTransform.anchoredPosition</span></td><td data-content="content_0974156282">Same transform capability as local position</td></tr>
+<tr><td data-content="content_c4d1059210">Size Delta</td><td><span class="mono" data-content="content_f3d7831c3d">RectTransform.sizeDelta</span></td><td></td></tr>
+<tr><td data-content="content_a3cdfc00f3">Position</td><td><span class="mono" data-content="content_374b87f308">Transform.localPosition</span></td><td></td></tr>
+<tr><td data-content="content_cd156c9914">Scale</td><td><span class="mono" data-content="content_d1c5503624">Transform.localScale</span></td><td data-content="content_b590db71ee">UI Toolkit ignores the Z component</td></tr>
+<tr><td data-content="content_d73ffc01cb">Z Rotation</td><td data-content="content_a5242acbe9">Rotation about Z</td><td></td></tr>
+<tr><td data-content="content_9c57831db6">Alpha</td><td><span class="mono" data-content="content_c1b1d3c643">CanvasGroup.alpha</span></td><td data-content="content_092d96bbf6">Needs a<span class="mono" data-content="content_a02bd04500">CanvasGroup</span> on the uGUI side</td></tr>
+</tbody></table></div>
+<p data-content="content_15bcf98917">The channel list is short on purpose: everything in it can be driven identically on both backends. Anything richer belongs in a shader, a USS transition, or project code.</p>
+<p data-content="content_2a7c499747">AnimationClip import and export are supported, so a clip authored here can move to and from Unity's own animation assets.</p>
+<h2 data-content="content_d7da0eeb76" id="easing">Easing</h2>
+<p data-content="content_b12a72f9f8">Per-keyframe easing is set from the easing menu, as either a basic easing or a full<span class="mono" data-content="content_05c1b73cbb">AnimationCurve</span>. Use the basic set for consistency across a screen, and reach for a curve only where a specific feel matters — curves are harder to keep consistent across many elements.</p>
+<h2 data-content="content_72cfb02af3" id="triggers">Runtime triggers</h2>
+<p data-content="content_1c0329392e"><span class="mono" data-content="content_7c5b23cba0">DesignerMotionTriggerRuntime</span>subscribes automatically to interaction events:</p>
+<ul class="feature-list">
+<li data-content="content_7e65401dec">Click</li><li data-content="content_0332893d4e">Hover Enter</li><li data-content="content_5cb7e341cf">Hover Exit</li>
+<li data-content="content_bdad99c77c">Pointer Down</li><li data-content="content_b44888d02a">Pointer Up</li><li data-content="content_1f008f39e7">Selected</li><li data-content="content_e6904e8489">Deselected</li>
+</ul>
+<p data-content="content_70c7a6b7b9">Screen Enter, Screen Exit, and state-change triggers are<strong data-content="content_7ccb832ddd">not</strong> automatic. The owning code calls <span class="mono" data-content="content_bd38e92dca">Enter</span>, <span class="mono" data-content="content_fd198a446a">Exit</span>, or <span class="mono" data-content="content_9fc402eb76">Notify</span> at the right moment. If an entrance animation authored in Designer never plays, this is almost always why.</p>
+<p data-content="content_7313ff7ff1">Reduced-motion selection and the player factory are injectable dependencies, so a project can respect an accessibility setting by supplying its own selection rather than editing clips.</p>
+<h2 data-content="content_67d8889b48" id="play">Playing a clip from code</h2>
+<pre class="code"><b data-content="content_465a0f170c">await</b> NexUIApp.Manager.<b data-content="content_430f50c03c">PlayMotionClipAsync</b>(<span data-content="content_aa4421a960">"Inventory"</span>, clip);</pre>
+<p data-content="content_47688a902d">The first argument is the screen key the clip plays against; the second is the clip asset. Because it returns an awaitable, sequencing is ordinary async code: await an exit clip, close the screen, open the next one, await its entrance.</p>
+<p data-content="content_862414f9e0">The Motion Clip Demo sample is a minimal working reference — a scale-and-alpha panel open played through exactly this call.</p>
+<p class="note" data-content="content_6b320f1b9d">Motion Graph and the motion state machine are<span class="status is-planned" data-content="content_223a6b039b">Experimental</span>, and the legacy Motion Graph is <span class="status is-progress" data-content="content_304932d72b">Partial</span>. Clip-based motion is the supported path today. Full list on <a data-i18n="featureStatus" href="docs-designer-feature-status.html">Feature status</a>.</p>
+</article>
+<div class="doc-nextprev">
+<a href="docs-designer-interface.html"><small data-i18n="prev">Previous</small><strong data-content="content_682475b8bc">Designer window</strong></a>
+<a class="is-next" href="docs-designer-feature-status.html"><small data-i18n="next">Next</small><strong data-i18n="featureStatus">Feature status</strong></a>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_2aee8eae11">Nex</strong><span data-content="content_190dec2b36">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_266029f5da">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_c264c8133b" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_22608a7a06" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_85bc8e0fda" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_9d623ce76e" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_973a4a33d3" href="community.html">Discord</a></li><li><a data-content="content_908e9fafd2" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

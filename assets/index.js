@@ -8,6 +8,14 @@
 
   const header = doc.querySelector('.site-header');
   const progress = doc.querySelector('.page-progress span');
+  const updateProgress = () => {
+    if (!progress) return;
+    const max = Math.max(1, doc.documentElement.scrollHeight - window.innerHeight);
+    progress.style.transform = `scaleX(${Math.min(1, Math.max(0, window.scrollY / max))})`;
+  };
+  updateProgress();
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress, { passive: true });
   // Mobile navigation remains owned by the existing assets/site.js so the page
   // keeps the same behavior as the rest of the multi-page site.
 

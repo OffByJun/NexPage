@@ -1,140 +1,153 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Get a NexUI screen on screen: add a backend bootstrap, create a UIScreenDefinition, register it, and open it with await."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="Quick start - NexUI Core | Nex EngineWorks"><meta property="og:description" content="Bootstrap, screen definition, RegisterScreen, OpenAsync."><meta property="og:type" content="article">
-<title>Quick start - NexUI Core | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="docs-nexui-core.html" data-i18n="navDocs"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Get a NexUI screen on screen: add a backend bootstrap, create a UIScreenDefinition, register it, and open it with await." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Quick start - NexUI Core | Nex EngineWorks" property="og:title"/><meta content="Bootstrap, screen definition, RegisterScreen, OpenAsync." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_3e9f1afb54">Quick start - NexUI Core | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_6fbc689011" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_0261f080d3">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_324b73f9cf">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_2a69c5aa03" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_a0a9dab5bc">Nex</strong><span data-content="content_6d3aa77eed">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_834bb9fa97">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_b950e58c93" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_1bc28e6a7e"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_21fb018d59" id="languageSelect">
+<option data-content="content_8c2b1476dd" value="en">English</option><option data-content="content_bc13046970" value="ko">한국어</option><option data-content="content_6d742b6e06" value="ja">日本語</option>
+<option data-content="content_b2c94c5a63" value="zh-CN">简体中文</option><option data-content="content_09279ed527" value="zh-TW">繁體中文</option><option data-content="content_6476b9281c" value="es">Español</option>
+<option data-content="content_f4abcb9bfe" value="fr">Français</option><option data-content="content_4aab365d43" value="de">Deutsch</option><option data-content="content_93f5fbc920" value="pt-BR">Português</option><option data-content="content_ba0f6b2068" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_bf9829d43a" data-content-title="content_8f21f7829d" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-nexui-core.html">NexUI Core</a></li><li>Quick start</li></ol>
-  <h1 style="font-size:clamp(34px,4.6vw,54px)">Quick start</h1>
-  <p class="page-lead" style="margin-top:16px">Five steps from an installed package to a screen you can open from code. The only decision to make first is which Unity UI backend the scene uses.</p>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_68197f2b48" href="docs-nexui-core.html">NexUI Core</a></li><li data-i18n="quickStart">Quick start</li></ol>
+<h1 data-i18n="quickStart" style="font-size:clamp(34px,4.6vw,54px)">Quick start</h1>
+<p class="page-lead" data-content="content_38a16cfd04" style="margin-top:16px">Five steps from an installed package to a screen you can open from code. The only decision to make first is which Unity UI backend the scene uses.</p>
 </div></section>
-
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="NexUI Core documentation">
-    <a href="docs-nexui-core.html" data-i18n="contents"></a>
-    <a href="docs-core-installation.html">Installation</a>
-    <a href="docs-core-quick-start.html" style="color:var(--text);background:rgba(255,255,255,.05)">Quick start</a>
-    <a href="docs-core-architecture.html">Architecture</a>
-    <a href="docs-core-state-binding.html">State and binding</a>
-    <a href="docs-core-architecture.html#motion">Motion</a>
-    <a href="docs-core-architecture.html#integrations">Integrations and tools</a>
-    <a href="docs-nexui-designer.html">NexUI Designer docs</a>
-  </aside>
-
-  <div class="docs-main">
-    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
-      <li><a href="#backend">1. Choose a backend</a></li>
-      <li><a href="#bootstrap">2. Add the bootstrap</a></li>
-      <li><a href="#definition">3. Create a screen definition</a></li>
-      <li><a href="#open">4. Register and open</a></li>
-      <li><a href="#wire">5. Wire state and commands</a></li>
-      <li><a href="#verify">Verifying it works</a></li>
-    </ul></nav>
-
-    <article class="prose" style="max-width:none">
-      <h2 id="backend">1. Choose a backend</h2>
-      <p>NexUI does not render anything itself. It drives one of Unity's two UI systems through an integration layer, and the choice is per scene, not per project.</p>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Backend</th><th>Scene requires</th><th>Bootstrap component</th></tr></thead><tbody>
-        <tr><td>UI Toolkit</td><td><span class="mono">UIDocument</span></td><td><span class="mono">UIToolkitIntegrationBootstrap</span></td></tr>
-        <tr><td>uGUI</td><td><span class="mono">Canvas</span></td><td><span class="mono">UGUIIntegrationBootstrap</span></td></tr>
-      </tbody></table></div>
-      <p>Run <span class="mono">Tools &gt; NexUI &gt; Project Setup</span> first if you have not already — the bootstraps expect the project configuration it creates.</p>
-
-      <h2 id="bootstrap">2. Add the bootstrap</h2>
-      <p>Add the bootstrap component to the <em>same GameObject</em> as the backend host component. For UI Toolkit that is the object carrying <span class="mono">UIDocument</span>; for uGUI it is the object carrying <span class="mono">Canvas</span>.</p>
-      <pre class="code"><i>// UI Toolkit scene</i>
+<aside aria-label="NexUI Core documentation" class="docs-sidebar" data-content-aria-label="content_fab5abdffb">
+<a data-i18n="contents" href="docs-nexui-core.html"></a>
+<a data-i18n="installation" href="docs-core-installation.html">Installation</a>
+<a data-i18n="quickStart" href="docs-core-quick-start.html" style="color:var(--text);background:rgba(255,255,255,.05)">Quick start</a>
+<a data-i18n="architecture" href="docs-core-architecture.html">Architecture</a>
+<a data-i18n="stateBinding" href="docs-core-state-binding.html">State and binding</a>
+<a data-i18n="motion" href="docs-core-architecture.html#motion">Motion</a>
+<a data-content="content_1e17e47468" href="docs-core-architecture.html#integrations">Integrations and tools</a>
+<a data-content="content_48de087a97" href="docs-nexui-designer.html">NexUI Designer docs</a>
+</aside>
+<div class="docs-main">
+<nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+<li><a data-content="content_e29bf686e8" href="#backend">1. Choose a backend</a></li>
+<li><a data-content="content_bada4d9c39" href="#bootstrap">2. Add the bootstrap</a></li>
+<li><a data-content="content_90f1f12c8f" href="#definition">3. Create a screen definition</a></li>
+<li><a data-content="content_a6838d8283" href="#open">4. Register and open</a></li>
+<li><a data-content="content_59f5807df4" href="#wire">5. Wire state and commands</a></li>
+<li><a data-content="content_2187004d90" href="#verify">Verifying it works</a></li>
+</ul></nav>
+<article class="prose" style="max-width:none">
+<h2 data-content="content_e29bf686e8" id="backend">1. Choose a backend</h2>
+<p data-content="content_4d32fe6e10">NexUI does not render anything itself. It drives one of Unity's two UI systems through an integration layer, and the choice is per scene, not per project.</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_ed10fcf765">Backend</th><th data-content="content_1961124cca">Scene requires</th><th data-content="content_2c9964c1f6">Bootstrap component</th></tr></thead><tbody>
+<tr><td data-content="content_3539a02ca4">UI Toolkit</td><td><span class="mono" data-content="content_0e8be82349">UIDocument</span></td><td><span class="mono" data-content="content_317476a346">UIToolkitIntegrationBootstrap</span></td></tr>
+<tr><td data-content="content_b46c2c9d7f">uGUI</td><td><span class="mono" data-content="content_36e28c2b50">Canvas</span></td><td><span class="mono" data-content="content_d988432f86">UGUIIntegrationBootstrap</span></td></tr>
+</tbody></table></div>
+<p data-content="content_7e6ac8b927">Run<span class="mono" data-content="content_86dfd333a6">Tools &gt; NexUI &gt; Project Setup</span> first if you have not already — the bootstraps expect the project configuration it creates.</p>
+<h2 data-content="content_bada4d9c39" id="bootstrap">2. Add the bootstrap</h2>
+<p data-content="content_a5ebd4bc2f">Add the bootstrap component to the<em data-content="content_7a1aa18c6e">same GameObject</em> as the backend host component. For UI Toolkit that is the object carrying <span class="mono" data-content="content_0e8be82349">UIDocument</span>; for uGUI it is the object carrying <span class="mono" data-content="content_36e28c2b50">Canvas</span>.</p>
+<pre class="code"><i data-content="content_889a406734">// UI Toolkit scene</i>
 GameObject root
-  ├─ <b>UIDocument</b>                        <i>// Panel Settings + optional Source Asset</i>
-  └─ <b>UIToolkitIntegrationBootstrap</b>     <i>// NexUI attaches here</i>
+  ├─ <b data-content="content_0e8be82349">UIDocument</b>                        <i data-content="content_72b093173d">// Panel Settings + optional Source Asset</i>
+  └─ <b data-content="content_317476a346">UIToolkitIntegrationBootstrap</b>     <i data-content="content_2c572bd531">// NexUI attaches here</i>
 
-<i>// uGUI scene</i>
+<i data-content="content_eb061261c3">// uGUI scene</i>
 GameObject root
-  ├─ <b>Canvas</b>                            <i>// + CanvasScaler + GraphicRaycaster</i>
-  └─ <b>UGUIIntegrationBootstrap</b></pre>
-      <p>In a uGUI scene, keep the standard companions Unity adds with a Canvas: <span class="mono">CanvasScaler</span> decides how your layout responds to resolution, and <span class="mono">GraphicRaycaster</span> is what makes clicks arrive at all. A scene also needs an <span class="mono">EventSystem</span> for input, which Unity creates automatically the first time you add a UI element.</p>
+  ├─ <b data-content="content_36e28c2b50">Canvas</b>                            <i data-content="content_f0ed069a5f">// + CanvasScaler + GraphicRaycaster</i>
+  └─ <b data-content="content_d988432f86">UGUIIntegrationBootstrap</b></pre>
+<p data-content="content_9ab155bf68">In a uGUI scene, keep the standard companions Unity adds with a Canvas:<span class="mono" data-content="content_1daf41b2d5">CanvasScaler</span> decides how your layout responds to resolution, and <span class="mono" data-content="content_d8f93ba344">GraphicRaycaster</span> is what makes clicks arrive at all. A scene also needs an <span class="mono" data-content="content_f13f684d0d">EventSystem</span> for input, which Unity creates automatically the first time you add a UI element.</p>
+<h2 data-content="content_90f1f12c8f" id="definition">3. Create a screen definition</h2>
+<p data-content="content_973771b218">A screen is described by a<span class="mono" data-content="content_bc91b2a911">UIScreenDefinition</span> asset. Create one per screen and link it to the backend asset it renders — a <span class="mono" data-content="content_bf539ef067">VisualTreeAsset</span> (UXML) for UI Toolkit, or the prefab for uGUI.</p>
+<p data-content="content_d60a40cd49">The definition carries the screen's identity: the string key you later pass to<span class="mono" data-content="content_bd4fd1c969">OpenAsync</span>. Keep the key stable, because it appears in code, in Designer metadata, and in saved motion triggers.</p>
+<h2 data-content="content_a6838d8283" id="open">4. Register and open</h2>
+<p data-content="content_419767a262">Registration tells the manager the screen exists. Opening is asynchronous, because a screen may need to load an asset before it can appear.</p>
+<pre class="code"><b data-content="content_72351d95c9">using</b> UnityEngine;
+<b data-content="content_72351d95c9">using</b> Cysharp.Threading.Tasks;
 
-      <h2 id="definition">3. Create a screen definition</h2>
-      <p>A screen is described by a <span class="mono">UIScreenDefinition</span> asset. Create one per screen and link it to the backend asset it renders — a <span class="mono">VisualTreeAsset</span> (UXML) for UI Toolkit, or the prefab for uGUI.</p>
-      <p>The definition carries the screen's identity: the string key you later pass to <span class="mono">OpenAsync</span>. Keep the key stable, because it appears in code, in Designer metadata, and in saved motion triggers.</p>
-
-      <h2 id="open">4. Register and open</h2>
-      <p>Registration tells the manager the screen exists. Opening is asynchronous, because a screen may need to load an asset before it can appear.</p>
-      <pre class="code"><b>using</b> UnityEngine;
-<b>using</b> Cysharp.Threading.Tasks;
-
-<b>public class</b> UIBoot : MonoBehaviour
+<b data-content="content_895e59ffc0">public class</b> UIBoot : MonoBehaviour
 {
-    [SerializeField] <b>private</b> UIScreenDefinition hudDefinition;
+    [SerializeField] <b data-content="content_b0e53a9b7d">private</b> UIScreenDefinition hudDefinition;
 
-    <b>private async</b> UniTaskVoid Start()
+    <b data-content="content_7369411593">private async</b> UniTaskVoid Start()
     {
-        NexUI.<b>RegisterScreen</b>(hudDefinition);
-        <b>await</b> NexUI.<b>OpenAsync</b>(<span>"HUD"</span>);
+        NexUI.<b data-content="content_2a9820e752">RegisterScreen</b>(hudDefinition);
+        <b data-content="content_f49c05820b">await</b> NexUI.<b data-content="content_bd4fd1c969">OpenAsync</b>(<span data-content="content_167b3fbd6b">"HUD"</span>);
     }
 }</pre>
-      <p>Async work runs on UniTask, which is why it is a hard dependency. <span class="mono">UniTaskVoid</span> is the correct return type for a fire-and-forget Unity message like <span class="mono">Start</span>; use <span class="mono">async UniTask</span> for methods you intend to await.</p>
-      <p class="note">Registering the same definition twice is redundant, not fatal, but registering nothing and calling <span class="mono">OpenAsync</span> is a silent no-result: the key has to be known before it can be opened.</p>
-
-      <h2 id="wire">5. Wire state and commands</h2>
-      <p>This is the step that surprises people. Keys authored in NexUI Designer — a text key, a command key — are <strong>identifiers, not behaviour</strong>. Nothing happens until matching entries exist at runtime:</p>
-      <ul class="feature-list">
-        <li>State keys need values in <span class="mono">UIStateStore</span></li>
-        <li>Command keys need handlers in <span class="mono">UIActionResolver</span></li>
-      </ul>
-      <pre class="code">state.<b>Set</b>(<span>"player.health"</span>, 0.75f);
-actions.<b>Register</b>(<span>"menu.start"</span>, () =&gt; StartGame());</pre>
-      <p>An unregistered command key logs a warning to the console rather than throwing, so check the console when a button looks connected but does nothing. Full detail in <a href="docs-core-state-binding.html">State and binding</a>.</p>
-
-      <h2 id="verify">Verifying it works</h2>
-      <ol class="flow">
-        <li><strong>Enter Play Mode</strong><span>The screen should appear without any manual activation.</span></li>
-        <li><strong>Open the debug overlay</strong><span class="mono">NexUIDebug.ShowOverlay()</span></li>
-        <li><strong>Run the validator</strong><span>Catches definitions with missing or mismatched backend assets.</span></li>
-      </ol>
-      <p>If the screen never appears, the usual causes are a bootstrap on the wrong GameObject, a definition whose backend asset is empty, or a key mismatch between the definition and the <span class="mono">OpenAsync</span> call.</p>
-    </article>
-
-    <div class="doc-nextprev">
-      <a href="docs-core-installation.html"><small data-i18n="prev">Previous</small><strong>Installation</strong></a>
-      <a class="is-next" href="docs-core-architecture.html"><small data-i18n="next">Next</small><strong>Architecture</strong></a>
-    </div>
-  </div>
+<p data-content="content_33eedc5eb8">Async work runs on UniTask, which is why it is a hard dependency.<span class="mono" data-content="content_12bf1be563">UniTaskVoid</span> is the correct return type for a fire-and-forget Unity message like <span class="mono" data-content="content_0e11257e5f">Start</span>; use <span class="mono" data-content="content_a00d0df143">async UniTask</span> for methods you intend to await.</p>
+<p class="note" data-content="content_f466a7ccf9">Registering the same definition twice is redundant, not fatal, but registering nothing and calling<span class="mono" data-content="content_bd4fd1c969">OpenAsync</span> is a silent no-result: the key has to be known before it can be opened.</p>
+<h2 data-content="content_59f5807df4" id="wire">5. Wire state and commands</h2>
+<p data-content="content_c8db1353b6">This is the step that surprises people. Keys authored in NexUI Designer — a text key, a command key — are<strong data-content="content_03a31ecf74">identifiers, not behaviour</strong>. Nothing happens until matching entries exist at runtime:</p>
+<ul class="feature-list">
+<li data-content="content_bc89ff1a08">State keys need values in<span class="mono" data-content="content_dcd01cf549">UIStateStore</span></li>
+<li data-content="content_a5d0e1e71e">Command keys need handlers in<span class="mono" data-content="content_77d4f2cfa0">UIActionResolver</span></li>
+</ul>
+<pre class="code">state.<b data-content="content_60a9a82798">Set</b>(<span data-content="content_69b7d8e1a6">"player.health"</span>, 0.75f);
+actions.<b data-content="content_172072a927">Register</b>(<span data-content="content_fa8624c933">"menu.start"</span>, () =&gt; StartGame());</pre>
+<p data-content="content_629217d1ff">An unregistered command key logs a warning to the console rather than throwing, so check the console when a button looks connected but does nothing. Full detail in<a data-i18n="stateBinding" href="docs-core-state-binding.html">State and binding</a>.</p>
+<h2 data-content="content_2187004d90" id="verify">Verifying it works</h2>
+<ol class="flow">
+<li><strong data-content="content_b486b68e16">Enter Play Mode</strong><span data-content="content_1be36ccfb3">The screen should appear without any manual activation.</span></li>
+<li><strong data-content="content_3bca2e62de">Open the debug overlay</strong><span class="mono" data-content="content_b43629159b">NexUIDebug.ShowOverlay()</span></li>
+<li><strong data-content="content_862c9c1525">Run the validator</strong><span data-content="content_2560e051cd">Catches definitions with missing or mismatched backend assets.</span></li>
+</ol>
+<p data-content="content_da5632d8d7">If the screen never appears, the usual causes are a bootstrap on the wrong GameObject, a definition whose backend asset is empty, or a key mismatch between the definition and the<span class="mono" data-content="content_bd4fd1c969">OpenAsync</span> call.</p>
+</article>
+<div class="doc-nextprev">
+<a href="docs-core-installation.html"><small data-i18n="prev">Previous</small><strong data-i18n="installation">Installation</strong></a>
+<a class="is-next" href="docs-core-architecture.html"><small data-i18n="next">Next</small><strong data-i18n="architecture">Architecture</strong></a>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_a0a9dab5bc">Nex</strong><span data-content="content_6d3aa77eed">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_3edb2db31a">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_0261f080d3" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_68197f2b48" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_196f7e7f6a" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_5e447e72bf" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_324b73f9cf" href="community.html">Discord</a></li><li><a data-content="content_25ad287eb7" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

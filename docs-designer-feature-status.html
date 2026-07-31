@@ -1,165 +1,177 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="What is supported, partial, beta, and experimental in NexUI Designer today, and what that means for a production pipeline."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="Feature status - NexUI Designer | Nex EngineWorks"><meta property="og:description" content="Supported, partial, beta, and experimental features, listed honestly."><meta property="og:type" content="article">
-<title>Feature status - NexUI Designer | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="docs-nexui-designer.html" data-i18n="navDocs"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="What is supported, partial, beta, and experimental in NexUI Designer today, and what that means for a production pipeline." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="Feature status - NexUI Designer | Nex EngineWorks" property="og:title"/><meta content="Supported, partial, beta, and experimental features, listed honestly." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_891ac5d2e3">Feature status - NexUI Designer | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_30bfc21539" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_4aef351572">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_aa1deecda1">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_5ea12589d1" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_f2ef220053">Nex</strong><span data-content="content_0f4ce6be55">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_b1c20405c5">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_74321df807" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_1d7e5b1057"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_52c374dd31" id="languageSelect">
+<option data-content="content_a57506f7ce" value="en">English</option><option data-content="content_f9be34e0bf" value="ko">한국어</option><option data-content="content_36c3125c28" value="ja">日本語</option>
+<option data-content="content_fc8b165b8a" value="zh-CN">简体中文</option><option data-content="content_8524f2ca07" value="zh-TW">繁體中文</option><option data-content="content_bfdf53f2ae" value="es">Español</option>
+<option data-content="content_99b02fa074" value="fr">Français</option><option data-content="content_2dd14368f2" value="de">Deutsch</option><option data-content="content_bce25dd190" value="pt-BR">Português</option><option data-content="content_fe70c1fa90" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_e833d6e41d" data-content-title="content_fe17b10217" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-nexui-designer.html">NexUI Designer</a></li><li>Feature status</li></ol>
-  <h1 style="font-size:clamp(34px,4.6vw,54px)">Feature status</h1>
-  <p class="page-lead" style="margin-top:16px">NexUI Designer is a development-phase package. This page is the list to read before committing a pipeline to any part of it.</p>
-  <div class="tags" style="margin-top:18px"><span class="status is-progress">Development phase</span><span class="tag">NexUI Core 0.1.0</span><span class="tag">Unity 6000.4</span></div>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_c3ebcd3dca" href="docs-nexui-designer.html">NexUI Designer</a></li><li data-i18n="featureStatus">Feature status</li></ol>
+<h1 data-i18n="featureStatus" style="font-size:clamp(34px,4.6vw,54px)">Feature status</h1>
+<p class="page-lead" data-content="content_56a767072e" style="margin-top:16px">NexUI Designer is a development-phase package. This page is the list to read before committing a pipeline to any part of it.</p>
+<div class="tags" style="margin-top:18px"><span class="status is-progress" data-content="content_ccabdfe057">Development phase</span><span class="tag" data-content="content_1c33e0e0e1">NexUI Core 0.1.0</span><span class="tag" data-content="content_6ea4afd0e7">Unity 6000.4</span></div>
 </div></section>
-
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="NexUI Designer documentation">
-    <a href="docs-nexui-designer.html" data-i18n="contents"></a>
-    <a href="docs-designer-interface.html">Designer window</a>
-    <a href="docs-designer-binding.html">Binding and motion</a>
-    <a href="docs-designer-feature-status.html" style="color:var(--text);background:rgba(255,255,255,.05)">Feature status</a>
-    <a href="docs-core-architecture.html">Core: architecture</a>
-    <a href="community-bug-report.html" data-i18n="bugTitle"></a>
-  </aside>
-
-  <div class="docs-main">
-    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
-      <li><a href="#labels">What the labels mean</a></li>
-      <li><a href="#supported">Supported</a></li>
-      <li><a href="#partial">Partial</a></li>
-      <li><a href="#beta">Beta</a></li>
-      <li><a href="#experimental">Experimental</a></li>
-      <li><a href="#requirements">Version requirements</a></li>
-      <li><a href="#advice">Choosing what to rely on</a></li>
-    </ul></nav>
-
-    <article class="prose" style="max-width:none">
-      <h2 id="labels">What the labels mean</h2>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Label</th><th>Meaning</th></tr></thead><tbody>
-        <tr><td><span class="status is-live">Supported</span></td><td>Works, and is expected to keep working. Safe to build on.</td></tr>
-        <tr><td><span class="status is-progress">Partial</span></td><td>Works for common cases; known gaps remain.</td></tr>
-        <tr><td><span class="status is-progress">Beta</span></td><td>Usable, still changing. Expect behaviour to shift between versions.</td></tr>
-        <tr><td><span class="status is-planned">Experimental</span></td><td>Exploratory. Do not build a pipeline on it.</td></tr>
-      </tbody></table></div>
-
-      <h2 id="supported">Supported</h2>
-      <div class="doc-tree">
-        <div class="doc-group"><h3>Editing <span class="status is-live" data-i18n="available"></span></h3><ul>
-          <li>Single, multiple, and box selection</li><li>Move, resize, align, group</li>
-          <li>Unified Inspector</li>
-        </ul></div>
-        <div class="doc-group"><h3>Binding <span class="status is-live" data-i18n="available"></span></h3><ul>
-          <li>Text binding</li><li>Value binding</li><li>Visibility binding</li>
-          <li>Class binding</li><li>Command binding</li>
-        </ul></div>
-        <div class="doc-group"><h3>Preview and validation <span class="status is-live" data-i18n="available"></span></h3><ul>
-          <li>Designer preview</li><li>Interactive log</li><li>Scenario apply</li>
-          <li>Scenario timeline</li><li>Validation and save report</li><li>Setup Doctor</li>
-        </ul></div>
-        <div class="doc-group"><h3>Motion <span class="status is-live" data-i18n="available"></span></h3><ul>
-          <li>Motion clip editing</li><li>Direct clip playback</li>
-          <li>Motion trigger runtime connection</li><li>AnimationClip import and export</li>
-        </ul></div>
-        <div class="doc-group"><h3>Output and migration <span class="status is-live" data-i18n="available"></span></h3><ul>
-          <li>UI Toolkit general save</li><li>Migration scan and apply</li>
-          <li>Runtime snapshot</li><li>Runtime overlay</li>
-        </ul></div>
-      </div>
-
-      <h2 id="partial">Partial</h2>
-      <div class="doc-tree">
-        <div class="doc-group"><h3>Known gaps <span class="status is-progress" data-i18n="inDevelopment"></span></h3><ul>
-          <li>Auto layout and constraints</li><li>Component registry</li>
-          <li>uGUI prefab save</li><li>Legacy motion graph</li>
-        </ul></div>
-      </div>
-      <p class="note">uGUI prefab save being partial is the single most important entry on this page. If your project is uGUI and depends on writing prefabs from Designer, test that path against your own screens before planning around it.</p>
-
-      <h2 id="beta">Beta</h2>
-      <div class="doc-tree">
-        <div class="doc-group"><h3>Components <span class="status is-progress">Beta</span></h3><ul>
-          <li>Component properties (typed schema)</li><li>Reusable component definition and instance</li>
-          <li>Component slots and exposed property overrides</li><li>Component variants</li>
-          <li>Component detach and swap</li>
-        </ul></div>
-        <div class="doc-group"><h3>Assets and assistance <span class="status is-progress">Beta</span></h3><ul>
-          <li>Assets panel</li><li>Asset to canvas drag and drop</li>
-          <li>AI assistant</li><li>Figma authentication, query, and frame import</li>
-        </ul></div>
-        <div class="doc-group"><h3>Authoring helpers <span class="status is-progress">Beta</span></h3><ul>
-          <li>Screen creation wizard</li><li>Transition presets</li>
-          <li>Preview scenario sprites and lists</li><li>Auto layout detection and conversion</li>
-          <li>Anchor recommendation</li><li>Validation auto fix</li>
-        </ul></div>
-      </div>
-
-      <h2 id="experimental">Experimental</h2>
-      <div class="doc-tree">
-        <div class="doc-group"><h3>Not for production <span class="status is-planned">Experimental</span></h3><ul>
-          <li>Motion graph</li><li>Motion state machine</li>
-          <li>Screen flow</li><li>Design tokens</li>
-        </ul></div>
-      </div>
-      <p>Clip-based motion is the supported route; the graph and state machine are the exploration of what replaces it later.</p>
-
-      <h2 id="requirements">Version requirements</h2>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Requirement</th><th>Version</th></tr></thead><tbody>
-        <tr><td>Unity Editor</td><td>6000.4 or newer</td></tr>
-        <tr><td>NexUI Core</td><td>0.1.0</td></tr>
-        <tr><td>UniTask</td><td>2.5.10</td></tr>
-      </tbody></table></div>
-      <p>Designer and Core are versioned together at this stage. Mixing a newer Designer with an older Core is untested.</p>
-
-      <h2 id="advice">Choosing what to rely on</h2>
-      <ul class="feature-list">
-        <li>Build on the Supported list; treat Beta as convenience you can live without</li>
-        <li>Keep authored keys and screen keys stable — they are the contract with your code</li>
-        <li>Version control the generated backend assets, not just the metadata</li>
-        <li>Re-run validation after a package update, before shipping</li>
-        <li>Report gaps with a reproduction project; that is what moves items off Partial</li>
-      </ul>
-      <p class="note">This page reflects the package's own feature status document. When your installed version disagrees with it, the version in the package wins — and a <a href="community-bug-report.html">report</a> helps us fix the page.</p>
-    </article>
-
-    <div class="doc-nextprev">
-      <a href="docs-designer-binding.html"><small data-i18n="prev">Previous</small><strong>Binding and motion</strong></a>
-      <a class="is-next" href="docs-worldbuilder-overview.html"><small data-i18n="next">Next</small><strong>WorldBuilder overview</strong></a>
-    </div>
-  </div>
+<aside aria-label="NexUI Designer documentation" class="docs-sidebar" data-content-aria-label="content_ca5464d5c5">
+<a data-i18n="contents" href="docs-nexui-designer.html"></a>
+<a data-content="content_53ba4cf50e" href="docs-designer-interface.html">Designer window</a>
+<a data-content="content_1ecdd7bb78" href="docs-designer-binding.html">Binding and motion</a>
+<a data-i18n="featureStatus" href="docs-designer-feature-status.html" style="color:var(--text);background:rgba(255,255,255,.05)">Feature status</a>
+<a data-content="content_3e1d94ee83" href="docs-core-architecture.html">Core: architecture</a>
+<a data-i18n="bugTitle" href="community-bug-report.html"></a>
+</aside>
+<div class="docs-main">
+<nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+<li><a data-content="content_da61e87729" href="#labels">What the labels mean</a></li>
+<li><a data-content="content_d3e94ad9b1" href="#supported">Supported</a></li>
+<li><a data-content="content_d8de1a45a2" href="#partial">Partial</a></li>
+<li><a data-content="content_712226be39" href="#beta">Beta</a></li>
+<li><a data-content="content_390ec2087f" href="#experimental">Experimental</a></li>
+<li><a data-content="content_bbf3dada29" href="#requirements">Version requirements</a></li>
+<li><a data-content="content_0d2433d121" href="#advice">Choosing what to rely on</a></li>
+</ul></nav>
+<article class="prose" style="max-width:none">
+<h2 data-content="content_da61e87729" id="labels">What the labels mean</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_6b4f95b5f9">Label</th><th data-content="content_2b28c61dd8">Meaning</th></tr></thead><tbody>
+<tr><td><span class="status is-live" data-content="content_d3e94ad9b1">Supported</span></td><td data-content="content_296989f875">Works, and is expected to keep working. Safe to build on.</td></tr>
+<tr><td><span class="status is-progress" data-content="content_d8de1a45a2">Partial</span></td><td data-content="content_8308b109af">Works for common cases; known gaps remain.</td></tr>
+<tr><td><span class="status is-progress" data-content="content_712226be39">Beta</span></td><td data-content="content_75817680f6">Usable, still changing. Expect behaviour to shift between versions.</td></tr>
+<tr><td><span class="status is-planned" data-content="content_390ec2087f">Experimental</span></td><td data-content="content_7bd2bd38d9">Exploratory. Do not build a pipeline on it.</td></tr>
+</tbody></table></div>
+<h2 data-content="content_d3e94ad9b1" id="supported">Supported</h2>
+<div class="doc-tree">
+<div class="doc-group"><h3 data-content="content_0cb1721169">Editing<span class="status is-live" data-i18n="available"></span></h3><ul>
+<li data-content="content_0b9ef7b91f">Single, multiple, and box selection</li><li data-content="content_ccda37f74c">Move, resize, align, group</li>
+<li data-content="content_e811d9bd85">Unified Inspector</li>
+</ul></div>
+<div class="doc-group"><h3 data-content="content_029db0417f">Binding<span class="status is-live" data-i18n="available"></span></h3><ul>
+<li data-content="content_9ef74c6118">Text binding</li><li data-content="content_ecf1e2a7d4">Value binding</li><li data-content="content_3392ce5dc3">Visibility binding</li>
+<li data-content="content_2973ec70d6">Class binding</li><li data-content="content_ab4d5ee751">Command binding</li>
+</ul></div>
+<div class="doc-group"><h3 data-content="content_1f6adca67b">Preview and validation<span class="status is-live" data-i18n="available"></span></h3><ul>
+<li data-content="content_c9366df473">Designer preview</li><li data-content="content_50a834d877">Interactive log</li><li data-content="content_6098bd495d">Scenario apply</li>
+<li data-content="content_0d39e60c0f">Scenario timeline</li><li data-content="content_07ca648281">Validation and save report</li><li data-content="content_ce91d6cbfe">Setup Doctor</li>
+</ul></div>
+<div class="doc-group"><h3 data-i18n="motion">Motion <span class="status is-live" data-i18n="available"></span></h3><ul>
+<li data-content="content_a4d364abbc">Motion clip editing</li><li data-content="content_9da223ecf8">Direct clip playback</li>
+<li data-content="content_e0e3f1518c">Motion trigger runtime connection</li><li data-content="content_eceadc5f66">AnimationClip import and export</li>
+</ul></div>
+<div class="doc-group"><h3 data-content="content_b2ebe7ed1e">Output and migration<span class="status is-live" data-i18n="available"></span></h3><ul>
+<li data-content="content_5da7c1cdbc">UI Toolkit general save</li><li data-content="content_be8d5486ad">Migration scan and apply</li>
+<li data-content="content_1087ad6647">Runtime snapshot</li><li data-content="content_7cd01d6943">Runtime overlay</li>
+</ul></div>
+</div>
+<h2 data-content="content_d8de1a45a2" id="partial">Partial</h2>
+<div class="doc-tree">
+<div class="doc-group"><h3 data-content="content_0bad83d3e2">Known gaps<span class="status is-progress" data-i18n="inDevelopment"></span></h3><ul>
+<li data-content="content_1aec6f04af">Auto layout and constraints</li><li data-content="content_1c22444465">Component registry</li>
+<li data-content="content_85899d3ed2">uGUI prefab save</li><li data-content="content_c4fc5600a9">Legacy motion graph</li>
+</ul></div>
+</div>
+<p class="note" data-content="content_75df5a4c47">uGUI prefab save being partial is the single most important entry on this page. If your project is uGUI and depends on writing prefabs from Designer, test that path against your own screens before planning around it.</p>
+<h2 data-content="content_712226be39" id="beta">Beta</h2>
+<div class="doc-tree">
+<div class="doc-group"><h3 data-content="content_73581cfeac">Components<span class="status is-progress" data-content="content_712226be39">Beta</span></h3><ul>
+<li data-content="content_ad3f9f2632">Component properties (typed schema)</li><li data-content="content_4ac2edc62c">Reusable component definition and instance</li>
+<li data-content="content_1ae8e1b2d8">Component slots and exposed property overrides</li><li data-content="content_20f254fa75">Component variants</li>
+<li data-content="content_1ae2cab5f6">Component detach and swap</li>
+</ul></div>
+<div class="doc-group"><h3 data-content="content_a47be5f440">Assets and assistance<span class="status is-progress" data-content="content_712226be39">Beta</span></h3><ul>
+<li data-content="content_824701918d">Assets panel</li><li data-content="content_000788a6da">Asset to canvas drag and drop</li>
+<li data-content="content_a8aac683f3">AI assistant</li><li data-content="content_2c5b6e5a30">Figma authentication, query, and frame import</li>
+</ul></div>
+<div class="doc-group"><h3 data-content="content_97f989661f">Authoring helpers<span class="status is-progress" data-content="content_712226be39">Beta</span></h3><ul>
+<li data-content="content_e563728940">Screen creation wizard</li><li data-content="content_066600f3c2">Transition presets</li>
+<li data-content="content_dddc1d0f5a">Preview scenario sprites and lists</li><li data-content="content_7f1b816153">Auto layout detection and conversion</li>
+<li data-content="content_4e9ed42b66">Anchor recommendation</li><li data-content="content_92b816b349">Validation auto fix</li>
+</ul></div>
+</div>
+<h2 data-content="content_390ec2087f" id="experimental">Experimental</h2>
+<div class="doc-tree">
+<div class="doc-group"><h3 data-content="content_ff1c6fb8aa">Not for production<span class="status is-planned" data-content="content_390ec2087f">Experimental</span></h3><ul>
+<li data-content="content_167f60767c">Motion graph</li><li data-content="content_6f7c0bea21">Motion state machine</li>
+<li data-content="content_6526576919">Screen flow</li><li data-content="content_9a1b79ba04">Design tokens</li>
+</ul></div>
+</div>
+<p data-content="content_8b6aaee454">Clip-based motion is the supported route; the graph and state machine are the exploration of what replaces it later.</p>
+<h2 data-content="content_bbf3dada29" id="requirements">Version requirements</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_1ac40e3b8e">Requirement</th><th data-content="content_7c2cdf18bb">Version</th></tr></thead><tbody>
+<tr><td data-content="content_c7dffcb403">Unity Editor</td><td data-content="content_fe1b17d3f5">6000.4 or newer</td></tr>
+<tr><td data-content="content_7b1e0e9225">NexUI Core</td><td data-content="content_f4bce21e8a">0.1.0</td></tr>
+<tr><td data-content="content_5a40db4d0c">UniTask</td><td data-content="content_3f3990a1d9">2.5.10</td></tr>
+</tbody></table></div>
+<p data-content="content_a77eea0fed">Designer and Core are versioned together at this stage. Mixing a newer Designer with an older Core is untested.</p>
+<h2 data-content="content_0d2433d121" id="advice">Choosing what to rely on</h2>
+<ul class="feature-list">
+<li data-content="content_7a5eb5ae70">Build on the Supported list; treat Beta as convenience you can live without</li>
+<li data-content="content_17c64d2459">Keep authored keys and screen keys stable — they are the contract with your code</li>
+<li data-content="content_978044c4a5">Version control the generated backend assets, not just the metadata</li>
+<li data-content="content_89f6fa48c4">Re-run validation after a package update, before shipping</li>
+<li data-content="content_cf5aceafd3">Report gaps with a reproduction project; that is what moves items off Partial</li>
+</ul>
+<p class="note" data-content="content_92538162f6">This page reflects the package's own feature status document. When your installed version disagrees with it, the version in the package wins — and a<a data-content="content_7e228ae8fd" href="community-bug-report.html">report</a> helps us fix the page.</p>
+</article>
+<div class="doc-nextprev">
+<a href="docs-designer-binding.html"><small data-i18n="prev">Previous</small><strong data-content="content_1ecdd7bb78">Binding and motion</strong></a>
+<a class="is-next" href="docs-worldbuilder-overview.html"><small data-i18n="next">Next</small><strong data-content="content_642ff77ef1">WorldBuilder overview</strong></a>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_f2ef220053">Nex</strong><span data-content="content_0f4ce6be55">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_c5826d2c65">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_4aef351572" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_7b1e0e9225" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_c3ebcd3dca" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_cd85bd5004" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_aa1deecda1" href="community.html">Discord</a></li><li><a data-content="content_d0c765763a" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

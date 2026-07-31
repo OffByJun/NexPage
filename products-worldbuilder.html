@@ -1,90 +1,108 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="WorldBuilder is an upcoming modular Unity editor toolkit for creating and managing game environments."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="WorldBuilder | Nex EngineWorks"><meta property="og:description" content="An upcoming modular Unity editor toolkit for creating and managing game environments."><meta property="og:type" content="website">
-<title>WorldBuilder | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="products">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" class="active" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="community.html" data-i18n="navCta"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="WorldBuilder is an upcoming modular Unity editor toolkit for creating and managing game environments." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="WorldBuilder | Nex EngineWorks" property="og:title"/><meta content="An upcoming modular Unity editor toolkit for creating and managing game environments." property="og:description"/><meta content="website" property="og:type"/>
+<title data-content="content_78946141a7">WorldBuilder | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="products page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_8800621ca3" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_6fc8f847d2">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_d5be027292">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_a4e80b7a52" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_9c26850e4d">Nex</strong><span data-content="content_30fac25f7c">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_39ec8d0ac1">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_a7ac062555" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_7eeaaf3527"><a data-i18n="navHome" href="index.html">Home</a><a class="active" data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_7eddef65cc" id="languageSelect">
+<option data-content="content_e5fd5f788e" value="en">English</option><option data-content="content_60e33054ec" value="ko">한국어</option><option data-content="content_5b54b070ee" value="ja">日本語</option>
+<option data-content="content_25d7dd8710" value="zh-CN">简体中文</option><option data-content="content_72cc35c60c" value="zh-TW">繁體中文</option><option data-content="content_c30d462444" value="es">Español</option>
+<option data-content="content_2fd598807c" value="fr">Français</option><option data-content="content_d979fae43f" value="de">Deutsch</option><option data-content="content_e8af04664d" value="pt-BR">Português</option><option data-content="content_451e1432df" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_8f357be32c" data-content-title="content_a141a7e9f6" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="products.html" data-i18n="navProducts"></a></li><li>WorldBuilder</li></ol>
-  <div class="page-hero-grid">
-    <div><p class="kicker" data-i18n="worldBadge"></p><h1 data-i18n="worldPageTitle"></h1></div>
-    <div><p class="page-lead" data-i18n="worldPageCopy"></p>
-      <div class="actions"><a class="button button-discord" href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer" data-i18n="joinDiscord"></a><a class="button button-secondary" href="docs-worldbuilder-overview.html" data-i18n="readDocs"></a></div>
-      <div class="hero-meta"><span class="status is-progress" data-i18n="inDevelopment"></span></div>
-    </div>
-  </div>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navProducts" href="products.html"></a></li><li data-content="content_6ca184b3c8">WorldBuilder</li></ol>
+<div class="page-hero-grid">
+<div><p class="kicker" data-i18n="worldBadge"></p><h1 data-i18n="worldPageTitle"></h1></div>
+<div><p class="page-lead" data-i18n="worldPageCopy"></p>
+<div class="actions"><a class="button button-discord magnetic" data-i18n="joinDiscord" href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank"></a><a class="button button-secondary magnetic" data-i18n="readDocs" href="docs-worldbuilder-overview.html"></a></div>
+<div class="hero-meta"><span class="status is-progress" data-i18n="inDevelopment"></span></div>
+</div>
+</div>
 </div></section>
-
 <section><div class="shell split">
-  <div class="sticky"><p class="kicker" data-i18n="worldDirectionTitle"></p><h2 data-i18n="worldDirectionCopy"></h2></div>
-  <div>
-    <p class="kicker" data-i18n="worldFlowTitle"></p>
-    <ol class="flow">
-      <li><strong>Block out</strong><span>Rough in the shape of the space.</span></li>
-      <li><strong>Paint</strong><span>Place content across the blockout.</span></li>
-      <li><strong>Organise</strong><span>Group and name what is in the scene.</span></li>
-      <li><strong>Iterate</strong><span>Revise without rebuilding the level.</span></li>
-      <li><strong>Hand off</strong><span>Pass the scene into the project pipeline.</span></li>
-    </ol>
-  </div>
+<div class="sticky"><p class="kicker" data-i18n="worldDirectionTitle"></p><h2 data-i18n="worldDirectionCopy"></h2></div>
+<div>
+<p class="kicker" data-i18n="worldFlowTitle"></p>
+<ol class="flow">
+<li><strong data-content="content_7203bed49d">Block out</strong><span data-content="content_3cdf79c007">Rough in the shape of the space.</span></li>
+<li><strong data-content="content_554739af05">Paint</strong><span data-content="content_55a677afaa">Place content across the blockout.</span></li>
+<li><strong data-content="content_f2aa7ed117">Organise</strong><span data-content="content_4020ffffd1">Group and name what is in the scene.</span></li>
+<li><strong data-content="content_2d582fddc3">Iterate</strong><span data-content="content_5e83595815">Revise without rebuilding the level.</span></li>
+<li><strong data-content="content_9f4376c3c2">Hand off</strong><span data-content="content_1f2beb39ef">Pass the scene into the project pipeline.</span></li>
+</ol>
+</div>
 </div></section>
-
 <section><div class="shell">
-  <div class="section-head"><p class="kicker" data-i18n="worldModulesTitle"></p><h2 data-i18n="worldStatusTitle"></h2><p class="section-copy" data-i18n="worldModulesCopy"></p></div>
-  <div class="doc-tree">
-    <div class="doc-group"><h3>World editing <span class="status is-live">Active</span></h3><p>Terrain paint, voxel paint, mesh editing, and the prefab brush.</p></div>
-    <div class="doc-group"><h3>Environment system <span class="status is-live">Active</span></h3><p>Biome management plus water, air, temperature, pressure, toxic, and visibility zones.</p></div>
-    <div class="doc-group"><h3>Gameplay tools <span class="status is-live">Active</span></h3><p>Spawn editor, spawn heatmap, creature zones, event triggers, pathfinding support.</p></div>
-    <div class="doc-group"><h3>Utilities <span class="status is-live">Active</span></h3><p>Grid visualisation, material batch operations, export tools.</p></div>
-    <div class="doc-group"><h3>Extension tools <span class="status is-live">Active</span></h3><p>Around thirty smaller tools across productivity, debug, automation, import, and rendering.</p></div>
-    <div class="doc-group"><h3>Runtime editing <span class="status is-planned" data-i18n="planned"></span></h3><p>On the roadmap, not implemented.</p></div>
-    <div class="doc-group"><h3>Declared compatibility <span class="status is-planned" data-i18n="planned"></span></h3><p>Unity version, dependencies, and licence are not declared in the repository yet.</p></div>
-  </div>
+<div class="section-head"><p class="kicker" data-i18n="worldModulesTitle"></p><h2 data-i18n="worldStatusTitle"></h2><p class="section-copy" data-i18n="worldModulesCopy"></p></div>
+<div class="doc-tree">
+<div class="doc-group"><h3 data-content="content_10fb0c9996">World editing<span class="status is-live" data-i18n="active">Active</span></h3><p data-content="content_15a216afab">Terrain paint, voxel paint, mesh editing, and the prefab brush.</p></div>
+<div class="doc-group"><h3 data-content="content_e14840f543">Environment system<span class="status is-live" data-i18n="active">Active</span></h3><p data-content="content_ae3bbfc509">Biome management plus water, air, temperature, pressure, toxic, and visibility zones.</p></div>
+<div class="doc-group"><h3 data-content="content_29a582c489">Gameplay tools<span class="status is-live" data-i18n="active">Active</span></h3><p data-content="content_695c71ede6">Spawn editor, spawn heatmap, creature zones, event triggers, pathfinding support.</p></div>
+<div class="doc-group"><h3 data-content="content_f0b69d6775">Utilities<span class="status is-live" data-i18n="active">Active</span></h3><p data-content="content_3051221f8b">Grid visualisation, material batch operations, export tools.</p></div>
+<div class="doc-group"><h3 data-content="content_f8397c5413">Extension tools<span class="status is-live" data-i18n="active">Active</span></h3><p data-content="content_b0281f8a44">Around thirty smaller tools across productivity, debug, automation, import, and rendering.</p></div>
+<div class="doc-group"><h3 data-content="content_3311409bac">Runtime editing<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_31e63b8678">On the roadmap, not implemented.</p></div>
+<div class="doc-group"><h3 data-content="content_e2fd2bb39e">Declared compatibility<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_3a7c6cc59a">Unity version, dependencies, and licence are not declared in the repository yet.</p></div>
+</div>
 </div></section>
-
 <section><div class="shell">
-  <div class="section-head"><p class="kicker" data-i18n="worldShotsTitle"></p><h2 data-i18n="worldShotsCopy"></h2></div>
-  <div class="slot" data-i18n="worldShotsCopy"></div>
+<div class="section-head"><p class="kicker" data-i18n="worldShotsTitle"></p><h2 data-i18n="worldShotsCopy"></h2></div>
+<div class="slot" data-i18n="worldShotsCopy"></div>
 </div></section>
-
 <section><div class="shell"><div class="cta-band">
-  <div><h2 data-i18n="worldStatusTitle"></h2><p class="section-copy" data-i18n="worldStatusCopy"></p></div>
-  <div class="cta-actions"><a class="button button-discord" href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer" data-i18n="joinDiscord"></a><a class="button button-secondary" href="community-feature-request.html" data-i18n="featureTitle"></a></div>
+<div><h2 data-i18n="worldStatusTitle"></h2><p class="section-copy" data-i18n="worldStatusCopy"></p></div>
+<div class="cta-actions"><a class="button button-discord magnetic" data-i18n="joinDiscord" href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank"></a><a class="button button-secondary magnetic" data-i18n="featureTitle" href="community-feature-request.html"></a></div>
 </div></div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_9c26850e4d">Nex</strong><span data-content="content_30fac25f7c">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_28ce27abb4">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_6fc8f847d2" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_c4e1aad645" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_cfe2c03a82" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_6ca184b3c8" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_d5be027292" href="community.html">Discord</a></li><li><a data-content="content_bfc4227615" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

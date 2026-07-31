@@ -1,149 +1,161 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="NexUI state and binding: UIStateStore, UIActionResolver, and the six binder types with working C# examples."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="State and binding - NexUI Core | Nex EngineWorks"><meta property="og:description" content="UIStateStore, UIActionResolver, and the binder types."><meta property="og:type" content="article">
-<title>State and binding - NexUI Core | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="docs-nexui-core.html" data-i18n="navDocs"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="NexUI state and binding: UIStateStore, UIActionResolver, and the six binder types with working C# examples." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="State and binding - NexUI Core | Nex EngineWorks" property="og:title"/><meta content="UIStateStore, UIActionResolver, and the binder types." property="og:description"/><meta content="article" property="og:type"/>
+<title data-content="content_68c1ce1d9e">State and binding - NexUI Core | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_2ca9009efd" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_6bddea8e2c">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_3393c8a04f">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_92997dec9a" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_bc513215b6">Nex</strong><span data-content="content_dc0802ed19">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_409f350260">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_97306dd98d" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_3ac628e7e7"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_8d7d616a0c" id="languageSelect">
+<option data-content="content_0ea5a24b43" value="en">English</option><option data-content="content_762bb58c28" value="ko">한국어</option><option data-content="content_f3da1c6a61" value="ja">日本語</option>
+<option data-content="content_7c7db1838d" value="zh-CN">简体中文</option><option data-content="content_4b449e9da6" value="zh-TW">繁體中文</option><option data-content="content_5fc5f5cc3c" value="es">Español</option>
+<option data-content="content_bbcfc4d86e" value="fr">Français</option><option data-content="content_ee3aa6967c" value="de">Deutsch</option><option data-content="content_2491109508" value="pt-BR">Português</option><option data-content="content_5766bad14c" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_3d56db7592" data-content-title="content_a3348fe85b" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero" style="padding:56px 0 40px"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="docs-nexui-core.html">NexUI Core</a></li><li>State and binding</li></ol>
-  <h1 style="font-size:clamp(34px,4.6vw,54px)">State and binding</h1>
-  <p class="page-lead" style="margin-top:16px">Binders connect a UI element to a string key. The key resolves against a state store for values, or an action resolver for commands. Neither side knows which UI backend is rendering.</p>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li><a data-content="content_cb6fc9ff7c" href="docs-nexui-core.html">NexUI Core</a></li><li data-i18n="stateBinding">State and binding</li></ol>
+<h1 data-i18n="stateBinding" style="font-size:clamp(34px,4.6vw,54px)">State and binding</h1>
+<p class="page-lead" data-content="content_a2ecde5071" style="margin-top:16px">Binders connect a UI element to a string key. The key resolves against a state store for values, or an action resolver for commands. Neither side knows which UI backend is rendering.</p>
 </div></section>
-
 <section style="padding:0 0 100px"><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="NexUI Core documentation">
-    <a href="docs-nexui-core.html" data-i18n="contents"></a>
-    <a href="docs-core-installation.html">Installation</a>
-    <a href="docs-core-quick-start.html">Quick start</a>
-    <a href="docs-core-architecture.html">Architecture</a>
-    <a href="docs-core-state-binding.html" style="color:var(--text);background:rgba(255,255,255,.05)">State and binding</a>
-    <a href="docs-nexui-designer.html">NexUI Designer docs</a>
-    <a href="docs-designer-binding.html">Designer: binding UI</a>
-  </aside>
+<aside aria-label="NexUI Core documentation" class="docs-sidebar" data-content-aria-label="content_02cd5edc90">
+<a data-i18n="contents" href="docs-nexui-core.html"></a>
+<a data-i18n="installation" href="docs-core-installation.html">Installation</a>
+<a data-i18n="quickStart" href="docs-core-quick-start.html">Quick start</a>
+<a data-i18n="architecture" href="docs-core-architecture.html">Architecture</a>
+<a data-i18n="stateBinding" href="docs-core-state-binding.html" style="color:var(--text);background:rgba(255,255,255,.05)">State and binding</a>
+<a data-content="content_af4551e97d" href="docs-nexui-designer.html">NexUI Designer docs</a>
+<a data-content="content_b6b2c2229c" href="docs-designer-binding.html">Designer: binding UI</a>
+</aside>
+<div class="docs-main">
+<nav class="toc" data-toc="" style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
+<li><a data-content="content_611e97dff1" href="#binders">Binder types</a></li>
+<li><a data-content="content_1051deb299" href="#store">UIStateStore</a></li>
+<li><a data-content="content_2f65193bf3" href="#actions">UIActionResolver</a></li>
+<li><a data-content="content_7f440f20be" href="#example">Complete example</a></li>
+<li><a data-content="content_9242eb9668" href="#keys">Key naming</a></li>
+<li><a data-content="content_5a5715c2f4" href="#lifetime">Lifetime and cleanup</a></li>
+<li><a data-content="content_346ea5fdb6" href="#pitfalls">Pitfalls</a></li>
+</ul></nav>
+<article class="prose" style="max-width:none">
+<h2 data-content="content_611e97dff1" id="binders">Binder types</h2>
+<p data-content="content_65d1cf7697">Six binding channels exist. Five have a dedicated binder class; interactability does not, and is left to the project.</p>
+<div class="table-wrap"><table class="compare"><thead><tr><th data-content="content_1aca26118b">Channel</th><th data-content="content_88b5ff2cdf">Class</th><th data-content="content_f1b0f845ad">Value type</th><th data-content="content_e2ad18dacf">Behaviour</th></tr></thead><tbody>
+<tr><td data-content="content_25d03c4f9e">Text</td><td><span class="mono" data-content="content_db16b56e32">UITextBinder</span></td><td data-content="content_5f83fe7fe7">any</td><td data-content="content_588d1378d9">Displays the value via<span class="mono" data-content="content_21a13d8447">ToString()</span></td></tr>
+<tr><td data-content="content_28d9de7e60">Value</td><td><span class="mono" data-content="content_301d066bea">UIValueBinder</span></td><td><span class="mono" data-content="content_02476d3549">float</span></td><td data-content="content_97fe32e417">Watches a numeric value</td></tr>
+<tr><td data-content="content_5e5f18017b">Visibility</td><td><span class="mono" data-content="content_857d2ff52e">UIVisibilityBinder</span></td><td><span class="mono" data-content="content_373a8f540c">bool</span></td><td data-content="content_22fdcba215">Shows or hides the element</td></tr>
+<tr><td data-content="content_88b5ff2cdf">Class</td><td><span class="mono" data-content="content_1162df35d6">UIClassBinder</span></td><td><span class="mono" data-content="content_373a8f540c">bool</span></td><td data-content="content_5cb6b6d23c">Toggles a class condition</td></tr>
+<tr><td data-content="content_53a9092c48">Command</td><td><span class="mono" data-content="content_bd139dca16">UICommandBinder</span></td><td>—</td><td data-content="content_df1902e72a">Invokes a registered action on click</td></tr>
+<tr><td data-content="content_e46e585221">Interactable</td><td data-content="content_a3d1625e25">none</td><td>—</td><td data-content="content_c743abbfe1">No binder ships; implement in your project</td></tr>
+</tbody></table></div>
+<p data-content="content_f8aaf07547">Because<span class="mono" data-content="content_db16b56e32">UITextBinder</span> goes through <span class="mono" data-content="content_21a13d8447">ToString()</span>, a float bound to text renders with the current culture's formatting. Format it yourself into a string state value if you need fixed decimals.</p>
+<h2 data-content="content_1051deb299" id="store">UIStateStore</h2>
+<p data-content="content_94b6960c2b">The store holds values by key and notifies watchers when a key changes.</p>
+<pre class="code"><b data-content="content_96be04a341">using</b> emiteat.NexUI.State;
 
-  <div class="docs-main">
-    <nav class="toc" data-toc style="position:static;margin-bottom:26px"><h4 data-i18n="onThisPage"></h4><ul>
-      <li><a href="#binders">Binder types</a></li>
-      <li><a href="#store">UIStateStore</a></li>
-      <li><a href="#actions">UIActionResolver</a></li>
-      <li><a href="#example">Complete example</a></li>
-      <li><a href="#keys">Key naming</a></li>
-      <li><a href="#lifetime">Lifetime and cleanup</a></li>
-      <li><a href="#pitfalls">Pitfalls</a></li>
-    </ul></nav>
+<b data-content="content_75293deec1">var</b> state = <b data-content="content_c419138765">new</b> UIStateStore();
 
-    <article class="prose" style="max-width:none">
-      <h2 id="binders">Binder types</h2>
-      <p>Six binding channels exist. Five have a dedicated binder class; interactability does not, and is left to the project.</p>
-      <div class="table-wrap"><table class="compare"><thead><tr><th>Channel</th><th>Class</th><th>Value type</th><th>Behaviour</th></tr></thead><tbody>
-        <tr><td>Text</td><td><span class="mono">UITextBinder</span></td><td>any</td><td>Displays the value via <span class="mono">ToString()</span></td></tr>
-        <tr><td>Value</td><td><span class="mono">UIValueBinder</span></td><td><span class="mono">float</span></td><td>Watches a numeric value</td></tr>
-        <tr><td>Visibility</td><td><span class="mono">UIVisibilityBinder</span></td><td><span class="mono">bool</span></td><td>Shows or hides the element</td></tr>
-        <tr><td>Class</td><td><span class="mono">UIClassBinder</span></td><td><span class="mono">bool</span></td><td>Toggles a class condition</td></tr>
-        <tr><td>Command</td><td><span class="mono">UICommandBinder</span></td><td>—</td><td>Invokes a registered action on click</td></tr>
-        <tr><td>Interactable</td><td>none</td><td>—</td><td>No binder ships; implement in your project</td></tr>
-      </tbody></table></div>
-      <p>Because <span class="mono">UITextBinder</span> goes through <span class="mono">ToString()</span>, a float bound to text renders with the current culture's formatting. Format it yourself into a string state value if you need fixed decimals.</p>
+state.<b data-content="content_52fdb5010c">Set</b>(<span data-content="content_074ce33cc3">"player.name"</span>, <span data-content="content_b3c09f5838">"Rell"</span>);
+state.<b data-content="content_52fdb5010c">Set</b>(<span data-content="content_7742ce4e88">"player.health"</span>, 0.75f);
+state.<b data-content="content_52fdb5010c">Set</b>(<span data-content="content_00a25aaa5e">"settings.visible"</span>, <b data-content="content_e96be2b15f">true</b>);</pre>
+<p data-content="content_a26a87d726"><span class="mono" data-content="content_f886085022">Set&lt;T&gt;</span>and<span class="mono" data-content="content_ab2232923c">Watch&lt;T&gt;</span> are typed, and <strong data-content="content_fecd6a111f">the type must match exactly</strong>. A watcher registered as <span class="mono" data-content="content_6b71d2af95">Watch&lt;float&gt;</span> never fires for a key written as an <span class="mono" data-content="content_2cceca76ef">int</span>, and nothing warns you about it. Pick one type per key and keep it.</p>
+<p class="note" data-content="content_193c7fd5ec">A common instance of this bug: writing<span class="mono" data-content="content_5b30796ff4">state.Set("player.health", 1)</span> — an <span class="mono" data-content="content_2cceca76ef">int</span> literal — while a <span class="mono" data-content="content_301d066bea">UIValueBinder</span> waits on a <span class="mono" data-content="content_02476d3549">float</span>. Write <span class="mono" data-content="content_9c7ea94bca">1f</span>.</p>
+<h2 data-content="content_2f65193bf3" id="actions">UIActionResolver</h2>
+<p data-content="content_7da3af6dba">The resolver maps command keys to delegates.</p>
+<pre class="code"><b data-content="content_75293deec1">var</b> actions = <b data-content="content_c419138765">new</b> UIActionResolver();
 
-      <h2 id="store">UIStateStore</h2>
-      <p>The store holds values by key and notifies watchers when a key changes.</p>
-      <pre class="code"><b>using</b> emiteat.NexUI.State;
+actions.<b data-content="content_bfcee68cf5">Register</b>(<span data-content="content_9ec349cc34">"menu.start"</span>, () =&gt; StartGame());
+actions.<b data-content="content_bfcee68cf5">Register</b>(<span data-content="content_aa410eaf6d">"menu.quit"</span>, () =&gt; Application.Quit());</pre>
+<p data-content="content_d6eff522b5">Invoking a key that was never registered logs a console warning and does nothing else. That is deliberate — a missing handler should not take down a menu — but it does mean a dead button is a warning, not an exception. Check the console first.</p>
+<h2 data-content="content_7f440f20be" id="example">Complete example</h2>
+<p data-content="content_689d2e4ece">Binding an element, registering a command, then pushing a value through:</p>
+<pre class="code"><b data-content="content_96be04a341">using</b> emiteat.NexUI.Abstractions;
+<b data-content="content_96be04a341">using</b> emiteat.NexUI.State;
 
-<b>var</b> state = <b>new</b> UIStateStore();
+UIStateStore state = <b data-content="content_c419138765">new</b> UIStateStore();
+UIActionResolver actions = <b data-content="content_c419138765">new</b> UIActionResolver();
 
-state.<b>Set</b>(<span>"player.name"</span>, <span>"Rell"</span>);
-state.<b>Set</b>(<span>"player.health"</span>, 0.75f);
-state.<b>Set</b>(<span>"settings.visible"</span>, <b>true</b>);</pre>
-      <p><span class="mono">Set&lt;T&gt;</span> and <span class="mono">Watch&lt;T&gt;</span> are typed, and <strong>the type must match exactly</strong>. A watcher registered as <span class="mono">Watch&lt;float&gt;</span> never fires for a key written as an <span class="mono">int</span>, and nothing warns you about it. Pick one type per key and keep it.</p>
-      <p class="note">A common instance of this bug: writing <span class="mono">state.Set("player.health", 1)</span> — an <span class="mono">int</span> literal — while a <span class="mono">UIValueBinder</span> waits on a <span class="mono">float</span>. Write <span class="mono">1f</span>.</p>
+<b data-content="content_75293deec1">var</b> textBinding = <b data-content="content_c419138765">new</b> UITextBinder();
+textBinding.<b data-content="content_adb0dcab7f">Bind</b>(element, <span data-content="content_dc5004415f">"key.name"</span>, state);
 
-      <h2 id="actions">UIActionResolver</h2>
-      <p>The resolver maps command keys to delegates.</p>
-      <pre class="code"><b>var</b> actions = <b>new</b> UIActionResolver();
+actions.<b data-content="content_bfcee68cf5">Register</b>(<span data-content="content_9ec349cc34">"menu.start"</span>, () =&gt; StartGame());
+<b data-content="content_75293deec1">var</b> commandBinding = <b data-content="content_c419138765">new</b> UICommandBinder(actions);
+commandBinding.<b data-content="content_adb0dcab7f">Bind</b>(button, <span data-content="content_9ec349cc34">"menu.start"</span>, state);
 
-actions.<b>Register</b>(<span>"menu.start"</span>, () =&gt; StartGame());
-actions.<b>Register</b>(<span>"menu.quit"</span>, () =&gt; Application.Quit());</pre>
-      <p>Invoking a key that was never registered logs a console warning and does nothing else. That is deliberate — a missing handler should not take down a menu — but it does mean a dead button is a warning, not an exception. Check the console first.</p>
-
-      <h2 id="example">Complete example</h2>
-      <p>Binding an element, registering a command, then pushing a value through:</p>
-      <pre class="code"><b>using</b> emiteat.NexUI.Abstractions;
-<b>using</b> emiteat.NexUI.State;
-
-UIStateStore state = <b>new</b> UIStateStore();
-UIActionResolver actions = <b>new</b> UIActionResolver();
-
-<b>var</b> textBinding = <b>new</b> UITextBinder();
-textBinding.<b>Bind</b>(element, <span>"key.name"</span>, state);
-
-actions.<b>Register</b>(<span>"menu.start"</span>, () =&gt; StartGame());
-<b>var</b> commandBinding = <b>new</b> UICommandBinder(actions);
-commandBinding.<b>Bind</b>(button, <span>"menu.start"</span>, state);
-
-state.<b>Set</b>(<span>"key.name"</span>, <span>"value"</span>);
-textBinding.<b>Unbind</b>();  <i>// cleanup</i></pre>
-      <p>Note the shape of the API: <span class="mono">Bind(target, key, state)</span> on every binder, and <span class="mono">UICommandBinder</span> takes the resolver in its constructor because it needs both — the resolver for the handler, the store for conditions.</p>
-      <p>The <span class="mono">element</span> and <span class="mono">button</span> arguments are backend-neutral handles, not <span class="mono">VisualElement</span> or <span class="mono">GameObject</span>. That is the point of the abstraction: the same binding code runs against UI Toolkit and uGUI. See <a href="docs-core-architecture.html">Architecture</a>.</p>
-
-      <h2 id="keys">Key naming</h2>
-      <p>Keys are arbitrary strings; no convention is enforced. The samples and docs use dot-separated paths, and it is worth copying that: <span class="mono">player.name</span>, <span class="mono">player.health</span>, <span class="mono">settings.visible</span>, <span class="mono">menu.start</span>.</p>
-      <p>In Designer metadata the same strings live in the fields <span class="mono">textKey</span>, <span class="mono">valueKey</span>, <span class="mono">visibilityKey</span>, <span class="mono">classKey</span>, and <span class="mono">commandKey</span>. Designer stores the identifier; it does not create the state or the handler. Authoring a key in Designer and never registering it at runtime produces exactly the silent-but-warned button described above.</p>
-
-      <h2 id="lifetime">Lifetime and cleanup</h2>
-      <p>Every binder has <span class="mono">Unbind()</span>. Call it when the screen closes or the element is destroyed. A binder that outlives its element holds a reference to it and keeps receiving state changes for a target that is gone.</p>
-      <p>Practical rule: create binders where you create the screen, and unbind in the same place you tear it down. If you keep a list of the binders a screen created, closing the screen becomes one loop.</p>
-
-      <h2 id="pitfalls">Pitfalls</h2>
-      <ul class="feature-list">
-        <li>Type mismatch between <span class="mono">Set&lt;T&gt;</span> and <span class="mono">Watch&lt;T&gt;</span> — silent, no callback</li>
-        <li>Command key authored in Designer, never registered — console warning only</li>
-        <li>Binder never unbound — leak plus updates to a dead element</li>
-        <li>Float bound to text — culture-dependent formatting</li>
-        <li>Interactable expected to work like the others — no binder ships for it</li>
-      </ul>
-      <p class="note">The runtime debug overlay, <span class="mono">NexUIDebug.ShowOverlay()</span>, lists live screens and state so you can see whether a key is present and what type it holds before hunting through code.</p>
-    </article>
-
-    <div class="doc-nextprev">
-      <a href="docs-core-architecture.html"><small data-i18n="prev">Previous</small><strong>Architecture</strong></a>
-      <a class="is-next" href="docs-designer-binding.html"><small data-i18n="next">Next</small><strong>Designer: binding UI</strong></a>
-    </div>
-  </div>
+state.<b data-content="content_52fdb5010c">Set</b>(<span data-content="content_dc5004415f">"key.name"</span>, <span data-content="content_45c7e463d7">"value"</span>);
+textBinding.<b data-content="content_c70ac3591d">Unbind</b>();  <i data-content="content_bf065d89e7">// cleanup</i></pre>
+<p data-content="content_5044b83cdd">Note the shape of the API:<span class="mono" data-content="content_fad814797e">Bind(target, key, state)</span> on every binder, and <span class="mono" data-content="content_bd139dca16">UICommandBinder</span> takes the resolver in its constructor because it needs both — the resolver for the handler, the store for conditions.</p>
+<p data-content="content_25b7955443">The<span class="mono" data-content="content_4f6339019f">element</span> and <span class="mono" data-content="content_7489ef03f0">button</span> arguments are backend-neutral handles, not <span class="mono" data-content="content_fe1227a378">VisualElement</span> or <span class="mono" data-content="content_ed945cb58d">GameObject</span>. That is the point of the abstraction: the same binding code runs against UI Toolkit and uGUI. See <a data-i18n="architecture" href="docs-core-architecture.html">Architecture</a>.</p>
+<h2 data-content="content_9242eb9668" id="keys">Key naming</h2>
+<p data-content="content_8652acaffc">Keys are arbitrary strings; no convention is enforced. The samples and docs use dot-separated paths, and it is worth copying that:<span class="mono" data-content="content_b24b9eb0d4">player.name</span>, <span class="mono" data-content="content_98e8123e90">player.health</span>, <span class="mono" data-content="content_84a863f5f1">settings.visible</span>, <span class="mono" data-content="content_1ad3f047c0">menu.start</span>.</p>
+<p data-content="content_82fae3734d">In Designer metadata the same strings live in the fields<span class="mono" data-content="content_14ea4f24de">textKey</span>, <span class="mono" data-content="content_f8202a1c52">valueKey</span>, <span class="mono" data-content="content_89966c06fc">visibilityKey</span>, <span class="mono" data-content="content_a6e15c3586">classKey</span>, and <span class="mono" data-content="content_d4a2ee23f3">commandKey</span>. Designer stores the identifier; it does not create the state or the handler. Authoring a key in Designer and never registering it at runtime produces exactly the silent-but-warned button described above.</p>
+<h2 data-content="content_5a5715c2f4" id="lifetime">Lifetime and cleanup</h2>
+<p data-content="content_1163d48114">Every binder has<span class="mono" data-content="content_3f89a64f95">Unbind()</span>. Call it when the screen closes or the element is destroyed. A binder that outlives its element holds a reference to it and keeps receiving state changes for a target that is gone.</p>
+<p data-content="content_10bd2d3baa">Practical rule: create binders where you create the screen, and unbind in the same place you tear it down. If you keep a list of the binders a screen created, closing the screen becomes one loop.</p>
+<h2 data-content="content_346ea5fdb6" id="pitfalls">Pitfalls</h2>
+<ul class="feature-list">
+<li data-content="content_636b8ef4ba">Type mismatch between<span class="mono" data-content="content_f886085022">Set&lt;T&gt;</span> and <span class="mono" data-content="content_ab2232923c">Watch&lt;T&gt;</span> — silent, no callback</li>
+<li data-content="content_6f8eac6c30">Command key authored in Designer, never registered — console warning only</li>
+<li data-content="content_3f88f0bf2e">Binder never unbound — leak plus updates to a dead element</li>
+<li data-content="content_c9da47aa12">Float bound to text — culture-dependent formatting</li>
+<li data-content="content_960a13268d">Interactable expected to work like the others — no binder ships for it</li>
+</ul>
+<p class="note" data-content="content_2efc12a590">The runtime debug overlay,<span class="mono" data-content="content_6231fdee58">NexUIDebug.ShowOverlay()</span>, lists live screens and state so you can see whether a key is present and what type it holds before hunting through code.</p>
+</article>
+<div class="doc-nextprev">
+<a href="docs-core-architecture.html"><small data-i18n="prev">Previous</small><strong data-i18n="architecture">Architecture</strong></a>
+<a class="is-next" href="docs-designer-binding.html"><small data-i18n="next">Next</small><strong data-content="content_b6b2c2229c">Designer: binding UI</strong></a>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_bc513215b6">Nex</strong><span data-content="content_dc0802ed19">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_662ee1a8b7">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_6bddea8e2c" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_cb6fc9ff7c" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_ba85e761cc" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_f2a5c6ec80" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_3393c8a04f" href="community.html">Discord</a></li><li><a data-content="content_17457f1820" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>

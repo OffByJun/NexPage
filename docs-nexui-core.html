@@ -1,130 +1,139 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="NexUI Core documentation: architecture, UIManager, screens, stacks, transitions, backends, and API reference."><meta name="theme-color" content="#070911">
-<meta property="og:title" content="NexUI Core documentation | Nex EngineWorks"><meta property="og:description" content="NexUI Core documentation structure: architecture, screens, stacks, transitions, backends, and API reference."><meta property="og:type" content="website">
-<title>NexUI Core documentation | Nex EngineWorks</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="stylesheet" href="assets/styles.css">
-</head><body class="docs">
-<div class="utility"><div class="shell utility-row">
-  <span class="utility-note" data-i18n="utility"></span>
-  <div class="utility-links">
-    <a href="mailto:nexengineworks@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>nexengineworks@gmail.com</span></a>
-    <a href="https://discord.gg/E8eznmHz2M" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z"/></svg><span>Discord</span></a>
-  </div>
-</div></div>
-<header><div class="shell nav">
-  <a class="brand" href="index.html" aria-label="Nex EngineWorks home">
-    <img src="assets/logo.svg" alt="" width="42" height="42">
-    <span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span>
-    <span class="brand-divider"></span><span class="brand-tag">Unity Tools</span>
-  </a>
-  <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-  <div class="nav-right">
-    <nav class="nav-links" aria-label="Primary navigation"><a href="index.html" data-i18n="navHome"></a><a href="products.html" data-i18n="navProducts"></a><a href="company.html" data-i18n="navCompany"></a><a href="community.html" data-i18n="navCommunity"></a><a href="docs.html" class="active" data-i18n="navDocs"></a><a href="contact.html" data-i18n="navContact"></a></nav>
-    <select id="languageSelect" class="language-select" aria-label="Language">
-      <option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option>
-      <option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="de">Deutsch</option><option value="pt-BR">Português</option><option value="ru">Русский</option>
-    </select>
-    <a class="nav-cta" href="products-nexui-core.html" data-i18n="navCta"></a>
-  </div>
-</div></header><main>
+
+<html lang="en"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="NexUI Core documentation: architecture, UIManager, screens, stacks, transitions, backends, and API reference." name="description"/><meta content="#111216" name="theme-color"/>
+<meta content="NexUI Core documentation | Nex EngineWorks" property="og:title"/><meta content="NexUI Core documentation structure: architecture, screens, stacks, transitions, backends, and API reference." property="og:description"/><meta content="website" property="og:type"/>
+<title data-content="content_41e4d5e94d">NexUI Core documentation | Nex EngineWorks</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/styles.css" rel="stylesheet"/>
+<script>/* Applied before first paint so the saved theme never flashes. */(function(){try{var r=document.documentElement,p=localStorage.getItem('nex-theme')||'system',t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;r.dataset.theme=t;r.dataset.themePreference=p;r.dataset.motion=localStorage.getItem('nex-motion')||'full';r.style.setProperty('--user-font-scale',localStorage.getItem('nex-font-scale')||1);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#101116':'#f4f3ef')}catch(e){}})();</script>
+</head><body class="docs page-v2"><a class="skip-link" data-i18n="skipContent" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="page-progress"><span></span></div><div class="utility">
+<div class="shell utility-row">
+<span class="utility-note" data-i18n="utility">Independent Unity tooling, developed independently.</span>
+<div class="utility-links">
+<a aria-label="Email Nex EngineWorks" data-content-aria-label="content_7d72306a1b" href="mailto:nexengineworks@gmail.com">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg>
+<span data-content="content_21751ac976">nexengineworks@gmail.com</span>
+</a>
+<a href="https://discord.gg/E8eznmHz2M" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19.54 5.34A16.3 16.3 0 0 0 15.44 4l-.5 1.03a15.1 15.1 0 0 0-5.87 0L8.56 4a16.5 16.5 0 0 0-4.11 1.35C1.85 9.2 1.15 12.95 1.5 16.65a16.6 16.6 0 0 0 5.05 2.55l1.22-1.67a10.6 10.6 0 0 1-1.92-.92l.47-.36c3.7 1.72 7.72 1.72 11.38 0l.47.36c-.61.36-1.25.67-1.92.92l1.22 1.67a16.5 16.5 0 0 0 5.04-2.55c.42-4.3-.72-8.02-2.97-11.31ZM8.68 14.4c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.89 2.27-2.02 2.27Zm6.64 0c-1.11 0-2.02-1.02-2.02-2.27s.89-2.27 2.02-2.27c1.14 0 2.04 1.03 2.02 2.27 0 1.25-.88 2.27-2.02 2.27Z" fill="currentColor"></path></svg>
+<span data-content="content_b1afd6f693">Discord</span>
+</a>
+</div>
+</div>
+</div>
+<header class="site-header">
+<div class="shell nav">
+<a aria-label="Nex EngineWorks home" class="brand" data-content-aria-label="content_50dade21c2" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_d760d7aa8a">Nex</strong><span data-content="content_0b828edc93">EngineWorks</span></span>
+<span class="brand-divider"></span><span class="brand-tag" data-content="content_9ed559fb3f">Unity Tools</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" data-content-aria-label="content_e63cda69f1" type="button"><span></span><span></span></button>
+<div class="nav-right">
+<nav aria-label="Primary navigation" class="nav-links" data-content-aria-label="content_15f68e393d"><a data-i18n="navHome" href="index.html">Home</a><a data-i18n="navProducts" href="products.html">Products</a><a data-i18n="navCompany" href="company.html">Company</a><a data-i18n="navCommunity" href="community.html">Community</a><a class="active" data-i18n="navDocs" href="docs.html">Docs</a><a data-i18n="navContact" href="contact.html">Contact</a></nav>
+<select aria-label="Language" class="language-select" data-content-aria-label="content_fbc3afadb7" id="languageSelect">
+<option data-content="content_5d03d46918" value="en">English</option><option data-content="content_7a09016b3e" value="ko">한국어</option><option data-content="content_ad7ba7a336" value="ja">日本語</option>
+<option data-content="content_40d6093f01" value="zh-CN">简体中文</option><option data-content="content_02a0fdfb5a" value="zh-TW">繁體中文</option><option data-content="content_e117a3e1ec" value="es">Español</option>
+<option data-content="content_1bcf5f000a" value="fr">Français</option><option data-content="content_b202f6c3ec" value="de">Deutsch</option><option data-content="content_7fa106d56b" value="pt-BR">Português</option><option data-content="content_7a328e81a9" value="ru">Русский</option>
+</select><button aria-label="Theme" class="theme-toggle" data-content-aria-label="content_6edd46d7d4" data-content-title="content_8bc2407014" data-theme-toggle="" title="Theme" type="button">◐</button>
+<a class="nav-cta magnetic" data-i18n="navCta" href="products.html">Explore tools <svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 20 20"><path d="M4 10h11M11 6l4 4-4 4"></path></svg></a>
+</div>
+</div>
+</header><main id="main-content">
 <section class="page-hero"><div class="shell">
-  <ol class="breadcrumb"><li><a href="index.html" data-i18n="navHome"></a></li><li><a href="docs.html" data-i18n="navDocs"></a></li><li>NexUI Core</li></ol>
-  <div class="page-hero-grid"><div><p class="kicker" data-i18n="docsBadge"></p><h1 data-i18n="docsCoreTitle"></h1></div><p class="page-lead" data-i18n="docsCoreCopy"></p></div>
+<ol class="breadcrumb"><li><a data-i18n="navHome" href="index.html"></a></li><li><a data-i18n="navDocs" href="docs.html"></a></li><li data-content="content_a728f2f154">NexUI Core</li></ol>
+<div class="page-hero-grid"><div><p class="kicker" data-i18n="docsBadge"></p><h1 data-i18n="docsCoreTitle"></h1></div><p class="page-lead" data-i18n="docsCoreCopy"></p></div>
 </div></section>
-
 <section><div class="shell docs-layout">
-  <aside class="docs-sidebar" aria-label="Documentation sections">
-    <a href="docs.html" data-i18n="navDocs"></a>
-    <a href="docs-nexui-core.html" style="color:var(--text);background:rgba(255,255,255,.05)">NexUI Core</a>
-    <a href="docs-nexui-designer.html">NexUI Designer</a>
-    <a href="docs-worldbuilder.html">WorldBuilder</a>
-    <a href="products-nexui-core.html" data-i18n="learnMore"></a>
-    <a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a>
-  </aside>
-
-  <div class="docs-main">
-    <input id="docsSearch" class="docs-search" type="search" autocomplete="off" aria-label="Search documentation" data-i18n-placeholder="docsSearch">
-    <p class="note" style="margin:18px 0 0" data-i18n="docsStructureNote"></p>
-
-    <h2 style="margin:34px 0 0;font-size:22px">Published pages</h2>
-    <div class="docs-cards">
-      <a class="docs-card" href="docs-core-installation.html"><h3>Installation <span class="status is-live" data-i18n="available"></span></h3><p>UniTask first, then the git package. Unity 6000.4, manifest entries, samples, common errors.</p></a>
-      <a class="docs-card" href="docs-core-quick-start.html"><h3>Quick start <span class="status is-live" data-i18n="available"></span></h3><p>Bootstrap, screen definition, RegisterScreen, OpenAsync, and wiring state.</p></a>
-      <a class="docs-card" href="docs-core-architecture.html"><h3>Architecture <span class="status is-live" data-i18n="available"></span></h3><p>Modules, isolation rules, key types, backends, motion, theme, integrations, tooling.</p></a>
-      <a class="docs-card" href="docs-core-state-binding.html"><h3>State and binding <span class="status is-live" data-i18n="available"></span></h3><p>UIStateStore, UIActionResolver, the six binder types, and the pitfalls.</p></a>
-    </div>
-
-    <div class="doc-tree" style="margin-top:22px">
-      <div class="doc-group docs-card"><h3>Introduction <span class="status is-progress" data-i18n="draft"></span></h3><p>What Core is responsible for, and what it deliberately is not.</p><ul>
-        <li>Overview <span class="status is-progress" data-i18n="draft"></span></li>
-        <li>When to use Core <span class="status is-progress" data-i18n="draft"></span></li>
-        <li class="is-planned">Supported Unity versions <span class="status is-planned" data-i18n="planned"></span></li>
-        <li class="is-planned">Package dependencies <span class="status is-planned" data-i18n="planned"></span></li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Installation and Quick Start <span class="status is-progress" data-i18n="draft"></span></h3><p>Getting a first screen on-screen.</p><ul>
-        <li>Installation <span class="status is-progress" data-i18n="draft"></span></li>
-        <li class="is-planned">Quick start <span class="status is-planned" data-i18n="planned"></span></li>
-        <li class="is-planned">Project setup <span class="status is-planned" data-i18n="planned"></span></li>
-        <li class="is-planned">Samples <span class="status is-planned" data-i18n="planned"></span></li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Architecture <span class="status is-planned" data-i18n="planned"></span></h3><p>How the manager, stack, and backends relate.</p><ul>
-        <li class="is-planned">Architecture overview</li><li class="is-planned">Lifecycle</li>
-        <li class="is-planned">Ownership and references</li><li class="is-planned">Assembly layout</li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Screens and Navigation <span class="status is-planned" data-i18n="planned"></span></h3><p>The runtime model.</p><ul>
-        <li class="is-planned">UIManager</li><li class="is-planned">Screens</li><li class="is-planned">UI Stack</li>
-        <li class="is-planned">Persistent UI</li><li class="is-planned">Navigation</li><li class="is-planned">Transitions</li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Backends <span class="status is-planned" data-i18n="planned"></span></h3><p>One interface, two Unity UI systems.</p><ul>
-        <li class="is-planned">UGUI backend</li><li class="is-planned">UI Toolkit backend</li>
-        <li class="is-planned">Custom backends</li><li class="is-planned">Backend selection</li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Integration <span class="status is-planned" data-i18n="planned"></span></h3><p>Fitting Core into an existing project.</p><ul>
-        <li class="is-planned">Dependency injection</li><li class="is-planned">Async operations</li>
-        <li class="is-planned">Events and messaging</li><li class="is-planned">NexUI Designer integration</li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>API Reference <span class="status is-planned" data-i18n="planned"></span></h3><p>One page per public type.</p><ul>
-        <li class="is-planned">UIManager</li><li class="is-planned">IUISurface</li>
-        <li class="is-planned">IUIElementHandle</li><li class="is-planned">Screen types</li>
-        <li class="is-planned">Transition types</li><li class="is-planned">Extension points</li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Examples and Troubleshooting <span class="status is-planned" data-i18n="planned"></span></h3><p>Working setups and common failures.</p><ul>
-        <li class="is-planned">Examples</li><li class="is-planned">Troubleshooting</li>
-        <li class="is-planned">Known limitations</li><li class="is-planned">Performance notes</li>
-      </ul></div>
-
-      <div class="doc-group docs-card"><h3>Release Information <span class="status is-planned" data-i18n="planned"></span></h3><p>Version history and upgrade paths.</p><ul>
-        <li class="is-planned">Migration</li><li class="is-planned">Breaking changes</li>
-        <li class="is-planned">Changelog</li><li class="is-planned">License</li>
-      </ul></div>
-    </div>
-
-    <div class="article">
-      <h2 data-i18n="apiTitle"></h2>
-      <p class="section-copy" data-i18n="apiCopy"></p>
-      <p class="note" style="margin-top:18px" data-i18n="statusLegend"></p>
-      <div class="actions"><a class="button button-secondary" href="products-nexui-core.html" data-i18n="learnMore"></a><a class="button button-secondary" href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer" data-i18n="openGithub"></a></div>
-    </div>
-  </div>
+<aside aria-label="Documentation sections" class="docs-sidebar" data-content-aria-label="content_0ecad29da1">
+<a data-i18n="navDocs" href="docs.html"></a>
+<a data-content="content_a728f2f154" href="docs-nexui-core.html" style="color:var(--text);background:rgba(255,255,255,.05)">NexUI Core</a>
+<a data-content="content_00c03cb6b9" href="docs-nexui-designer.html">NexUI Designer</a>
+<a data-content="content_3830fae016" href="docs-worldbuilder.html">WorldBuilder</a>
+<a data-i18n="learnMore" href="products-nexui-core.html"></a>
+<a data-content="content_45edd705f3" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a>
+</aside>
+<div class="docs-main">
+<input aria-label="Search documentation" autocomplete="off" class="docs-search" data-content-aria-label="content_39a810f460" data-i18n-placeholder="docsSearch" id="docsSearch" type="search"/>
+<p class="note" data-i18n="docsStructureNote" style="margin:18px 0 0"></p>
+<h2 data-i18n="publishedPages" style="margin:34px 0 0;font-size:22px">Published pages</h2>
+<div class="docs-cards">
+<a class="docs-card" href="docs-core-installation.html"><h3 data-i18n="installation">Installation <span class="status is-live" data-i18n="available"></span></h3><p data-content="content_217b8459fc">UniTask first, then the git package. Unity 6000.4, manifest entries, samples, common errors.</p></a>
+<a class="docs-card" href="docs-core-quick-start.html"><h3 data-i18n="quickStart">Quick start <span class="status is-live" data-i18n="available"></span></h3><p data-content="content_96a65e015b">Bootstrap, screen definition, RegisterScreen, OpenAsync, and wiring state.</p></a>
+<a class="docs-card" href="docs-core-architecture.html"><h3 data-i18n="architecture">Architecture <span class="status is-live" data-i18n="available"></span></h3><p data-content="content_d8fc792111">Modules, isolation rules, key types, backends, motion, theme, integrations, tooling.</p></a>
+<a class="docs-card" href="docs-core-state-binding.html"><h3 data-i18n="stateBinding">State and binding <span class="status is-live" data-i18n="available"></span></h3><p data-content="content_6337b1eb16">UIStateStore, UIActionResolver, the six binder types, and the pitfalls.</p></a>
+</div>
+<div class="doc-tree" style="margin-top:22px">
+<div class="doc-group docs-card"><h3 data-i18n="introduction">Introduction <span class="status is-progress" data-i18n="draft"></span></h3><p data-content="content_034471c7be">What Core is responsible for, and what it deliberately is not.</p><ul>
+<li data-i18n="overview">Overview <span class="status is-progress" data-i18n="draft"></span></li>
+<li data-content="content_d5b832e4a8">When to use Core<span class="status is-progress" data-i18n="draft"></span></li>
+<li class="is-planned" data-i18n="supportedUnity">Supported Unity versions <span class="status is-planned" data-i18n="planned"></span></li>
+<li class="is-planned" data-content="content_9482218e17">Package dependencies<span class="status is-planned" data-i18n="planned"></span></li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-content="content_63ebd62f26">Installation and Quick Start<span class="status is-progress" data-i18n="draft"></span></h3><p data-content="content_2d98060d02">Getting a first screen on-screen.</p><ul>
+<li data-i18n="installation">Installation <span class="status is-progress" data-i18n="draft"></span></li>
+<li class="is-planned" data-i18n="quickStart">Quick start <span class="status is-planned" data-i18n="planned"></span></li>
+<li class="is-planned" data-i18n="projectSetup">Project setup <span class="status is-planned" data-i18n="planned"></span></li>
+<li class="is-planned" data-content="content_49e292dfc6">Samples<span class="status is-planned" data-i18n="planned"></span></li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-i18n="architecture">Architecture <span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_3ca3e3018d">How the manager, stack, and backends relate.</p><ul>
+<li class="is-planned" data-content="content_aaa516867f">Architecture overview</li><li class="is-planned" data-content="content_2f7106c314">Lifecycle</li>
+<li class="is-planned" data-content="content_1d33383d47">Ownership and references</li><li class="is-planned" data-content="content_5d4854e22a">Assembly layout</li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-content="content_9f587fabe7">Screens and Navigation<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_3301537326">The runtime model.</p><ul>
+<li class="is-planned" data-content="content_6d3910779b">UIManager</li><li class="is-planned" data-content="content_fa1b98f5f9">Screens</li><li class="is-planned" data-content="content_7f673ffabd">UI Stack</li>
+<li class="is-planned" data-content="content_8b72e52a48">Persistent UI</li><li class="is-planned" data-content="content_b7edaaf98a">Navigation</li><li class="is-planned" data-content="content_5f15fe1247">Transitions</li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-content="content_a331ee6288">Backends<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_0b3aa61a05">One interface, two Unity UI systems.</p><ul>
+<li class="is-planned" data-content="content_9a0074029b">UGUI backend</li><li class="is-planned" data-content="content_4954a0c3f9">UI Toolkit backend</li>
+<li class="is-planned" data-content="content_a1874168c4">Custom backends</li><li class="is-planned" data-content="content_b672452e1b">Backend selection</li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-content="content_b5c12e1caf">Integration<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_88989f975b">Fitting Core into an existing project.</p><ul>
+<li class="is-planned" data-content="content_0eb48c33e6">Dependency injection</li><li class="is-planned" data-content="content_1ca07dee6f">Async operations</li>
+<li class="is-planned" data-content="content_de4cc392a7">Events and messaging</li><li class="is-planned" data-content="content_6a9f214e56">NexUI Designer integration</li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-content="content_a321e4424b">API Reference<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_b239b02104">One page per public type.</p><ul>
+<li class="is-planned" data-content="content_6d3910779b">UIManager</li><li class="is-planned" data-content="content_860cbae411">IUISurface</li>
+<li class="is-planned" data-content="content_ba5530dae5">IUIElementHandle</li><li class="is-planned" data-content="content_eecbd2b9cc">Screen types</li>
+<li class="is-planned" data-content="content_b412fdab54">Transition types</li><li class="is-planned" data-content="content_4ecc0be026">Extension points</li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-content="content_73c3b07405">Examples and Troubleshooting<span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_2261859833">Working setups and common failures.</p><ul>
+<li class="is-planned" data-content="content_172c341448">Examples</li><li class="is-planned" data-content="content_e78fa6f5ef">Troubleshooting</li>
+<li class="is-planned" data-content="content_d6806c9186">Known limitations</li><li class="is-planned" data-content="content_c1f4325ce6">Performance notes</li>
+</ul></div>
+<div class="doc-group docs-card"><h3 data-i18n="releaseInfo">Release Information <span class="status is-planned" data-i18n="planned"></span></h3><p data-content="content_8526e360c1">Version history and upgrade paths.</p><ul>
+<li class="is-planned" data-content="content_5363bc2014">Migration</li><li class="is-planned" data-content="content_0d615cfe22">Breaking changes</li>
+<li class="is-planned" data-i18n="changelog">Changelog</li><li class="is-planned" data-i18n="licenseSimple">License</li>
+</ul></div>
+</div>
+<div class="article">
+<h2 data-i18n="apiTitle"></h2>
+<p class="section-copy" data-i18n="apiCopy"></p>
+<p class="note" data-i18n="statusLegend" style="margin-top:18px"></p>
+<div class="actions"><a class="button button-secondary magnetic" data-i18n="learnMore" href="products-nexui-core.html"></a><a class="button button-secondary magnetic" data-i18n="openGithub" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank"></a></div>
+</div>
+</div>
 </div></section>
 </main>
-<footer><div class="shell">
-  <div class="footer-grid">
-    <div>
-      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="42" height="42"><span class="brand-word"><strong>Nex</strong><span>EngineWorks</span></span></a>
-      <p class="footer-tagline" data-i18n="footerTagline"></p>
-    </div>
-    <div class="footer-col"><h4 data-i18n="footerProducts"></h4><ul><li><a href="products-nexui-core.html">NexUI Core</a></li><li><a href="products-nexui-designer.html">NexUI Designer</a></li><li><a href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerResources"></h4><ul><li><a href="docs.html" data-i18n="navDocs"></a></li><li><a href="community.html">Discord</a></li><li><a href="https://github.com/swallow-smoke" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
-    <div class="footer-col"><h4 data-i18n="footerSupport"></h4><ul><li><a href="contact.html" data-i18n="navContact"></a></li><li><a href="community-bug-report.html" data-i18n="bugTitle"></a></li><li><a href="community-feature-request.html" data-i18n="featureTitle"></a></li></ul></div>
-  </div>
-  <div class="footer-row"><span data-i18n="footerRights"></span><span><a href="legal-privacy.html" data-i18n="privacyTitle"></a> · <a href="legal-terms.html" data-i18n="termsTitle"></a> · <a href="legal-license.html" data-i18n="licenseTitle"></a></span><span data-i18n="footerUnity"></span></div>
-</div></footer><div class="toast" role="status" aria-live="polite"></div><script src="assets/site.js"></script></body></html>
+<footer>
+<div class="shell">
+<div class="footer-top">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark"><img alt="" height="42" src="assets/logo.svg" width="42"/></span>
+<span class="brand-word"><strong data-content="content_d760d7aa8a">Nex</strong><span data-content="content_0b828edc93">EngineWorks</span></span>
+</a>
+<p class="footer-tagline" data-i18n="footerTagline">Practical Unity tools for deliberate production workflows.</p>
+</div>
+<div class="footer-grid">
+<div class="footer-statement"><p data-content="content_87ba3235b6">Editor tools should remove friction without replacing judgment. That is the standard behind every Nex EngineWorks product.</p><a data-content="content_21751ac976" href="mailto:nexengineworks@gmail.com">nexengineworks@gmail.com<span>↗</span></a></div>
+<div class="footer-col"><h4 data-i18n="footerProducts">Products</h4><ul><li><a data-content="content_a728f2f154" href="products-nexui-core.html">NexUI Core</a></li><li><a data-content="content_00c03cb6b9" href="products-nexui-designer.html">NexUI Designer</a></li><li><a data-content="content_3830fae016" href="products-worldbuilder.html">WorldBuilder</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerResources">Resources</h4><ul><li><a data-i18n="navDocs" href="docs.html">Documentation</a></li><li><a data-content="content_b1afd6f693" href="community.html">Discord</a></li><li><a data-content="content_45edd705f3" href="https://github.com/swallow-smoke" rel="noopener noreferrer" target="_blank">GitHub</a></li></ul></div>
+<div class="footer-col"><h4 data-i18n="footerSupport">Support</h4><ul><li><a data-i18n="navContact" href="contact.html">Contact</a></li><li><a data-i18n="bugTitle" href="community-bug-report.html">Bug report</a></li><li><a data-i18n="featureTitle" href="community-feature-request.html">Feature request</a></li></ul></div>
+</div>
+<div class="footer-row">
+<span data-i18n="footerRights">© 2026 Nex EngineWorks. All rights reserved.</span>
+<span><a data-i18n="privacyTitle" href="legal-privacy.html">Privacy</a><i>·</i><a data-i18n="termsTitle" href="legal-terms.html">Terms</a><i>·</i><a data-i18n="licenseTitle" href="legal-license.html">Licenses</a><i>·</i><a data-i18n="footerCredits" href="credits.html">Credits</a><i>·</i><a data-i18n="copyrightTitle" href="legal-copyright.html">Copyright &amp; IP</a></span>
+<span data-i18n="footerUnity">Not affiliated with Unity Technologies.</span>
+</div>
+</div>
+</footer><div aria-live="polite" class="toast" role="status"></div><script src="assets/content.js"></script><script src="assets/site.js"></script><script src="assets/pages.js"></script><script src="assets/convenience.js"></script></body></html>
